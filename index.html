@@ -32,6 +32,7 @@
 <main class="wrap">
   <section>
     <div class="sec-head"><h2>数据速览</h2><span class="en">Overview</span></div>
+    <div class="dimbar" id="dimbar"></div>
     <div class="kpis" id="kpis"></div>
   </section>
 
@@ -42,8 +43,8 @@
   </section>
 
   <section>
-    <div class="sec-head"><h2>今日完整榜单</h2><span class="en">Trending List</span></div>
-    <div class="note">按官方 Trending 日榜顺序排列，项目名可点击跳转 GitHub。数据为当日快照。</div>
+    <div class="sec-head"><h2>完整榜单</h2><span class="en">Trending List</span></div>
+    <div class="note">按官方 Trending 顺序排列，项目名可点击跳转 GitHub。切换上方「日榜/周榜/月榜」查看不同周期。</div>
     <div class="rows" id="rows"></div>
   </section>
 
@@ -60,7 +61,7 @@
 </main>
 
 <footer>
-  数据源：GitHub 官方 Trending 日榜 · 商机方向为模式推演，非投资建议 · 收益因人而异，需亲自验证<br>
+  数据源：GitHub 官方 Trending 日榜/周榜/月榜 · 商机方向为模式推演，非投资建议 · 收益因人而异，需亲自验证<br>
   <span id="genTime"></span>
 </footer>
 
@@ -69,20 +70,35 @@
 <script>
 (function(){
   GH.initNav('home');
-  const D = GH.D, date = D.meta.periods[0];
-  document.getElementById('snapTime').textContent = D.snapshots[date].snapshot || '';
+  const D = GH.D;
+  let curDim = 'daily';
   document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
-  GH.renderKpis(date);
-  GH.renderSignals(date);
-  GH.renderRows(date);
-  GH.renderBars(date);
-  // 商机速递：只显示最快回本的前两个
+
+  // 商机速递：只显示最快回本的前两个（不随维度变）
   const plans = D.plans.slice().sort((a,b)=>a.sort_key-b.sort_key).slice(0,2);
   document.getElementById('oppTeaser').innerHTML =
     plans.map(p=>'<div class="plan" style="margin-bottom:10px"><div class="ph">'+
       '<div class="ptitle">'+GH.esc(p.title)+'</div><span class="fast">⚡ '+GH.esc(p.payback.split('。')[0])+'</span></div>'+
       '<div class="pattern">'+GH.esc(p.pattern)+'</div></div>').join('') +
     '<a href="opportunities.html" style="display:inline-block;margin-top:6px;font-weight:700">查看全部 '+D.plans.length+' 个方案 →</a>';
+
+  function render(){
+    GH.renderDimBar('dimbar', curDim, d=>{ curDim = d; render(); });
+    const date = GH.latestOf(curDim);
+    if (!date){
+      document.getElementById('snapTime').textContent = '';
+      GH.renderKpis(date, curDim); GH.renderSignals(date, curDim);
+      GH.renderRows(date, null, curDim); GH.renderBars(date, curDim);
+      return;
+    }
+    const snap = GH.snapOf(date, curDim);
+    document.getElementById('snapTime').textContent = (snap && snap.snapshot) || '';
+    GH.renderKpis(date, curDim);
+    GH.renderSignals(date, curDim);
+    GH.renderRows(date, null, curDim);
+    GH.renderBars(date, curDim);
+  }
+  render();
 })();
 </script>
 </body>
