@@ -6,7 +6,7 @@ window.PORTAL_DATA = {
       "2026-11-28"
     ],
     "count": 2,
-    "generated": "2026-11-30 15:29"
+    "generated": "2026-11-30 15:34"
   },
   "plans": [
     {
@@ -208,8 +208,8 @@ window.PORTAL_DATA = {
     },
     "2026-11-30": {
       "date": "2026-11-30",
-      "snapshot": "2026-11-30 15:28（GMT+8）",
-      "fetch": "官方页面网页抓取兜底（Python urllib 直连遭连接重置，改用网页抓取 github.com/trending?since=daily；未走 Search API）",
+      "snapshot": "2026-11-30 15:32（GMT+8）",
+      "fetch": "官方页面直取（Python urllib + 正则解析 article.Box-row，未走 Search API）",
       "repos": [
         {
           "repo": "elementalsouls/Claude-BugHunter",
@@ -217,8 +217,8 @@ window.PORTAL_DATA = {
           "desc": "面向 Claude Code 的漏洞 hunting / 红队技能包：85 个技能、16 个斜杠命令、24 类漏洞的 681 个已披露报告模式，附企业身份与基础设施攻击矩阵。",
           "lang": "Python",
           "today": 1221,
-          "total": 29017,
-          "forks": 2964
+          "total": 29040,
+          "forks": 2970
         },
         {
           "repo": "obra/superpowers",
@@ -226,8 +226,8 @@ window.PORTAL_DATA = {
           "desc": "真正可用的 agentic 技能框架与软件开发方法论。",
           "lang": "Shell",
           "today": 826,
-          "total": 330115,
-          "forks": 29413
+          "total": 330137,
+          "forks": 29417
         },
         {
           "repo": "HKUDS/CLI-Anything",
@@ -235,8 +235,8 @@ window.PORTAL_DATA = {
           "desc": "让所有软件变成 Agent-Native：CLI-Hub 把任意软件封装为命令行接口。",
           "lang": "Python",
           "today": 622,
-          "total": 68400,
-          "forks": 6355
+          "total": 68413,
+          "forks": 6360
         },
         {
           "repo": "jingyaogong/minimind",
@@ -244,8 +244,8 @@ window.PORTAL_DATA = {
           "desc": "两小时从 0 训出你的 64M 大模型，中文教程齐全。",
           "lang": "Python",
           "today": 353,
-          "total": 73206,
-          "forks": 9666
+          "total": 73224,
+          "forks": 9670
         },
         {
           "repo": "cursor/plugins",
@@ -253,8 +253,8 @@ window.PORTAL_DATA = {
           "desc": "Cursor 插件规范与官方插件集。",
           "lang": "TypeScript",
           "today": 175,
-          "total": 20453,
-          "forks": 2389
+          "total": 20457,
+          "forks": 2391
         },
         {
           "repo": "firecrawl/firecrawl",
@@ -262,8 +262,8 @@ window.PORTAL_DATA = {
           "desc": "让 Agent 更聪明的数据基础设施：一个 API 搜索、抓取并访问 550+ 数据源。",
           "lang": "TypeScript",
           "today": 655,
-          "total": 213179,
-          "forks": 11327
+          "total": 213189,
+          "forks": 11328
         },
         {
           "repo": "nginx/nginx",
@@ -272,7 +272,7 @@ window.PORTAL_DATA = {
           "lang": "C",
           "today": 94,
           "total": 33913,
-          "forks": 8592
+          "forks": 8596
         },
         {
           "repo": "openvinotoolkit/openvino",
@@ -280,8 +280,8 @@ window.PORTAL_DATA = {
           "desc": "用于优化与部署 AI 推理的开源工具套件。",
           "lang": "C++",
           "today": 101,
-          "total": 13209,
-          "forks": 3929
+          "total": 13211,
+          "forks": 3932
         },
         {
           "repo": "cathrynlavery/diagram-design",
@@ -289,8 +289,8 @@ window.PORTAL_DATA = {
           "desc": "面向 Claude Code / Codex / Copilot / Cursor 的编辑级示意图设计，52 种图表类型，自包含 HTML+SVG，无阴影、拒绝 Mermaid 味。",
           "lang": "HTML",
           "today": 530,
-          "total": 75699,
-          "forks": 5207
+          "total": 75708,
+          "forks": 5210
         },
         {
           "repo": "mvanhorn/last30days-skill",
@@ -298,8 +298,8 @@ window.PORTAL_DATA = {
           "desc": "跨 Reddit、X、YouTube、HN、Polymarket 和全网调研任意话题，再综合出有依据的摘要。",
           "lang": "Python",
           "today": 552,
-          "total": 77707,
-          "forks": 6971
+          "total": 77722,
+          "forks": 6978
         },
         {
           "repo": "google-labs-code/stitch-skills",
@@ -307,8 +307,8 @@ window.PORTAL_DATA = {
           "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
           "lang": "TypeScript",
           "today": 332,
-          "total": 14499,
-          "forks": 1756
+          "total": 14511,
+          "forks": 1755
         },
         {
           "repo": "mjmirza/app-store-compliance",
@@ -316,8 +316,8 @@ window.PORTAL_DATA = {
           "desc": "规避 App Store / Google Play 拒审：128 种拒审模式与修复、隐私清单与数据安全检查、117 个合规截止日期，附 AI 编程助手技能。",
           "lang": "Shell",
           "today": 715,
-          "total": 9329,
-          "forks": 767
+          "total": 9337,
+          "forks": 769
         },
         {
           "repo": "Tracer-Cloud/opensre",
@@ -325,7 +325,7 @@ window.PORTAL_DATA = {
           "desc": "面向 CI/CD 可靠性的开源 Agent。",
           "lang": "Python",
           "today": 309,
-          "total": 16794,
+          "total": 16799,
           "forks": 2277
         },
         {
@@ -334,8 +334,8 @@ window.PORTAL_DATA = {
           "desc": "不只是 Notion 和 Miro：下一代知识库，把规划、整理、创作合到一起，隐私优先、开源、可定制。",
           "lang": "TypeScript",
           "today": 458,
-          "total": 80499,
-          "forks": 6005
+          "total": 80507,
+          "forks": 6008
         },
         {
           "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -343,8 +343,8 @@ window.PORTAL_DATA = {
           "desc": "下载器的集大成者，一个下载器足矣。",
           "lang": "Python",
           "today": 614,
-          "total": 21400,
-          "forks": 1447
+          "total": 21416,
+          "forks": 1451
         },
         {
           "repo": "zhouxiaoka/autoclip",
@@ -352,8 +352,8 @@ window.PORTAL_DATA = {
           "desc": "开源版 OpusClip：本地优先、零订阅的 AI 长视频切短视频工具，自动生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels、Shorts。",
           "lang": "Python",
           "today": 557,
-          "total": 18918,
-          "forks": 2700
+          "total": 18933,
+          "forks": 2703
         }
       ]
     }
