@@ -6,7 +6,17 @@ window.PORTAL_DATA = {
       "2026-11-28"
     ],
     "count": 2,
-    "generated": "2026-11-30 16:17"
+    "generated": "2026-11-30 16:45",
+    "dims": [
+      "daily",
+      "weekly",
+      "monthly"
+    ],
+    "dimLabels": {
+      "daily": "日榜",
+      "weekly": "周榜",
+      "monthly": "月榜"
+    }
   },
   "plans": [
     {
@@ -70,6 +80,620 @@ window.PORTAL_DATA = {
       "risk": "起量不确定、平台规则会变、需要持续产出。别把宝押在单条爆款上，固定每周 2 条、连续做 3 个月再评估；教程必须真能让人跑通，否则口碑崩。"
     }
   ],
+  "rankings": {
+    "daily": {
+      "2026-11-28": {
+        "date": "2026-11-28",
+        "snapshot": "",
+        "fetch": "网页抓取 + 页面解析",
+        "repos": [
+          {
+            "repo": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter",
+            "desc": "面向 Claude Code 的漏洞 hunting / 红队技能包：85 个技能、16 个斜杠命令、覆盖 24 类漏洞的 681 个已披露报告模式。",
+            "lang": "Python",
+            "today": 1608,
+            "total": 26529
+          },
+          {
+            "repo": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers",
+            "desc": "真正可用的 agentic 技能框架与软件开发方法论。",
+            "lang": "Shell",
+            "today": 922,
+            "total": 328588
+          },
+          {
+            "repo": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything",
+            "desc": "让所有软件变成 Agent-Native：CLI-Hub 把任意软件封装为命令行接口。",
+            "lang": "Python",
+            "today": 666,
+            "total": 67166
+          },
+          {
+            "repo": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind",
+            "desc": "两小时从 0 训出你的 64M 大模型，中文教程齐全。",
+            "lang": "Python",
+            "today": 660,
+            "total": 72359
+          },
+          {
+            "repo": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins",
+            "desc": "Cursor 插件规范与官方插件集。",
+            "lang": "TypeScript",
+            "today": 243,
+            "total": 20077
+          },
+          {
+            "repo": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "desc": "让 Agent 更聪明的数据基础设施：一个 API 搜索、抓取并访问 550+ 数据源。",
+            "lang": "TypeScript",
+            "today": 822,
+            "total": 211899
+          },
+          {
+            "repo": "nginx/nginx",
+            "url": "https://github.com/nginx/nginx",
+            "desc": "NGINX 开源官方仓库。",
+            "lang": "C",
+            "today": 146,
+            "total": 33707
+          },
+          {
+            "repo": "openvinotoolkit/openvino",
+            "url": "https://github.com/openvinotoolkit/openvino",
+            "desc": "用于优化与部署 AI 推理的开源工具套件。",
+            "lang": "C++",
+            "today": 151,
+            "total": 12986
+          },
+          {
+            "repo": "cathrynlavery/diagram-design",
+            "url": "https://github.com/cathrynlavery/diagram-design",
+            "desc": "面向 Claude Code / Codex / Copilot / Cursor 等的编辑级示意图设计，52 种图表类型，自包含 HTML+SVG，无阴影、拒绝 Mermaid 味。",
+            "lang": "HTML",
+            "today": 725,
+            "total": 74617
+          },
+          {
+            "repo": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "desc": "跨 Reddit、X、YouTube、HN、Polymarket 和全网调研任意话题，再综合出有依据的摘要。",
+            "lang": "Python",
+            "today": 675,
+            "total": 76520
+          },
+          {
+            "repo": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
+            "lang": "TypeScript",
+            "today": 311,
+            "total": 13686
+          },
+          {
+            "repo": "mjmirza/app-store-compliance",
+            "url": "https://github.com/mjmirza/app-store-compliance",
+            "desc": "规避 App Store / Google Play 常见拒审：125 种拒审模式与修复、隐私清单与数据安全检查、117 个合规截止日期。",
+            "lang": "Shell",
+            "today": 530,
+            "total": 8119
+          },
+          {
+            "repo": "Tracer-Cloud/opensre",
+            "url": "https://github.com/Tracer-Cloud/opensre",
+            "desc": "面向 CI/CD 可靠性的开源 Agent。",
+            "lang": "Python",
+            "today": 328,
+            "total": 16225
+          },
+          {
+            "repo": "toeverything/AFFiNE",
+            "url": "https://github.com/toeverything/AFFiNE",
+            "desc": "不只是 Notion 和 Miro：下一代知识库，把规划、整理、创作合到一起，隐私优先、开源、可定制。",
+            "lang": "TypeScript",
+            "today": 474,
+            "total": 79608
+          },
+          {
+            "repo": "XiaoYouChR/Ghost-Downloader-3",
+            "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+            "desc": "下载器的集大成者，一个下载器足矣。",
+            "lang": "Python",
+            "today": 836,
+            "total": 20122
+          },
+          {
+            "repo": "zhouxiaoka/autoclip",
+            "url": "https://github.com/zhouxiaoka/autoclip",
+            "desc": "开源版 OpusClip：本地优先、零订阅的 AI 长视频切短视频工具，自动生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels、Shorts。",
+            "lang": "Python",
+            "today": 718,
+            "total": 17777
+          }
+        ]
+      },
+      "2026-11-30": {
+        "date": "2026-11-30",
+        "snapshot": "2026-11-30 16:44（GMT+8）",
+        "fetch": "官方页面直取（Python urllib 请求 github.com/trending?since=daily/weekly/monthly + 正则解析 article.Box-row；未走 Search API）",
+        "repos": [
+          {
+            "repo": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter",
+            "desc": "面向 Claude Code 的漏洞 hunting / 红队技能包：85 个技能、16 个斜杠命令、24 类漏洞的 681 个已披露报告模式，附企业身份与基础设施攻击矩阵。",
+            "lang": "Python",
+            "today": 1221,
+            "total": 29129,
+            "forks": 2973
+          },
+          {
+            "repo": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers",
+            "desc": "真正可用的 agentic 技能框架与软件开发方法论。",
+            "lang": "Shell",
+            "today": 826,
+            "total": 330189,
+            "forks": 29426
+          },
+          {
+            "repo": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything",
+            "desc": "让所有软件变成 Agent-Native：CLI-Hub 把任意软件封装为命令行接口。",
+            "lang": "Python",
+            "today": 622,
+            "total": 68450,
+            "forks": 6368
+          },
+          {
+            "repo": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind",
+            "desc": "两小时从 0 训出你的 64M 大模型，中文教程齐全。",
+            "lang": "Python",
+            "today": 353,
+            "total": 73278,
+            "forks": 9684
+          },
+          {
+            "repo": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins",
+            "desc": "Cursor 插件规范与官方插件集。",
+            "lang": "TypeScript",
+            "today": 175,
+            "total": 20479,
+            "forks": 2400
+          },
+          {
+            "repo": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "desc": "让 Agent 更聪明的数据基础设施：一个 API 搜索、抓取并访问 550+ 数据源。",
+            "lang": "TypeScript",
+            "today": 655,
+            "total": 213246,
+            "forks": 11335
+          },
+          {
+            "repo": "nginx/nginx",
+            "url": "https://github.com/nginx/nginx",
+            "desc": "NGINX 开源官方仓库。",
+            "lang": "C",
+            "today": 94,
+            "total": 33925,
+            "forks": 8603
+          },
+          {
+            "repo": "openvinotoolkit/openvino",
+            "url": "https://github.com/openvinotoolkit/openvino",
+            "desc": "用于优化与部署 AI 推理的开源工具套件。",
+            "lang": "C++",
+            "today": 101,
+            "total": 13217,
+            "forks": 3939
+          },
+          {
+            "repo": "cathrynlavery/diagram-design",
+            "url": "https://github.com/cathrynlavery/diagram-design",
+            "desc": "面向 Claude Code / Codex / Copilot / Cursor 的编辑级示意图设计，52 种图表类型，自包含 HTML+SVG，无阴影、拒绝 Mermaid 味。",
+            "lang": "HTML",
+            "today": 530,
+            "total": 75757,
+            "forks": 5223
+          },
+          {
+            "repo": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "desc": "跨 Reddit、X、YouTube、HN、Polymarket 和全网调研任意话题，再综合出有依据的摘要。",
+            "lang": "Python",
+            "today": 552,
+            "total": 77771,
+            "forks": 6987
+          },
+          {
+            "repo": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
+            "lang": "TypeScript",
+            "today": 332,
+            "total": 14550,
+            "forks": 1763
+          },
+          {
+            "repo": "mjmirza/app-store-compliance",
+            "url": "https://github.com/mjmirza/app-store-compliance",
+            "desc": "规避 App Store / Google Play 拒审：128 种拒审模式与修复、隐私清单与数据安全检查、117 个合规截止日期，附 AI 编程助手技能。",
+            "lang": "Shell",
+            "today": 715,
+            "total": 9366,
+            "forks": 774
+          },
+          {
+            "repo": "Tracer-Cloud/opensre",
+            "url": "https://github.com/Tracer-Cloud/opensre",
+            "desc": "面向 CI/CD 可靠性的开源 Agent。",
+            "lang": "Python",
+            "today": 309,
+            "total": 16822,
+            "forks": 2285
+          },
+          {
+            "repo": "toeverything/AFFiNE",
+            "url": "https://github.com/toeverything/AFFiNE",
+            "desc": "不只是 Notion 和 Miro：下一代知识库，把规划、整理、创作合到一起，隐私优先、开源、可定制。",
+            "lang": "TypeScript",
+            "today": 458,
+            "total": 80538,
+            "forks": 6016
+          },
+          {
+            "repo": "XiaoYouChR/Ghost-Downloader-3",
+            "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+            "desc": "下载器的集大成者，一个下载器足矣。",
+            "lang": "Python",
+            "today": 614,
+            "total": 21477,
+            "forks": 1463
+          },
+          {
+            "repo": "zhouxiaoka/autoclip",
+            "url": "https://github.com/zhouxiaoka/autoclip",
+            "desc": "开源版 OpusClip：本地优先、零订阅的 AI 长视频切短视频工具，自动生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels、Shorts。",
+            "lang": "Python",
+            "today": 557,
+            "total": 19004,
+            "forks": 2717
+          }
+        ]
+      }
+    },
+    "weekly": {
+      "2026-11-30": {
+        "date": "2026-11-30",
+        "snapshot": "",
+        "fetch": "官方 Trending 周榜",
+        "repos": [
+          {
+            "repo": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+            "lang": "TypeScript",
+            "today": 1370,
+            "total": 15761,
+            "forks": 1428
+          },
+          {
+            "repo": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
+            "lang": "TypeScript",
+            "today": 2387,
+            "total": 14550,
+            "forks": 1763
+          },
+          {
+            "repo": "GoogleChrome/modern-web-guidance-src",
+            "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+            "desc": "Keep your coding agent up to date with the latest web best practices",
+            "lang": "TypeScript",
+            "today": 1662,
+            "total": 11843,
+            "forks": 808
+          },
+          {
+            "repo": "n8n-io/nod",
+            "url": "https://github.com/n8n-io/nod",
+            "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+            "lang": "TypeScript",
+            "today": 2065,
+            "total": 5385,
+            "forks": 790
+          },
+          {
+            "repo": "alibaba/open-code-review",
+            "url": "https://github.com/alibaba/open-code-review",
+            "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+            "lang": "Go",
+            "today": 1958,
+            "total": 57343,
+            "forks": 4654
+          },
+          {
+            "repo": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "desc": "跨 Reddit、X、YouTube、HN、Polymarket 和全网调研任意话题，再综合出有依据的摘要。",
+            "lang": "Python",
+            "today": 4898,
+            "total": 77771,
+            "forks": 6987
+          },
+          {
+            "repo": "ChromeDevTools/chrome-devtools-mcp",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+            "desc": "Chrome DevTools for coding agents",
+            "lang": "TypeScript",
+            "today": 1061,
+            "total": 59881,
+            "forks": 4834
+          },
+          {
+            "repo": "tradermonty/claude-trading-skills",
+            "url": "https://github.com/tradermonty/claude-trading-skills",
+            "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+            "lang": "Python",
+            "today": 1220,
+            "total": 9142,
+            "forks": 1548
+          },
+          {
+            "repo": "ag-ui-protocol/ag-ui",
+            "url": "https://github.com/ag-ui-protocol/ag-ui",
+            "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+            "lang": "TypeScript",
+            "today": 1035,
+            "total": 22209,
+            "forks": 2125
+          },
+          {
+            "repo": "meta/astryx",
+            "url": "https://github.com/meta/astryx",
+            "desc": "An open source design system that's fully customizable and agent ready",
+            "lang": "TypeScript",
+            "today": 1803,
+            "total": 33979,
+            "forks": 2651
+          },
+          {
+            "repo": "pookjw/HermesEnabler",
+            "url": "https://github.com/pookjw/HermesEnabler",
+            "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+            "lang": "Objective-C",
+            "today": 251,
+            "total": 2667,
+            "forks": 214
+          },
+          {
+            "repo": "we-promise/sure",
+            "url": "https://github.com/we-promise/sure",
+            "desc": "The personal finance app for everyone (by everyone)",
+            "lang": "Ruby",
+            "today": 1190,
+            "total": 18498,
+            "forks": 1589
+          },
+          {
+            "repo": "obsidianmd/obsidian-skills",
+            "url": "https://github.com/obsidianmd/obsidian-skills",
+            "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+            "lang": "Shell",
+            "today": 1465,
+            "total": 55163,
+            "forks": 3921
+          },
+          {
+            "repo": "dream-num/univer",
+            "url": "https://github.com/dream-num/univer",
+            "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+            "lang": "TypeScript",
+            "today": 1068,
+            "total": 32190,
+            "forks": 2856
+          },
+          {
+            "repo": "kajisho5/ffmpeg-skill",
+            "url": "https://github.com/kajisho5/ffmpeg-skill",
+            "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+            "lang": "Python",
+            "today": 3016,
+            "total": 12804,
+            "forks": 1033
+          }
+        ]
+      }
+    },
+    "monthly": {
+      "2026-11-30": {
+        "date": "2026-11-30",
+        "snapshot": "",
+        "fetch": "官方 Trending 月榜",
+        "repos": [
+          {
+            "repo": "Nutlope/hallmark",
+            "url": "https://github.com/Nutlope/hallmark",
+            "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+            "lang": "CSS",
+            "today": 21544,
+            "total": 63211,
+            "forks": 3505
+          },
+          {
+            "repo": "cloudflare/security-audit-skill",
+            "url": "https://github.com/cloudflare/security-audit-skill",
+            "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+            "lang": "JavaScript",
+            "today": 27928,
+            "total": 80258,
+            "forks": 5463
+          },
+          {
+            "repo": "milind-soni/OpenMausBot",
+            "url": "https://github.com/milind-soni/OpenMausBot",
+            "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+            "lang": "TypeScript",
+            "today": 22104,
+            "total": 29187,
+            "forks": 4149
+          },
+          {
+            "repo": "pingdotgg/t3code",
+            "url": "https://github.com/pingdotgg/t3code",
+            "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+            "lang": "TypeScript",
+            "today": 52556,
+            "total": 84367,
+            "forks": 14781
+          },
+          {
+            "repo": "anthropics/skills",
+            "url": "https://github.com/anthropics/skills",
+            "desc": "Public repository for Agent Skills",
+            "lang": "Python",
+            "today": 18120,
+            "total": 202498,
+            "forks": 23705
+          },
+          {
+            "repo": "thedotmack/claude-mem",
+            "url": "https://github.com/thedotmack/claude-mem",
+            "desc": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+            "lang": "TypeScript",
+            "today": 16982,
+            "total": 120725,
+            "forks": 10505
+          },
+          {
+            "repo": "Jakeschincariol/instagram-agent-skill",
+            "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+            "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+            "lang": "Python",
+            "today": 6697,
+            "total": 10501,
+            "forks": 1719
+          },
+          {
+            "repo": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+            "lang": "TypeScript",
+            "today": 5980,
+            "total": 15761,
+            "forks": 1428
+          },
+          {
+            "repo": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+            "lang": "JavaScript",
+            "today": 43076,
+            "total": 91028,
+            "forks": 2585
+          },
+          {
+            "repo": "HKUDS/DeepTutor",
+            "url": "https://github.com/HKUDS/DeepTutor",
+            "desc": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+            "lang": "Python",
+            "today": 15346,
+            "total": 64410,
+            "forks": 7761
+          },
+          {
+            "repo": "yetone/magpie",
+            "url": "https://github.com/yetone/magpie",
+            "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+            "lang": "Go",
+            "today": 18389,
+            "total": 43468,
+            "forks": 3990
+          },
+          {
+            "repo": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable",
+            "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+            "lang": "Rust",
+            "today": 24980,
+            "total": 119177,
+            "forks": 7143
+          },
+          {
+            "repo": "sherlock-project/sherlock",
+            "url": "https://github.com/sherlock-project/sherlock",
+            "desc": "Hunt down social media accounts by username across social networks",
+            "lang": "Python",
+            "today": 24380,
+            "total": 119423,
+            "forks": 13609
+          },
+          {
+            "repo": "AgriciDaniel/claude-seo",
+            "url": "https://github.com/AgriciDaniel/claude-seo",
+            "desc": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+            "lang": "Python",
+            "today": 9620,
+            "total": 33400,
+            "forks": 4029
+          },
+          {
+            "repo": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
+            "lang": "TypeScript",
+            "today": 5529,
+            "total": 14550,
+            "forks": 1763
+          },
+          {
+            "repo": "heygen-com/hyperframes",
+            "url": "https://github.com/heygen-com/hyperframes",
+            "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "lang": "TypeScript",
+            "today": 17617,
+            "total": 92948,
+            "forks": 8690
+          },
+          {
+            "repo": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter",
+            "desc": "面向 Claude Code 的漏洞 hunting / 红队技能包：85 个技能、16 个斜杠命令、24 类漏洞的 681 个已披露报告模式，附企业身份与基础设施攻击矩阵。",
+            "lang": "Python",
+            "today": 22883,
+            "total": 29129,
+            "forks": 2973
+          },
+          {
+            "repo": "kajisho5/ffmpeg-skill",
+            "url": "https://github.com/kajisho5/ffmpeg-skill",
+            "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+            "lang": "Python",
+            "today": 8756,
+            "total": 12804,
+            "forks": 1033
+          },
+          {
+            "repo": "vercel-labs/agent-browser",
+            "url": "https://github.com/vercel-labs/agent-browser",
+            "desc": "Browser automation CLI for AI agents",
+            "lang": "Rust",
+            "today": 9951,
+            "total": 54706,
+            "forks": 3812
+          }
+        ]
+      }
+    }
+  },
   "snapshots": {
     "2026-11-28": {
       "date": "2026-11-28",
@@ -208,8 +832,8 @@ window.PORTAL_DATA = {
     },
     "2026-11-30": {
       "date": "2026-11-30",
-      "snapshot": "2026-11-30 16:17（GMT+8）",
-      "fetch": "官方页面直取（Python urllib 请求 github.com/trending?since=daily + 正则解析 article.Box-row；未走 Search API）",
+      "snapshot": "2026-11-30 16:44（GMT+8）",
+      "fetch": "官方页面直取（Python urllib 请求 github.com/trending?since=daily/weekly/monthly + 正则解析 article.Box-row；未走 Search API）",
       "repos": [
         {
           "repo": "elementalsouls/Claude-BugHunter",
@@ -217,8 +841,8 @@ window.PORTAL_DATA = {
           "desc": "面向 Claude Code 的漏洞 hunting / 红队技能包：85 个技能、16 个斜杠命令、24 类漏洞的 681 个已披露报告模式，附企业身份与基础设施攻击矩阵。",
           "lang": "Python",
           "today": 1221,
-          "total": 29098,
-          "forks": 2971
+          "total": 29129,
+          "forks": 2973
         },
         {
           "repo": "obra/superpowers",
@@ -226,8 +850,8 @@ window.PORTAL_DATA = {
           "desc": "真正可用的 agentic 技能框架与软件开发方法论。",
           "lang": "Shell",
           "today": 826,
-          "total": 330167,
-          "forks": 29424
+          "total": 330189,
+          "forks": 29426
         },
         {
           "repo": "HKUDS/CLI-Anything",
@@ -235,8 +859,8 @@ window.PORTAL_DATA = {
           "desc": "让所有软件变成 Agent-Native：CLI-Hub 把任意软件封装为命令行接口。",
           "lang": "Python",
           "today": 622,
-          "total": 68439,
-          "forks": 6364
+          "total": 68450,
+          "forks": 6368
         },
         {
           "repo": "jingyaogong/minimind",
@@ -244,8 +868,8 @@ window.PORTAL_DATA = {
           "desc": "两小时从 0 训出你的 64M 大模型，中文教程齐全。",
           "lang": "Python",
           "today": 353,
-          "total": 73261,
-          "forks": 9679
+          "total": 73278,
+          "forks": 9684
         },
         {
           "repo": "cursor/plugins",
@@ -253,8 +877,8 @@ window.PORTAL_DATA = {
           "desc": "Cursor 插件规范与官方插件集。",
           "lang": "TypeScript",
           "today": 175,
-          "total": 20475,
-          "forks": 2397
+          "total": 20479,
+          "forks": 2400
         },
         {
           "repo": "firecrawl/firecrawl",
@@ -262,8 +886,8 @@ window.PORTAL_DATA = {
           "desc": "让 Agent 更聪明的数据基础设施：一个 API 搜索、抓取并访问 550+ 数据源。",
           "lang": "TypeScript",
           "today": 655,
-          "total": 213230,
-          "forks": 11333
+          "total": 213246,
+          "forks": 11335
         },
         {
           "repo": "nginx/nginx",
@@ -271,8 +895,8 @@ window.PORTAL_DATA = {
           "desc": "NGINX 开源官方仓库。",
           "lang": "C",
           "today": 94,
-          "total": 33920,
-          "forks": 8601
+          "total": 33925,
+          "forks": 8603
         },
         {
           "repo": "openvinotoolkit/openvino",
@@ -280,7 +904,7 @@ window.PORTAL_DATA = {
           "desc": "用于优化与部署 AI 推理的开源工具套件。",
           "lang": "C++",
           "today": 101,
-          "total": 13213,
+          "total": 13217,
           "forks": 3939
         },
         {
@@ -289,8 +913,8 @@ window.PORTAL_DATA = {
           "desc": "面向 Claude Code / Codex / Copilot / Cursor 的编辑级示意图设计，52 种图表类型，自包含 HTML+SVG，无阴影、拒绝 Mermaid 味。",
           "lang": "HTML",
           "today": 530,
-          "total": 75740,
-          "forks": 5219
+          "total": 75757,
+          "forks": 5223
         },
         {
           "repo": "mvanhorn/last30days-skill",
@@ -298,8 +922,8 @@ window.PORTAL_DATA = {
           "desc": "跨 Reddit、X、YouTube、HN、Polymarket 和全网调研任意话题，再综合出有依据的摘要。",
           "lang": "Python",
           "today": 552,
-          "total": 77752,
-          "forks": 6984
+          "total": 77771,
+          "forks": 6987
         },
         {
           "repo": "google-labs-code/stitch-skills",
@@ -307,8 +931,8 @@ window.PORTAL_DATA = {
           "desc": "配合 Stitch MCP Server 的 Agent Skills 库，遵循开放标准，兼容 Gemini CLI、Claude Code、Cursor 等。",
           "lang": "TypeScript",
           "today": 332,
-          "total": 14538,
-          "forks": 1760
+          "total": 14550,
+          "forks": 1763
         },
         {
           "repo": "mjmirza/app-store-compliance",
@@ -316,7 +940,7 @@ window.PORTAL_DATA = {
           "desc": "规避 App Store / Google Play 拒审：128 种拒审模式与修复、隐私清单与数据安全检查、117 个合规截止日期，附 AI 编程助手技能。",
           "lang": "Shell",
           "today": 715,
-          "total": 9359,
+          "total": 9366,
           "forks": 774
         },
         {
@@ -325,8 +949,8 @@ window.PORTAL_DATA = {
           "desc": "面向 CI/CD 可靠性的开源 Agent。",
           "lang": "Python",
           "today": 309,
-          "total": 16815,
-          "forks": 2283
+          "total": 16822,
+          "forks": 2285
         },
         {
           "repo": "toeverything/AFFiNE",
@@ -334,8 +958,8 @@ window.PORTAL_DATA = {
           "desc": "不只是 Notion 和 Miro：下一代知识库，把规划、整理、创作合到一起，隐私优先、开源、可定制。",
           "lang": "TypeScript",
           "today": 458,
-          "total": 80530,
-          "forks": 6013
+          "total": 80538,
+          "forks": 6016
         },
         {
           "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -343,8 +967,8 @@ window.PORTAL_DATA = {
           "desc": "下载器的集大成者，一个下载器足矣。",
           "lang": "Python",
           "today": 614,
-          "total": 21453,
-          "forks": 1460
+          "total": 21477,
+          "forks": 1463
         },
         {
           "repo": "zhouxiaoka/autoclip",
@@ -352,8 +976,8 @@ window.PORTAL_DATA = {
           "desc": "开源版 OpusClip：本地优先、零订阅的 AI 长视频切短视频工具，自动生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels、Shorts。",
           "lang": "Python",
           "today": 557,
-          "total": 18976,
-          "forks": 2714
+          "total": 19004,
+          "forks": 2717
         }
       ]
     }
