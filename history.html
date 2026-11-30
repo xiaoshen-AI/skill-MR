@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>历史记录 · GitHub 热门项目商机站</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">🔥</div>
+      <div>
+        <h1>GitHub 热门项目商机站</h1>
+        <div class="sub">每日榜单 · 涨势追踪 · 普通人可落地的赚钱方向</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="badge-live"><span class="dot"></span> 共 <b id="periodCount">—</b> 期存档</span>
+      <button class="theme-btn" id="themeBtn">🌙 深色</button>
+    </div>
+    <nav class="tabs">
+      <a href="index.html" data-nav="home">📊 首页</a>
+      <a href="opportunities.html" data-nav="opp">💰 商机方案</a>
+      <a href="history.html" data-nav="hist">🗂️ 历史记录</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="sec-head"><h2>历史快照</h2><span class="en">Archive</span></div>
+    <div class="note">点日期切换查看该期完整数据。历史随每日任务自动累积。</div>
+    <div class="datebar" id="datebar"></div>
+    <div class="pager">
+      <button id="prevBtn">← 更新一期</button>
+      <span class="cur" id="pagerCur"></span>
+      <button id="nextBtn">更早一期 →</button>
+    </div>
+  </section>
+
+  <div id="detail">
+    <section>
+      <div class="sec-head"><h2>数据速览</h2><span class="en" id="dDate"></span></div>
+      <div class="metabar" id="dMeta"></div>
+      <div class="kpis" id="kpis"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>重要信号</h2><span class="en">Signals</span></div>
+      <div class="signals" id="signals"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>完整榜单</h2><span class="en">Trending List</span></div>
+      <div class="rows" id="rows"></div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>涨势最猛 Top 10</h2><span class="en">Top 10</span></div>
+      <div class="bars" id="bars"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  数据源：GitHub 官方 Trending 日榜 · 商机方向为模式推演，非投资建议<br>
+  <span id="genTime"></span>
+</footer>
+
+<script src="data/portal_data.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  GH.initNav('hist');
+  const D = GH.D;
+  const periods = D.meta.periods;
+  let idx = 0; // 0 = 最新
+  document.getElementById('periodCount').textContent = periods.length;
+  document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
+
+  function render(){
+    const date = periods[idx];
+    const snap = D.snapshots[date];
+    // 日期胶囊
+    document.getElementById('datebar').innerHTML = periods.map((d,i)=>
+      '<div class="datepill ' + (i===idx?'active':'') + '" data-i="'+i+'">' +
+        d + ' ' + GH.weekday(d) + (i===0?' · 最新':'') + '</div>').join('');
+    GH.$$('.datepill').forEach(el=>el.addEventListener('click',()=>{
+      idx = +el.getAttribute('data-i'); render();
+    }));
+    // 翻页
+    document.getElementById('pagerCur').textContent = '第 ' + (idx+1) + ' / ' + periods.length + ' 期';
+    document.getElementById('prevBtn').disabled = idx<=0;
+    document.getElementById('nextBtn').disabled = idx>=periods.length-1;
+    // 元信息
+    document.getElementById('dDate').textContent = date + ' ' + GH.weekday(date);
+    document.getElementById('dMeta').innerHTML =
+      '<span>📅 ' + date + '</span>' +
+      '<span>🕐 ' + GH.esc(snap.snapshot||'—') + '</span>' +
+      '<span>🔎 ' + GH.esc(snap.fetch||'—') + '</span>';
+    GH.renderKpis(date);
+    GH.renderSignals(date);
+    GH.renderRows(date);
+    GH.renderBars(date);
+  }
+  document.getElementById('prevBtn').addEventListener('click',()=>{ if(idx>0){idx--;render();} });
+  document.getElementById('nextBtn').addEventListener('click',()=>{ if(idx<periods.length-1){idx++;render();} });
+  render();
+})();
+</script>
+</body>
+</html>
