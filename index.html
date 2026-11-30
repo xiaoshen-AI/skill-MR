@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GitHub 热门项目商机站 · 最新一期</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">🔥</div>
+      <div>
+        <h1>GitHub 热门项目商机站</h1>
+        <div class="sub">每日榜单 · 涨势追踪 · 普通人可落地的赚钱方向</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="badge-live"><span class="dot"></span> 最新一期 <b id="latestDate">—</b></span>
+      <span id="snapTime" style="opacity:.82"></span>
+      <button class="theme-btn" id="themeBtn">🌙 深色</button>
+    </div>
+    <nav class="tabs">
+      <a href="index.html" data-nav="home">📊 首页</a>
+      <a href="opportunities.html" data-nav="opp">💰 商机方案</a>
+      <a href="history.html" data-nav="hist">🗂️ 历史记录</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="sec-head"><h2>数据速览</h2><span class="en">Overview</span></div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>重要信号</h2><span class="en">Signals</span></div>
+    <div class="note">对比上一期，自动标出逆势黑马、整体涨跌与冠军变化。</div>
+    <div class="signals" id="signals"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>今日完整榜单</h2><span class="en">Trending List</span></div>
+    <div class="note">按官方 Trending 日榜顺序排列，项目名可点击跳转 GitHub。数据为当日快照。</div>
+    <div class="rows" id="rows"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>涨势最猛 Top 10</h2><span class="en">Top 10 by Growth</span></div>
+    <div class="bars" id="bars"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>商机速递</h2><span class="en">Opportunities</span></div>
+    <div class="note">基于当日上榜模式推演，完整拆解见「商机方案」页。</div>
+    <div id="oppTeaser"></div>
+  </section>
+</main>
+
+<footer>
+  数据源：GitHub 官方 Trending 日榜 · 商机方向为模式推演，非投资建议 · 收益因人而异，需亲自验证<br>
+  <span id="genTime"></span>
+</footer>
+
+<script src="data/portal_data.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  GH.initNav('home');
+  const D = GH.D, date = D.meta.periods[0];
+  document.getElementById('snapTime').textContent = D.snapshots[date].snapshot || '';
+  document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
+  GH.renderKpis(date);
+  GH.renderSignals(date);
+  GH.renderRows(date);
+  GH.renderBars(date);
+  // 商机速递：只显示最快回本的前两个
+  const plans = D.plans.slice().sort((a,b)=>a.sort_key-b.sort_key).slice(0,2);
+  document.getElementById('oppTeaser').innerHTML =
+    plans.map(p=>'<div class="plan" style="margin-bottom:10px"><div class="ph">'+
+      '<div class="ptitle">'+GH.esc(p.title)+'</div><span class="fast">⚡ '+GH.esc(p.payback.split('。')[0])+'</span></div>'+
+      '<div class="pattern">'+GH.esc(p.pattern)+'</div></div>').join('') +
+    '<a href="opportunities.html" style="display:inline-block;margin-top:6px;font-weight:700">查看全部 '+D.plans.length+' 个方案 →</a>';
+})();
+</script>
+</body>
+</html>
