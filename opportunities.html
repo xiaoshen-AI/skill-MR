@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>商机方案 · GitHub 热门项目商机站</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">🔥</div>
+      <div>
+        <h1>GitHub 热门项目商机站</h1>
+        <div class="sub">每日榜单 · 涨势追踪 · 普通人可落地的赚钱方向</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="badge-live"><span class="dot"></span> 数据截至 <b id="latestDate">—</b></span>
+      <button class="theme-btn" id="themeBtn">🌙 深色</button>
+    </div>
+    <nav class="tabs">
+      <a href="index.html" data-nav="home">📊 首页</a>
+      <a href="opportunities.html" data-nav="opp">💰 商机方案</a>
+      <a href="history.html" data-nav="hist">🗂️ 历史记录</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="sec-head"><h2>普通人能落地的赚钱方向</h2><span class="en">Opportunity Plans</span></div>
+    <div class="note">
+      前提：普适、谁都能做、几块钱起步、坚持就有收入，不绑定任何职业。
+      基于当日上榜项目暴露的模式推演，按「多久见回头钱」从快到慢排序。
+    </div>
+    <div class="tip" id="tip"></div>
+    <div id="plans"></div>
+  </section>
+</main>
+
+<footer>
+  商机方向为模式推演，非投资建议 · 收益因人而异，需亲自验证 · 门槛与回本时间为估算<br>
+  <span id="genTime"></span>
+</footer>
+
+<script src="data/portal_data.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  GH.initNav('opp');
+  const D = GH.D;
+  const plans = D.plans.slice().sort((a,b)=>a.sort_key-b.sort_key);
+  const fastest = plans.filter(p=>p.sort_key===plans[0].sort_key);
+  document.getElementById('tip').innerHTML = '⚡ <b>最先能试手的两个：</b>' +
+    fastest.map(p=>GH.esc(p.title)).join(' ／ ') +
+    '。想快点见钱就从这两个开始；想「坚持出复利」再看后面的订阅 / 内容类。';
+  document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
+  GH.renderPlans();
+})();
+</script>
+</body>
+</html>
