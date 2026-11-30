@@ -31,7 +31,8 @@
 <main class="wrap">
   <section>
     <div class="sec-head"><h2>历史快照</h2><span class="en">Archive</span></div>
-    <div class="note">点日期切换查看该期完整数据。历史随每日任务自动累积。</div>
+    <div class="note">先选「日榜/周榜/月榜」，再点日期查看该期完整数据。历史随每日任务自动累积。</div>
+    <div class="dimbar" id="dimbar"></div>
     <div class="datebar" id="datebar"></div>
     <div class="pager">
       <button id="prevBtn">← 更新一期</button>
@@ -62,7 +63,7 @@
 </main>
 
 <footer>
-  数据源：GitHub 官方 Trending 日榜 · 商机方向为模式推演，非投资建议<br>
+  数据源：GitHub 官方 Trending 日榜/周榜/月榜 · 商机方向为模式推演，非投资建议<br>
   <span id="genTime"></span>
 </footer>
 
@@ -72,14 +73,31 @@
 (function(){
   GH.initNav('hist');
   const D = GH.D;
-  const periods = D.meta.periods;
+  let curDim = 'daily';
   let idx = 0; // 0 = 最新
-  document.getElementById('periodCount').textContent = periods.length;
   document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
 
   function render(){
+    GH.renderDimBar('dimbar', curDim, d=>{ curDim = d; idx = 0; render(); });
+    const periods = GH.periodsOf(curDim);
+    document.getElementById('periodCount').textContent = periods.length;
+
+    // 该维度无数据
+    if (!periods.length){
+      document.getElementById('datebar').innerHTML = '<div class="note">该维度暂无数据，等待每日任务累积。</div>';
+      document.getElementById('pagerCur').textContent = '—';
+      document.getElementById('prevBtn').disabled = true;
+      document.getElementById('nextBtn').disabled = true;
+      document.getElementById('dDate').textContent = GH.DIM_LABEL[curDim].name + ' · 暂无数据';
+      document.getElementById('dMeta').innerHTML = '';
+      GH.renderKpis(null, curDim); GH.renderSignals(null, curDim);
+      GH.renderRows(null, null, curDim); GH.renderBars(null, curDim);
+      return;
+    }
+
+    if (idx >= periods.length) idx = periods.length - 1;
     const date = periods[idx];
-    const snap = D.snapshots[date];
+    const snap = GH.snapOf(date, curDim);
     // 日期胶囊
     document.getElementById('datebar').innerHTML = periods.map((d,i)=>
       '<div class="datepill ' + (i===idx?'active':'') + '" data-i="'+i+'">' +
@@ -88,7 +106,7 @@
       idx = +el.getAttribute('data-i'); render();
     }));
     // 翻页
-    document.getElementById('pagerCur').textContent = '第 ' + (idx+1) + ' / ' + periods.length + ' 期';
+    document.getElementById('pagerCur').textContent = GH.DIM_LABEL[curDim].name + ' 第 ' + (idx+1) + ' / ' + periods.length + ' 期';
     document.getElementById('prevBtn').disabled = idx<=0;
     document.getElementById('nextBtn').disabled = idx>=periods.length-1;
     // 元信息
@@ -97,13 +115,13 @@
       '<span>📅 ' + date + '</span>' +
       '<span>🕐 ' + GH.esc(snap.snapshot||'—') + '</span>' +
       '<span>🔎 ' + GH.esc(snap.fetch||'—') + '</span>';
-    GH.renderKpis(date);
-    GH.renderSignals(date);
-    GH.renderRows(date);
-    GH.renderBars(date);
+    GH.renderKpis(date, curDim);
+    GH.renderSignals(date, curDim);
+    GH.renderRows(date, null, curDim);
+    GH.renderBars(date, curDim);
   }
   document.getElementById('prevBtn').addEventListener('click',()=>{ if(idx>0){idx--;render();} });
-  document.getElementById('nextBtn').addEventListener('click',()=>{ if(idx<periods.length-1){idx++;render();} });
+  document.getElementById('nextBtn').addEventListener('click',()=>{ if(idx<GH.periodsOf(curDim).length-1){idx++;render();} });
   render();
 })();
 </script>
