@@ -1,10 +1,24 @@
-/* GitHub 热门项目商机站 —— 共享逻辑 */
+/* GitHub 热门项目商机站 —— 共享逻辑（支持 日榜/周榜/月榜 三维度） */
 (function () {
   'use strict';
 
   const D = window.PORTAL_DATA;
   const $ = (s, root) => (root || document).querySelector(s);
   const $$ = (s, root) => Array.from((root || document).querySelectorAll(s));
+
+  const DIMS = (D && D.meta && D.meta.dims) || ['daily', 'weekly', 'monthly'];
+  // 默认结构；dimLabels 数据里可能是字符串（仅 name），只取 name 覆盖，保留 gain/unit
+  const DIM_LABEL = {
+    daily: { name: '日榜', gain: '今日新增', unit: '日' },
+    weekly: { name: '周榜', gain: '本周新增', unit: '周' },
+    monthly: { name: '月榜', gain: '本月新增', unit: '月' }
+  };
+  const _dl = (D && D.meta && D.meta.dimLabels) || {};
+  DIMS.forEach(d => {
+    const v = _dl[d];
+    if (typeof v === 'string') DIM_LABEL[d].name = v;
+    else if (v && typeof v === 'object') Object.assign(DIM_LABEL[d], v);
+  });
 
   function fmt(n) { return Number(n).toLocaleString('en-US'); }
   function esc(s) {
@@ -23,6 +37,26 @@
   function weekday(d) {
     const dt = new Date(d + 'T00:00:00');
     return WEEK[dt.getDay()];
+  }
+
+  // 某维度的日期列表（倒序），无数据则空数组
+  function periodsOf(dim) {
+    dim = dim || 'daily';
+    const r = D.rankings && D.rankings[dim];
+    return r ? Object.keys(r).sort().reverse() : [];
+  }
+  // 某维度某期快照（带兼容别名）
+  function snapOf(date, dim) {
+    dim = dim || 'daily';
+    const r = D.rankings && D.rankings[dim];
+    if (r && r[date]) return r[date];
+    if (dim === 'daily' && D.snapshots && D.snapshots[date]) return D.snapshots[date];
+    return null;
+  }
+  // 某维度最新一期
+  function latestOf(dim) {
+    const ps = periodsOf(dim);
+    return ps.length ? ps[0] : null;
   }
 
   // 主题
@@ -52,25 +86,44 @@
     }
   }
 
-  // 找某期的前一期（日期更早、最近的一份）
-  function priorOf(date) {
-    const idx = D.meta.periods.indexOf(date);
-    if (idx < 0 || idx + 1 >= D.meta.periods.length) return null;
-    return D.meta.periods[idx + 1];
+  // 维度切换控件：渲染到容器，点击回调 onChange(dim)
+  function renderDimBar(containerId, activeDim, onChange) {
+    const box = document.getElementById(containerId);
+    if (!box) return;
+    box.innerHTML = DIMS.map(d => {
+      const label = DIM_LABEL[d] && DIM_LABEL[d].name ? DIM_LABEL[d].name : d;
+      const cnt = periodsOf(d).length;
+      return '<button class="dim-btn' + (d === activeDim ? ' active' : '') +
+        '" data-dim="' + d + '"' + (cnt === 0 ? ' disabled title="该维度暂无数据"' : '') + '>' +
+        label + (cnt ? ' <small>' + cnt + '</small>' : ' —') + '</button>';
+    }).join('');
+    $$('.dim-btn', box).forEach(b => b.addEventListener('click', () => {
+      onChange(b.getAttribute('data-dim'));
+    }));
   }
 
-  // 计算三张重要信号卡
-  function computeSignals(date) {
-    const cur = D.snapshots[date];
-    const pdate = priorOf(date);
+  // 找某维度某期的前一期（同维度、日期更早、最近的一份）
+  function priorOf(date, dim) {
+    dim = dim || 'daily';
+    const ps = periodsOf(dim);
+    const idx = ps.indexOf(date);
+    if (idx < 0 || idx + 1 >= ps.length) return null;
+    return ps[idx + 1];
+  }
+
+  // 计算三张重要信号卡（同维度对比）
+  function computeSignals(date, dim) {
+    dim = dim || 'daily';
+    const cur = snapOf(date, dim);
+    if (!cur) return null;
+    const pdate = priorOf(date, dim);
     if (!pdate) return null;
-    const prev = D.snapshots[pdate];
+    const prev = snapOf(pdate, dim);
     const cm = {}, pm = {};
     cur.repos.forEach(r => cm[r.repo] = r.today);
     prev.repos.forEach(r => pm[r.repo] = r.today);
     const common = Object.keys(cm).filter(k => pm[k] != null);
 
-    // 逆势黑马：涨幅最高者
     let hero = null;
     common.forEach(k => {
       const p = pct(cm[k], pm[k]);
@@ -78,12 +131,10 @@
       if (!hero || p > hero.pct) hero = { repo: k, now: cm[k], before: pm[k], pct: p };
     });
 
-    // 整体涨跌
     const cSum = cur.repos.reduce((a, r) => a + r.today, 0);
     const pSum = prev.repos.reduce((a, r) => a + r.today, 0);
     const totalPct = pct(cSum, pSum);
 
-    // 冠军 + 跌幅最大
     const champ = cur.repos.reduce((a, b) => b.today > a.today ? b : a);
     const champPct = pct(champ.today, pm[champ.repo]);
     let worst = null;
@@ -100,12 +151,14 @@
     };
   }
 
-  function renderSignals(date) {
+  function renderSignals(date, dim) {
+    dim = dim || 'daily';
     const box = $('#signals');
     if (!box) return;
-    const s = computeSignals(date);
+    const label = DIM_LABEL[dim] || DIM_LABEL.daily;
+    const s = computeSignals(date, dim);
     if (!s) {
-      box.innerHTML = '<div class="signal blue"><h3>无对比基准</h3><p>当前只有一期数据，暂无可对比的历史快照。等下一次抓取后即可显示异动信号。</p></div>';
+      box.innerHTML = '<div class="signal blue"><h3>无对比基准</h3><p>该维度当前只有一期数据，暂无可对比的历史快照。等下一次抓取后即可显示异动信号。</p></div>';
       return;
     }
     const hero = s.hero;
@@ -118,34 +171,43 @@
       '</div>' +
       '<div class="signal orange"><h3>🟠 整体涨跌</h3>' +
         '<div class="val ' + (s.totalPct >= 0 ? 'up' : 'down') + '">' + (s.totalPct >= 0 ? '+' : '') + s.totalPct + '%</div>' +
-        '<p>16 项新增合计 ' + fmt(s.cSum) + '，前一日 ' + fmt(s.pSum) + '</p>' +
-        '<div class="meaning"><b>对找商机的意义：</b>单日波动看趋势不看绝对值，总星仍在累积，日常盯即可。</div>' +
+        '<p>' + label.gain + '合计 ' + fmt(s.cSum) + '，上一' + label.unit + ' ' + fmt(s.pSum) + '</p>' +
+        '<div class="meaning"><b>对找商机的意义：</b>单' + label.unit + '波动看趋势不看绝对值，总星仍在累积，日常盯即可。</div>' +
       '</div>' +
-      '<div class="signal blue"><h3>🔵 冠军退烧</h3>' +
-        '<div class="val ' + (s.champ.pct >= 0 ? 'up' : 'down') + '">' + (s.champ.pct >= 0 ? '+' : '') + s.champ.pct + '%</div>' +
+      '<div class="signal blue"><h3>🔵 冠军变化</h3>' +
+        '<div class="val ' + (s.champ.pct >= 0 ? 'up' : 'down') + '">' + (s.champ.pct == null ? '—' : (s.champ.pct >= 0 ? '+' : '') + s.champ.pct + '%') + '</div>' +
         '<p>冠军 ' + esc(s.champ.repo.split('/')[1]) + ' +' + fmt(s.champ.today) +
           (s.worst ? '；跌幅最大 ' + esc(s.worst.repo.split('/')[1]) + ' ' + s.worst.pct + '%' : '') + '</p>' +
         '<div class="meaning"><b>对找商机的意义：</b>头部格局稳定=跟风窗口收窄，要做就做窄领域、趁早。</div>' +
       '</div>';
   }
 
-  function renderKpis(date) {
+  function renderKpis(date, dim) {
+    dim = dim || 'daily';
     const box = $('#kpis');
     if (!box) return;
-    const snap = D.snapshots[date];
+    const label = DIM_LABEL[dim] || DIM_LABEL.daily;
+    const snap = snapOf(date, dim);
+    if (!snap) {
+      box.innerHTML = '<div class="note">该维度在此日期暂无数据</div>';
+      return;
+    }
     const total = snap.repos.reduce((a, r) => a + r.today, 0);
     const champ = snap.repos.reduce((a, b) => b.today > a.today ? b : a);
     box.innerHTML =
       '<div class="kpi"><b>' + snap.repos.length + '</b><small>上榜项目</small></div>' +
-      '<div class="kpi"><b class="red">+' + fmt(total) + '</b><small>今日新增 star 合计</small></div>' +
-      '<div class="kpi"><b class="red">+' + fmt(champ.today) + '</b><small>单日最高新增（冠军）</small></div>' +
+      '<div class="kpi"><b class="red">+' + fmt(total) + '</b><small>' + label.gain + ' star 合计</small></div>' +
+      '<div class="kpi"><b class="red">+' + fmt(champ.today) + '</b><small>单' + label.unit + '最高（冠军）</small></div>' +
       '<div class="kpi"><b>' + D.plans.length + '</b><small>可落地商机方向</small></div>';
   }
 
-  function renderRows(date, limit) {
+  function renderRows(date, limit, dim) {
+    dim = dim || 'daily';
     const box = $('#rows');
     if (!box) return;
-    let repos = D.snapshots[date].repos.slice();
+    const snap = snapOf(date, dim);
+    if (!snap) { box.innerHTML = '<div class="note">该维度在此日期暂无数据</div>'; return; }
+    let repos = snap.repos.slice();
     if (limit) repos = repos.slice(0, limit);
     box.innerHTML = repos.map((r, i) =>
       '<div class="row">' +
@@ -159,10 +221,13 @@
       '</div>').join('');
   }
 
-  function renderBars(date) {
+  function renderBars(date, dim) {
+    dim = dim || 'daily';
     const box = $('#bars');
     if (!box) return;
-    const top = D.snapshots[date].repos.slice().sort((a, b) => b.today - a.today).slice(0, 10);
+    const snap = snapOf(date, dim);
+    if (!snap || !snap.repos.length) { box.innerHTML = '<div class="note">该维度在此日期暂无数据</div>'; return; }
+    const top = snap.repos.slice().sort((a, b) => b.today - a.today).slice(0, 10);
     const max = top[0].today;
     box.innerHTML = top.map((r, i) =>
       '<div class="bar-row">' +
@@ -195,9 +260,9 @@
       '</div>').join('');
   }
 
-  // 暴露给页面
   window.GH = {
     D, $, $$, fmt, esc, shortDate, weekday, initNav,
+    DIMS, DIM_LABEL, periodsOf, snapOf, latestOf, renderDimBar,
     computeSignals, renderSignals, renderKpis, renderRows, renderBars, renderPlans,
     priorOf
   };
