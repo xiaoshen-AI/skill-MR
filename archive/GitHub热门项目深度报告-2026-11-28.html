@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热门项目深度报告 · 2026-11-28</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --paper:#ffffff; --ink:#1a1d24; --sub:#5b6472;
+    --line:#e4e7ec; --accent:#e5484d; --accent-soft:#fff0f0;
+    --blue:#2563eb; --teal:#0d9488; --amber:#b45309;
+    --hero1:#12161f; --hero2:#1e2735;
+    --shadow:0 1px 3px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.05);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.75; font-size:15px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px 64px}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(135deg,var(--hero1),var(--hero2));
+    color:#fff; padding:48px 0 40px; margin-bottom:32px;
+  }
+  .hero .wrap{padding-bottom:0}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8fa0b8;font-weight:600}
+  .hero h1{font-size:32px;line-height:1.3;margin:10px 0 12px;font-weight:700;letter-spacing:-.01em}
+  .hero .meta{color:#aeb9c9;font-size:13px}
+  .hero .meta b{color:#fff;font-weight:600}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:26px}
+  .hero-stats div span{display:block}
+  .hero-stats .num{font-size:24px;font-weight:700;color:#fff}
+  .hero-stats .lab{font-size:12px;color:#8fa0b8}
+
+  /* SECTION */
+  section{margin-bottom:40px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+  .sec-head h2{font-size:21px;font-weight:700;letter-spacing:-.01em}
+  .sec-head .en{font-size:12px;color:var(--sub);letter-spacing:.08em;text-transform:uppercase}
+
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+
+  /* 结论 */
+  .lead{background:var(--paper);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;
+    padding:20px 24px;box-shadow:var(--shadow)}
+  .lead p{margin-bottom:10px}
+  .lead p:last-child{margin-bottom:0}
+  .hl{background:linear-gradient(transparent 62%,#ffe6a7 62%);font-weight:600}
+
+  /* 四类归类 */
+  .groups{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  .grp{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow)}
+  .grp-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .grp-n{font-size:13px;font-weight:700;color:#fff;border-radius:7px;padding:3px 9px;white-space:nowrap}
+  .grp-c{font-size:12px;font-weight:700;color:var(--sub)}
+  .grp-d{font-size:13px;color:var(--ink);margin-bottom:9px}
+  .grp-l{font-size:12.5px;color:var(--sub);line-height:1.95}
+  .grp-l b{color:var(--ink);font-weight:600}
+
+  /* 条形图 */
+  .bars{padding:24px}
+  .bar-row{display:grid;grid-template-columns:180px 1fr 76px;align-items:center;gap:14px;margin-bottom:16px}
+  .bar-row:last-child{margin-bottom:0}
+  .bar-name{font-size:13px;font-weight:600;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar-track{background:#eef0f4;border-radius:6px;height:26px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:6px;display:flex;align-items:center;padding-left:10px;color:#fff;font-size:12px;font-weight:600}
+  .bar-fill.c1{background:var(--accent)}
+  .bar-fill.c2{background:var(--blue)}
+  .bar-val{font-size:13px;font-weight:700;color:var(--accent);text-align:right}
+  .bar-note{font-size:12px;color:var(--sub);margin-top:14px;text-align:center}
+
+  /* 项目卡 */
+  .proj{margin-bottom:22px;overflow:hidden}
+  .proj-top{display:flex;align-items:flex-start;gap:14px;padding:20px 24px 16px;border-bottom:1px solid var(--line)}
+  .rank{flex:0 0 36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+  .proj-title{flex:1;min-width:0}
+  .proj-title h3{font-size:18px;font-weight:700;line-height:1.4}
+  .proj-title h3 a{color:var(--ink)}
+  .proj-title .tagline{font-size:13px;color:var(--sub);margin-top:3px}
+  .badge{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);
+    padding:5px 11px;border-radius:20px;white-space:nowrap}
+  .proj-body{padding:8px 24px 20px}
+  .seg{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+  .seg:last-of-type{border-bottom:none}
+  .seg .label{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.05em;padding-top:2px}
+  .seg .label.cause{color:var(--teal)} .seg .label.trigger{color:var(--accent)} .seg .label.result{color:var(--blue)}
+  .seg .txt{font-size:14px}
+  .seg .txt b{font-weight:700}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+  .fact{font-size:12px;background:#f0f2f5;color:#344054;border-radius:7px;padding:4px 10px}
+  .fact b{color:var(--ink)}
+  .caveat{font-size:12.5px;background:#fff8e6;border:1px solid #f5e2b0;color:#7a5b12;
+    border-radius:8px;padding:9px 12px;margin-top:10px}
+  .src{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+  .src .src-t{font-size:11px;font-weight:700;color:var(--sub);letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
+  .src ol{margin:0;padding-left:18px;font-size:12px;color:var(--sub)}
+  .src li{margin-bottom:4px;word-break:break-word}
+
+  /* 表格 */
+  .tbl-wrap{overflow-x:auto;border-radius:12px}
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:13px}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+  th{background:#f0f2f5;font-weight:700;font-size:12px;color:var(--sub);position:sticky;top:0}
+  tr:last-child td{border-bottom:none}
+  td.up{color:var(--accent);font-weight:700}
+  .lang{display:inline-block;font-size:11px;padding:2px 7px;border-radius:5px;background:#eef0f4;color:#475467}
+
+  footer{text-align:center;color:var(--sub);font-size:12px;padding-top:24px;border-top:1px solid var(--line)}
+
+  @media(max-width:640px){
+    .hero h1{font-size:25px}
+    .bar-row{grid-template-columns:120px 1fr 62px;gap:8px}
+    .bar-name{font-size:11px}
+    .seg{grid-template-columns:1fr;gap:4px}
+    .proj-top{flex-wrap:wrap}
+  }
+  @media print{
+    body{background:#fff}
+    .hero{background:#1e2735!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .card,.lead{box-shadow:none}
+    section{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">GitHub Trending · Daily Deep Dive</div>
+    <h1>GitHub 热门项目深度报告</h1>
+    <div class="meta">数据日期 <b>2026-11-28</b> &nbsp;·&nbsp; 数据源 GitHub 官方 Trending 页 &nbsp;·&nbsp; 涨势原因经多家媒体交叉核实</div>
+    <div class="hero-stats">
+      <div><span class="num">16</span><span class="lab">上榜项目</span></div>
+      <div><span class="num">16</span><span class="lab">深度拆解</span></div>
+      <div class="num" style="display:none"></div>
+      <div><span class="num">+1,608</span><span class="lab">单日最高新增（Claude-BugHunter）</span></div>
+      <div><span class="num">8/16</span><span class="lab">与 Agent Skills 浪潮相关</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <div class="sec-head"><h2>核心结论</h2><span class="en">The Big Picture</span></div>
+    <div class="lead">
+      <p>今天上榜的 16 个项目表面看互不相干——挖洞、方法论、下载器、数据管道、画图、剪视频、训模型——但拆开看，<span class="hl">「Agent Skills 技能包」是压倒性的主线：16 个里有 8 个直接把专家经验打包成可加载技能，另有 3 个在为 Agent 铺基础设施</span>。</p>
+      <p>SKILL.md 这种「YAML 头 + Markdown 正文」的格式成了跨工具通用标准，Claude Code、Codex、Cursor、Gemini CLI 都能加载同一份技能目录，于是「把某领域专家经验打包成技能文件」变成新一轮淘金热——安全、画图、审校、调研，凡有套路可言的领域都在被封装。</p>
+      <p>规律一句话：<b>当模型能力逐渐商品化，真正稀缺的是「怎么做事」的知识封装。</b></p>
+    </div>
+    <div class="groups">
+      <div class="grp">
+        <div class="grp-h"><span class="grp-n" style="background:var(--accent)">① 技能包</span><span class="grp-c">8 个 · 绝对主线</span></div>
+        <div class="grp-d">把领域专家的打法写成 AI 能加载、能执行的技能文件</div>
+        <div class="grp-l"><b>Claude-BugHunter</b> · <b>superpowers</b> · <b>CLI-Anything</b> · <b>cursor/plugins</b> · <b>stitch-skills</b> · <b>app-store-compliance</b> · <b>diagram-design</b> · <b>last30days-skill</b></div>
+      </div>
+      <div class="grp">
+        <div class="grp-h"><span class="grp-n" style="background:var(--blue)">② 基础设施</span><span class="grp-c">3 个 · 给 Agent 铺路</span></div>
+        <div class="grp-d">解决 Agent 落地时的真实工程瓶颈：数据、可靠性、推理部署</div>
+        <div class="grp-l"><b>firecrawl</b>（网页数据管道） · <b>opensre</b>（CI/CD 可靠性） · <b>openvino</b>（推理部署）</div>
+      </div>
+      <div class="grp">
+        <div class="grp-h"><span class="grp-n" style="background:var(--teal)">③ 内容生产</span><span class="grp-c">3 个 · 创作与获取</span></div>
+        <div class="grp-d">直接面向普通用户的实用工具，靠口碑和算法翻牌出圈</div>
+        <div class="grp-l"><b>autoclip</b>（AI 长转短） · <b>Ghost-Downloader-3</b>（全能下载） · <b>AFFiNE</b>（知识库创作）</div>
+      </div>
+      <div class="grp">
+        <div class="grp-h"><span class="grp-n" style="background:var(--amber)">④ 长尾 / 教育</span><span class="grp-c">2 个 · 老树新花</span></div>
+        <div class="grp-d">没有爆发新闻，靠长期价值被 AI 浪潮重新拾起</div>
+        <div class="grp-l"><b>nginx</b>（常青基础设施，稳定在榜） · <b>minimind</b>（2 小时训模型，拆掉 LLM 黑盒）</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>涨势 Top 5 对比</h2><span class="en">Momentum Comparison</span></div>
+    <div class="card bars">
+      <div class="bar-row"><div class="bar-name">Claude-BugHunter</div><div class="bar-track"><div class="bar-fill c1" style="width:100%">Python</div></div><div class="bar-val">+1,608</div></div>
+      <div class="bar-row"><div class="bar-name">superpowers</div><div class="bar-track"><div class="bar-fill c2" style="width:57.3%">Shell</div></div><div class="bar-val">+922</div></div>
+      <div class="bar-row"><div class="bar-name">Ghost-Downloader-3</div><div class="bar-track"><div class="bar-fill c2" style="width:52.0%">Python</div></div><div class="bar-val">+836</div></div>
+      <div class="bar-row"><div class="bar-name">firecrawl</div><div class="bar-track"><div class="bar-fill c2" style="width:51.1%">TypeScript</div></div><div class="bar-val">+822</div></div>
+      <div class="bar-row"><div class="bar-name">diagram-design</div><div class="bar-track"><div class="bar-fill c2" style="width:45.1%">HTML</div></div><div class="bar-val">+725</div></div>
+      <div class="bar-note">按今日新增 star 排序 · Claude-BugHunter 是第二名的 1.7 倍</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>深度拆解：全部 16 个项目 · 前因 · 导火索 · 后果</h2><span class="en">Cause & Effect · All 16</span></div>
+
+    <!-- 1 -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">1</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">elementalsouls/Claude-BugHunter</a></h3>
+          <div class="tagline">把 681 份真实漏洞报告蒸馏成 Agent 技能</div>
+        </div>
+        <div class="badge">+1,608 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">作者 <b>Sachin Sharma</b>（研究 Bug Hunting + GenAI 安全的安全研究员）。痛点是：用 Claude Code 挖洞时模型"什么都懂一点但没成体系打法"，侦察、检测、验证、写报告全靠临场发挥，容易漏链路、交无效报告。他把资深赏金猎人的打法固化成 <b>83~85 个技能、15~16 条斜杠命令</b>，核心素材来自 <b>681 份 HackerOne 已公开披露报告</b>（其中 433 份逐条标注出处、可审计），覆盖 24 类漏洞，并带企业身份/基础设施攻击矩阵和 Burp MCP 集成。项目 5 月就建了，v2.1 在 6 月发布。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">不是新版本，而是"技能包军备竞赛"把它拱上去。安全恰好是通用大模型最薄弱、技能包杠杆最大的场景——没技能包时问"这是不是 XSS"得到教科书式空话，装上后自动加载 hunt-xss 技能，直接调用真实赏金猎人拿过奖金的链路模板。工程质量也撑得住：v2.0 把 11 个核心技能的引用密度从每类 3~4 份提到 10~19 份。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">据稀土掘金 11-28 报道，这是它 <b>一周内第四次登顶日榜</b>：11-20 才 12,602 星，昨天 24,669，今天 26,150，八天涨约 1.35 万。典型的"阈值突破后自传播"爆发曲线。</div></div>
+        <div class="facts">
+          <span class="fact">累计 <b>26.4k</b>★</span><span class="fact">语言 <b>Python</b></span>
+          <span class="fact">许可 <b>MIT / CC BY 4.0</b></span><span class="fact">8 天 <b>+1.35 万</b></span>
+        </div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://juejin.cn/post/7712766184891006985" target="_blank" rel="noopener">稀土掘金 · 今日 GitHub 最热开源：Claude-BugHunter 四登榜首</a></li>
+          <li><a href="https://alishangtian.com/ainews/article/user-2209870a82" target="_blank" rel="noopener">智码视界 · 单日涨星 1600+ 登顶 GitHub</a></li>
+          <li><a href="https://github.com/kejun/blogpost/blob/main/2026-11-19-claude-bughunter-skill-bundles.md" target="_blank" rel="noopener">kejun/blogpost · 681 份漏洞报告与技能包的工程化时刻</a></li>
+          <li><a href="https://www.aiposthub.com/claude-bughunter-red-team-skills-guide" target="_blank" rel="noopener">AI 邮报 · 83 个资安技能包全解析</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">2</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></h3>
+          <div class="tagline">给 AI 编码装上"工程纪律"的技能运行时</div>
+        </div>
+        <div class="badge">+922 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">作者 <b>Jesse Vincent</b>（GitHub ID: obra，Prime Radiant 团队）。仓库建于 <b>2025-10-09，与 Claude Code 插件系统上线同一天</b>——起手就踩准平台红利。它解决"AI 盲目抢跑"：你刚打两行需求，它就改十几个文件、跳过测试宣布完成。于是把整套软件开发方法论（头脑风暴→设计→计划→TDD→子代理开发→代码评审）写成可被 AI 阅读执行的技能，通过插件注入到 <b>17 种编码智能体</b>。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">关键点：<b>这波暴涨窗口内其实没有新版本</b>。Clauday 报道指出最新 v7.0.2 是 11 月 3 日发的，最后推送也是那天，所以 11 月这波星要么是口碑发酵，要么是某个未被发现的大流量链接。真正撑住热度的是 v7 这条线：v7.0.0（10-10）把 brainstorming 推倒重写，v7.0.1 改成先读项目不重复问，v7.0.2 改成"只在答案会改变结果时才问"——用户在公开吐槽里帮它调"AI 该怎样打断人类"这个旋钮。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-20 单日 +2,029 登顶、冲到 32 万星；如今 328.5k。13 个月从 4 万涨到 32 万，是史上涨得最快的 agent 类项目之一。</div></div>
+        <div class="facts">
+          <span class="fact">累计 <b>328.5k</b>★</span><span class="fact">语言 <b>Shell</b></span>
+          <span class="fact">许可 <b>MIT</b></span><span class="fact">支持 <b>17 种</b>编码 Agent</span>
+        </div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://clauday.com/article/d594905d-d056-4bd9-b710-ce24a8b7818b" target="_blank" rel="noopener">Clauday · Superpowers v7：一套技能包，学会了先问为什么</a></li>
+          <li><a href="https://alishangtian.com/article/user-f528998925" target="_blank" rel="noopener">智码视界 · 日涨 2029 星的开源"技能运行时"</a></li>
+          <li><a href="http://quidproquo.cc/posts/daily/2026-11-20-ai-agent-github-digest" target="_blank" rel="noopener">AI Agent GitHub Digest · 2026-11-20</a></li>
+          <li><a href="https://www.aiposthub.com/obra-superpowers-agentic-skills-framework" target="_blank" rel="noopener">AI 邮报 · 破 32 万星方法论懒人包</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">3</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">XiaoYouChR/Ghost-Downloader-3</a></h3>
+          <div class="tagline">三年老项目被算法"翻牌"的全能下载器</div>
+        </div>
+        <div class="badge">+836 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">作者 XiaoYouChR，2023 年 8 月建库，起点很朴素——帮一位 B 站 UP 主整理资源。它做的事是"把五个软件塞进一个 App"：HTTP、磁力/BT、FTP、M3U8、MPEG-DASH、eD2k 六类协议通吃，YouTube/B 站选画质带字幕，GitHub/HuggingFace 镜像加速，Windows/macOS/Linux/Android 四端原生，还兼容 aria2 RPC。底层接的都是硬组件（libtorrent、自研 Kelpie、N_m3u8DL-RE、yt-dlp、FFmpeg）。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">GitCode 博客分析到位：<b>这不是"大版本发布带来的爆发"，而是长期口碑攒到临界点被算法推了一把</b>。涌入的人分三类：① 受够 IDM 收费/迅雷限速/aria2 命令行的换机党；② 刷到"IDM 平替"帖子被推荐算法喂进来的路人（一看 Fluent Design 界面挺好看就收藏）；③ 跟热点写文章的人，形成第二三波曝光。时机微妙：作者刚写了"因学业原因更新放缓"，反而像是最后一次集中发版（11-14 到 20 七天推 8 个版本）引爆的。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">从 11-10 的 10,861 星涨到 11-22 的 14,888 星，如今 20.1k；单日最高 +951。安装包下载量过万——这比 star 更能说明真实需求。</div></div>
+        <div class="facts">
+          <span class="fact">累计 <b>20.1k</b>★</span><span class="fact">语言 <b>Python</b></span>
+          <span class="fact">许可 <b>GPL-3.0</b></span><span class="fact">建库 <b>2023-08</b></span>
+        </div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://blog.gitcode.com/0b1a6f443b45c926b0620de017f0b64b.html" target="_blank" rel="noopener">GitCode 博客 · 上线两年多的下载器怎么突然又被全网翻出来</a></li>
+          <li><a href="https://www.toutiao.com/a7711013399114629651" target="_blank" rel="noopener">今日头条 · 15k 星开源下载器：一个 App 通吃全协议</a></li>
+          <li><a href="https://cloud.tencent.com/developer/article/2793090" target="_blank" rel="noopener">腾讯云 · Ghost Downloader 把「已经解决的事」又做了一遍</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">4</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a></h3>
+          <div class="tagline">11MB 二进制把"自托管地狱"干掉了</div>
+        </div>
+        <div class="badge">+822 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">团队来自 YC 系公司 Mendable，2024 年 4 月开源，做的是"给 Agent 喂干净网页数据"——把网页变成干净的 Markdown，能抓单页、爬全站、画站点地图。<b>2026 年 9 月完成 7,500 万美元 B 轮</b>（Smash Capital 领投）。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt"><b>11 月 18 日发布 Firecrawl Local</b>——直接动因。此前本地跑只有两条路：自托管一整排容器（API、workers、Playwright、Redis、RabbitMQ、PostgreSQL），或用 Cloud API 把数据送出海。Local 用一个约 11MB 的 Rust 二进制替换掉前者，<code>cargo install firecrawl-local</code> 一条命令装完，无数据库、无队列、无容器，JS 渲染直接复用本机 Chrome。官方口径是"比自托管快 37 倍、闲置内存少 230 倍"。对每天要给智能体喂网页数据的开发者，这是部署体验的代际差。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-20 单日 +1,226（是它日均 217.5 星的 4.18 倍），11-22 日榜第一，如今 211.9k。</div></div>
+        <div class="caveat">诚实提示：TokenPost 明确指出，Local 发布时间与涨星时间接近，但目前没有证据证明两者存在因果关系——时间吻合 ≠ 因果成立。</div>
+        <div class="facts">
+          <span class="fact">累计 <b>211.9k</b>★</span><span class="fact">语言 <b>TypeScript</b></span>
+          <span class="fact">许可 <b>AGPL-3.0</b></span><span class="fact">B 轮 <b>$75M</b></span>
+        </div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://alishangtian.com/ainews/article/user-a93e9a45f9" target="_blank" rel="noopener">智码视界 · Firecrawl 日涨 999 星：一个 Rust 二进制把整站网页变成大模型能吃的知识</a></li>
+          <li><a href="http://tw.tokenpost.com/news/blockchain/74591" target="_blank" rel="noopener">TokenPost · Firecrawl 20 日新增 1,226 星标（含因果提示）</a></li>
+          <li><a href="https://www.firecrawl.dev/blog/lfg-newsletter-no-1" target="_blank" rel="noopener">Firecrawl 官方博客 · 20 万星与 11 月发布回顾</a></li>
+          <li><a href="https://wsq.be/github-trending-2026-11-23" target="_blank" rel="noopener">创趣数智 · Firecrawl 20 万星深度解读</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">5</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+          <div class="tagline">给 AI 配了个"美术总监"的图表技能</div>
+        </div>
+        <div class="badge">+725 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">作者 Cathryn Lavery（博客作者）。起因特别真实——她给自己的博客画图，每次问 Claude 要来的都是"通用圆角框 + 渐变阴影"，跟网站风格完全不搭，要么花 30 分钟跟 Figma 较劲，要么干脆不画。于是她把"审美"写成死规则：<b>一个强调色只留给一两处重点、1px 细线、不要阴影、所有坐标落在 4px 网格上</b>。做成 Agent Skill，装一次 Claude Code / Codex / Cursor / Copilot 都能用，一句话就吐出一个双击即开的 HTML+SVG 文件。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">踩中"AI 出图丑"的普遍痛点 + 技能包浪潮。支持 <b>52 种图表</b>（架构、时序、甘特、桑基、鱼骨…），零外部依赖、可离线；最惊艳的是<b>品牌视觉自动对齐</b>——丢给它一个官网 URL，它抽出配色字体，之后所有图都变成你家风格。竞品对比里它主打"No Mermaid slop"（不要 Mermaid 那种糊墙感）。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">GitCode 报道它两个月涨 3.4 万星、单日最高 +2,257、多次登顶；11-25 单日 +1,133 达 72,723 星，如今 74.6k。中文开发者集体涌入，CSDN 从 9 月起几乎每天有教程——这波国内内容传播贡献不小。</div></div>
+        <div class="facts">
+          <span class="fact">累计 <b>74.6k</b>★</span><span class="fact">语言 <b>HTML</b></span>
+          <span class="fact">许可 <b>MIT</b></span><span class="fact">图表 <b>52 种</b></span>
+        </div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://blog.gitcode.com/5421857169360749a7245f46faec5bef.html" target="_blank" rel="noopener">GitCode 博客 · 一天涨 800 星的背后：为什么中国开发者集体涌入</a></li>
+          <li><a href="https://www.moyunews.com/diagram-design-agent-skill" target="_blank" rel="noopener">摸鱼杂货店 · AI 画的图总透着丑味？专治图表设计</a></li>
+          <li><a href="https://blockchain.newsmailto:info@blockchain.news/news/cathrynlavery-diagram-design-github-surge-zh" target="_blank" rel="noopener">Blockchain.News · 24 小时激增 1,133 星</a></li>
+          <li><a href="https://autodev-ai.com/blog/diagram-design-ai-agent-skill-claude-code-2026.html" target="_blank" rel="noopener">AutoDev AI · Diagram Design 完整教学 2026</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <div style="font-size:13px;color:var(--sub);margin:6px 0 20px;padding:11px 16px;background:var(--muted);border-radius:8px">
+      以下 11 个为榜单其余项目，按 GitHub 官方榜单名次排列（第 3、4、5、7、8、10、11、12、13、14、16 名）。第 15 名 Ghost-Downloader-3 已在上方涨势 Top 5 中拆解。
+    </div>
+
+    <!-- #3 CLI-Anything -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">3</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+          <div class="tagline">把任意软件变成 Agent 能操作的命令行</div>
+        </div>
+        <div class="badge">+666 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">来自<b>香港大学 HKUDS 数据智能实验室</b>（LightRAG 出品方），团队 Yuhao Yang、Tianyu Fan、Chao Huang 等。痛点：AI Agent 会推理，却用不了 GIMP、Blender、LibreOffice 这类专业软件——GUI 自动化靠截图点击、脆弱易碎，为每款软件重写 API 又太贵，功能阉割版重实现则丢掉九成专业能力。项目 2026-03-08 建库。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">编码智能体爆发制造了真空地带：Claude Code、Codex 已验证"CLI 是智能体天然界面"（结构化文本、<code>--help</code> 自描述、结果确定），但这条经验止步于代码仓库。CLI-Anything 用<b>七阶段智能体流水线</b>把任意软件"抬升"成 CLI，把"界面适配问题"重新定义为"界面生成问题"——不重新实现、直接对接真实后端（GIMP 用 Script-Fu、Blender 用 bpy、LibreOffice 走 headless）。配套论文 arXiv:2606.03854 提供方法论支撑。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">上线不到九个月收获约 6.3 万星，11-23 单日 +687；如今 67.1k。内置 30 个 harness、2,464 项测试全部通过，CLI-Hub 目录收录 65 个自制 + 18 个第三方 CLI、覆盖 32 类。</div></div>
+        <div class="facts"><span class="fact">累计 <b>67.1k</b>★</span><span class="fact">语言 <b>Python</b></span><span class="fact">许可 <b>Apache-2.0</b></span><span class="fact">论文 <b>arXiv:2606.03854</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://alishangtian.com/ainews/article/user-5878d132f0" target="_blank" rel="noopener">智码视界 · 日涨 687 星，七阶段流水线把所有软件变成命令行</a></li>
+          <li><a href="https://quibbler.cn/post/1934" target="_blank" rel="noopener">AI 笔记本 · CLI-Anything 深度解析：让所有软件 Agent 原生化</a></li>
+          <li><a href="https://www.aiposthub.com/hkuds-cli-anything-agent-native-software" target="_blank" rel="noopener">AI 邮报 · 一键把 GIMP、Blender 变成 AI 原生工具</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #4 minimind -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">4</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+          <div class="tagline">3 块钱、单卡 3090、2 小时，从 0 训出 64M 大模型</div>
+        </div>
+        <div class="badge">+660 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">大模型热潮下，绝大多数学习路径止步于"用 LoRA 微调现成模型"，与理解 LLM 本体之间隔着一层抽象。项目 2024 年 8 月首次开源，经 v1（108M）、minimind2 迭代，2026-04-01 发布当前主线 minimind-3。它的价值就是把这层抽象拆掉：关键训练算法与核心模块全部<b>纯 PyTorch 原生从 0 实现</b>，代码可通读、可修改、可复现。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">一个被反复验证的"低门槛刚需"：预训练、SFT、知识蒸馏、LoRA、DPO、RLAIF（PPO/GRPO/CISPO）直到 Agentic RL 的完整链路，单卡即可跑通。标题里的"2 小时、3 块钱"有明确口径——<b>指 SFT 阶段在单卡 3090 跑完 1 个 epoch 的实测耗时与对应 GPU 租金</b>（pretrain 1.21h + SFT 1.10h ≈ 2.31h / 约 3 元），并非全部训练。11-25 单日 +727。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-25 总星 70,143，如今 72.3k。主线 64M Dense + 198M-A64M MoE，结构对齐 Qwen3 生态，兼容 transformers / llama.cpp / vLLM / Ollama。是中文社区最火的"手把手训大模型"教材。</div></div>
+        <div class="facts"><span class="fact">累计 <b>72.3k</b>★</span><span class="fact">语言 <b>Python</b></span><span class="fact">许可 <b>Apache-2.0</b></span><span class="fact">成本 <b>≈3 元 / 2.3h</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://alishangtian.com/article/user-0a77956171" target="_blank" rel="noopener">智码视界 · 3 块钱、单卡 3090、2 小时从 0 训出 64M 大模型</a></li>
+          <li><a href="https://bbs.huaweicloud.cn/blogs/540632" target="_blank" rel="noopener">华为云社区 · 从零训大模型（1）：项目概览</a></li>
+          <li><a href="https://juejin.cn/post/7709820531273973800" target="_blank" rel="noopener">稀土掘金 · 官方说单卡约 2 小时量级就能从零训</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #5 cursor/plugins -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">5</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">cursor/plugins</a></h3>
+          <div class="tagline">Cursor 官方插件规范，一句话装上 145 个能力</div>
+        </div>
+        <div class="badge">+243 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">仓库 2026-01-23 创建。以前想让 Cursor 帮你查 Gmail、管日历，得自己配 MCP：改 JSON、填地址、配密钥，配错一个字符就连不上。官方下场把这事包圆了——发布插件规范与官方插件市场，让编辑器里的 AI 直接使唤你每天用的工具。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">技能包从"散落在个人仓库的 Markdown"变成有规范、有目录的"应用"，<b>入口之争开始</b>：谁定义规范，谁就成了技能的分发渠道。一个插件把 Skills、Rules、Agents、Commands、MCP 服务和 Hooks 打包成一次安装；用两级清单（marketplace.json / plugin.json）+ create-plugin 脚手架压低生产门槛。11-19 登顶 GitHub Trending 日榜第一。它与同周发力的 Google stitch-skills 一起，被解读为"大厂抢技能商店位置"。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-19 总星 17,228、单日 +314；如今 20.1k。收录约 145~154 个官方/合作方插件，覆盖 Gmail、Slack、Notion、Figma、Jira、飞书/Lark 等。仓库里还留着 <code>.claude-plugin</code> 目录做格式映射。</div></div>
+        <div class="facts"><span class="fact">累计 <b>20.1k</b>★</span><span class="fact">语言 <b>TypeScript</b></span><span class="fact">许可 <b>MIT</b></span><span class="fact">插件 <b>约 145 个</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://juejin.cn/post/7709429245135912998" target="_blank" rel="noopener">稀土掘金 · 一句话给 Cursor 装上 145 个官方能力</a></li>
+          <li><a href="https://bbs.huaweicloud.cn/blogs/539197" target="_blank" rel="noopener">华为云社区 · 给编程智能体装上官方插件市场</a></li>
+          <li><a href="https://www.yeyulingfeng.com/a/1393883.html" target="_blank" rel="noopener">夜雨聆风 · 1.8 万 Star，Cursor 插件库一次装齐 154 个？</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #7 nginx -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">7</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+          <div class="tagline">常青基础设施，随 AI 应用落地被稳定pick up</div>
+        </div>
+        <div class="badge">+146 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">NGINX 官方开源仓库，简化 BSD 许可。它是全球广泛使用的 Web 服务器、高性能负载均衡器、反向代理、API 网关与内容缓存，采用 master/worker 多进程架构、模块化配置，适合静态服务、TLS 终止、限流、缓存、WebSocket 代理等场景。这是一个早已"做完了"的成熟品类。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt"><b>没有爆发性新闻——这点要如实说。</b>它连续多日稳定出现在日榜（11-21 +246、11-22 +189、今日 +146），属于典型常青项目的"长尾基本盘"。多家榜单解读把它与 MiniMind、OpenVINO 归为一类：当 AI 应用从 Demo 走向落地，网络服务、模型训练实验、推理部署这些底层环节被连带关注。它是"Agent 时代的水电煤"，而非当日热点。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">累计约 33.7k 星、8,300+ fork，日均新增稳定在 150~250 区间。没有脉冲式增长，但长期占据榜单腰部，是被反复 pick up 的基础设施标的。</div></div>
+        <div class="facts"><span class="fact">累计 <b>33.7k</b>★</span><span class="fact">语言 <b>C</b></span><span class="fact">许可 <b>BSD-like</b></span><span class="fact">性质 <b>常青项目</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://segmentfault.com/a/1190000048418389" target="_blank" rel="noopener">SegmentFault · GitHub 热榜项目日榜（2026-11-22）</a></li>
+          <li><a href="https://juejin.cn/post/7710853195052548131" target="_blank" rel="noopener">稀土掘金 · 高并发反向代理，内存占用低</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #8 openvino -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">8</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+          <div class="tagline">Intel 开源推理工具箱，解决"训完模型跑不动"</div>
+        </div>
+        <div class="badge">+151 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">OpenVINO™ 是 Intel 开源的 AI 推理优化与部署工具包。痛点很具体：云端训好的模型放到边缘设备，要么跑不动、要么延迟高。它支持导入 PyTorch / TensorFlow / ONNX / Keras / PaddlePaddle / JAX 等框架模型，做量化、剪枝优化后，用统一接口在 CPU、GPU、NPU 上从边缘到云端执行推理。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt"><b>同样没有单点爆发事件。</b>它和 nginx 一起被 11-22 的榜单解读归为"训练实验 / 网络服务 / 推理部署"三类基础设施。真正的驱动力是 AI 落地卡点从"训练"转向"部署"——做视觉、语音的开发者密集卡在部署这一步，边缘推理成为刚需，让这个工具箱稳定出现在日榜（11-22 +200、今日 +151）。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">累计约 13.0k 星、3,650+ fork，稳定增长。提供 C++/Python/C/NodeJS API 与 GenAI 能力，是边缘设备部署的实用选择。热度反映的是"部署提效"的持续需求，而非一次新闻事件。</div></div>
+        <div class="facts"><span class="fact">累计 <b>13.0k</b>★</span><span class="fact">语言 <b>C++</b></span><span class="fact">厂商 <b>Intel</b></span><span class="fact">性质 <b>常青项目</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://segmentfault.com/a/1190000048418389" target="_blank" rel="noopener">SegmentFault · GitHub 热榜项目日榜（2026-11-22）</a></li>
+          <li><a href="https://juejin.cn/post/7710853195052548131" target="_blank" rel="noopener">稀土掘金 · 模型推理优化，一套代码多硬件加速</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #10 last30days-skill -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">10</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+          <div class="tagline">按点赞和真金白银打分的 Agent 搜索引擎</div>
+        </div>
+        <div class="badge">+675 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">作者 mvanhorn 的初衷很直白：AI 圈每天在变，Reddit 和 X 上的极客永远比训练数据先知道答案，他需要比 prompt 更新鲜的输入。项目 2026 年 1 月建库。传统搜索给他的是三年前的 LinkedIn 和过时新闻稿，而"这个人最近 30 天到底在干嘛"得一个平台一个平台翻。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">它<b>重新定义了搜索质量</b>：按真人投出的注意力与金钱排序，而非编辑信号——1,500 赞的 Reddit 帖比没人读的博客有分量，Polymarket 上真金白银的赔率比评论员猜测难反驳。核心论点是没有任何单一 AI 能访问全部平台（Google 不索引 Reddit 评论/X 帖子，ChatGPT 搜不了 X/TikTok，Claude 原生都不接）。装进 Claude Code / Cursor / Codex，一条 <code>/last30days</code> 并行扫 25+ 来源、合成带引用的简报。拿过日榜第一。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-17 约 6.8 万星，如今 76.5k。MIT 协议，迭代节奏一周一版（11-17 发 v4.3.2）。Reddit/HN/GitHub 零配置，X/YouTube/TikTok 需自备 key。</div></div>
+        <div class="facts"><span class="fact">累计 <b>76.5k</b>★</span><span class="fact">语言 <b>Python</b></span><span class="fact">许可 <b>MIT</b></span><span class="fact">来源 <b>25+ 平台</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://quibbler.cn/post/1940" target="_blank" rel="noopener">AI 笔记本 · last30days 解析：按真实互动打分的 Agent 搜索</a></li>
+          <li><a href="https://www.cnblogs.com/itech/p/23739610" target="_blank" rel="noopener">博客园 · 69k stars 的 agent 搜索引擎拆解</a></li>
+          <li><a href="https://peakse.com/?id=62" target="_blank" rel="noopener">PeakSE · GitHub 项目 last30days-skill</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #11 stitch-skills -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">11</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">google-labs-code/stitch-skills</a></h3>
+          <div class="tagline">Google 官方技能库，把设计转代码变成可检查流程</div>
+        </div>
+        <div class="badge">+311 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">Google 有个 AI 设计平台叫 Stitch——描述一句"做个约会 App 浏览页"就能出界面图和前端代码。stitch-skills 是给它配的技能工具箱：每个技能是一份写得很细的说明书，让编码助手遇到"把网页搬进 Stitch""从源码扒设计规范""自动一页页搭整站"时按固定步骤办。分设计、构建、工具三大包，约 16 个技能。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">配合 <b>Agent Skills 开放标准</b>与 cursor/plugins 同周发力——大厂抢"技能分发入口"的信号。它解决"设计→代码"链路的标准化缺口：React 组件生成后由 SWC 静态解析器检查颜色变量，不只靠模型自觉；Web 与 React Native 用独立模板。兼容性是硬卖点：Antigravity、Gemini CLI、Claude Code、Cursor 都能用。11-16 上日榜，站长点评指出"上榜靠技能好用，不是发了新版本"。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-16 总星 9,296（单日 +247），一周 +1,197 进周榜第 7，如今 13.7k。Apache-2.0。社区提醒它要配 Stitch MCP 服务才完整，且"装多了反而拖后腿"。</div></div>
+        <div class="facts"><span class="fact">累计 <b>13.7k</b>★</span><span class="fact">语言 <b>TypeScript</b></span><span class="fact">许可 <b>Apache-2.0</b></span><span class="fact">厂商 <b>Google Labs</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://www.hu6.cc/2943.html" target="_blank" rel="noopener">AI 虎哥的工具库 · Stitch 的 Agent 技能库怎么用</a></li>
+          <li><a href="https://blog.gitcode.com/8c6e809b42a7664134bda10ce1719453.html" target="_blank" rel="noopener">GitCode 博客 · 一条命令给 AI 装上"设计师的手"</a></li>
+          <li><a href="https://juejin.cn/post/7710134286455947327" target="_blank" rel="noopener">稀土掘金 · 从设计交接到可检查的组件产物</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #12 app-store-compliance -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">12</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">mjmirza/app-store-compliance</a></h3>
+          <div class="tagline">把"上架被拒白等一周"变成提交前的检查项</div>
+        </div>
+        <div class="badge">+530 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">做过出海 App 的都知道，最磨人的不是写代码，是提交后白等一周换来一句"违反了 3.2.2"。作者 mjmirza 2026-06-06 建库，把苹果与 Google Play 的拒审逻辑系统化：117 种有文档记录的拒审模式 + 修复方案，每条挂官方 guideline 编号和原文链接，还追踪 95 个监管截止日期（欧盟 AI 法案、DSA、COPPA 等）。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">它不只是文档，还有一支<b>真能跑的 bash 门禁脚本</b>：一条命令扫工程目录，小项目约 1 秒出结果，标出触发文件行号，给出 BLOCKED / CLEAR / NOT CHECKED。更聪明的是能作为 hook 装进 13 个 AI 编程工具（Claude Code、Codex、Gemini CLI、Cursor 等），提交前自动跑。它抓的两个头号死因很内行——演示账号后端不通、隐私声明与实际行为不符。11-19 单日 +542。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">从 11-19 的 1,385 星冲到如今 8.1k。注意两点边界：许可证是自定义 OpenRoots ORA 2.3（年收入超 2,000 万美元要抽成），商用需读 LICENSE；静态启发式扫描能保证拦住已知死法，但不能保证过审。</div></div>
+        <div class="caveat">数据口径提示：首页写"117 rejection patterns"，但 2.4.0 规则文件实际有 123 条（117 是上一版数字，首页未更新）；其中 6 条讲欧盟 GDPR、10 条讲无障碍，并非两家商店的退件政策。</div>
+        <div class="facts"><span class="fact">累计 <b>8.1k</b>★</span><span class="fact">语言 <b>Shell</b></span><span class="fact">许可 <b>OpenRoots ORA 2.3</b></span><span class="fact">模式 <b>117→123 条</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://www.hu6.cc/3408.html" target="_blank" rel="noopener">AI 虎哥的工具库 · 上架总被拒，问题出在哪</a></li>
+          <li><a href="https://www.toutiao.com/article/7709798988845564450" target="_blank" rel="noopener">今日头条 · GitHub 涨星榜 TOP3（2026-11-19）</a></li>
+          <li><a href="https://www.yutuo-tech.com/blog/app-store-rejection-playbook-vs-official-guidelines" target="_blank" rel="noopener">昱拓科技 · 拿官方条文核对"117 种退件"手册</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #13 opensre -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">13</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">Tracer-Cloud/opensre</a></h3>
+          <div class="tagline">AI 写的代码越来越多，红掉的 CI 谁来修</div>
+        </div>
+        <div class="badge">+328 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">Tracer-Cloud 团队（Greptile 赞助）2026 年 1 月建库。README 一句话戳中痛点："AI 每个月都在写更多代码，但总得有人去修构建。"CI 只会告诉你"哪个检查失败了"，不会说为什么、该改哪行。赶上线时团队习惯点一下 Re-run 赌运气，不稳定的检查越积越多，主干长期飘红，真正排查永远在等"资深工程师有空"。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">11-21 发布 v0.1.2026.11.21（"日期即版本"，几乎每天一版），11-17~21 连续多天有修复落地，当日 +450。但更深的信号是<b>痛点搬家</b>：编程 agent 产出更多 PR → 弄坏更多流水线 → 瓶颈从"写代码"滑到"让 main 保持绿色"。它自动读失败日志、验证假设、区分"CI 环境问题 vs 代码 bug"、推修复 PR，人只负责审查合并。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-21 约 13,789 星，如今 16.2k。Apache-2.0，支持 60+ 工具集成（GitLab CI、Grafana、Datadog、Slack、PagerDuty 等），三种形态（REPL / Headless CLI / Python API）。仍处 public alpha。最受认可的设计是那道闸门：agent 负责调查起草，人负责合并。</div></div>
+        <div class="facts"><span class="fact">累计 <b>16.2k</b>★</span><span class="fact">语言 <b>Python</b></span><span class="fact">许可 <b>Apache-2.0</b></span><span class="fact">状态 <b>public alpha</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://clauday.com/zh/article/43b58c2b-a450-4a9a-aa86-c9918519c654" target="_blank" rel="noopener">Clauday · OpenSRE：代码让 AI 写了，红掉的 CI 谁来修</a></li>
+          <li><a href="http://mp.weixin.qq.com/s?__biz=MzkzMTUyOTU1Ng==&mid=2247501548&idx=1&sn=73537c11c3d7ad843e678d118102e68b" target="_blank" rel="noopener">GitHub Trending 每日精选 · CI 挂了自己修的智能体</a></li>
+          <li><a href="https://23daily.ai/story/83475f57615f5d10?lang=zh-Hant" target="_blank" rel="noopener">23 Daily · CI/CD 可靠性的开源代理工具</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #14 AFFiNE -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">14</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">toeverything/AFFiNE</a></h3>
+          <div class="tagline">2022 年的老项目，靠底层复用被榜单反复拾起</div>
+        </div>
+        <div class="badge">+474 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">一个 2022 年就开源的笔记/知识库项目，定位"超越 Notion 和 Miro"：把富文本文档、多视图数据库、无限白板（Edgeless Canvas）融进同一页面，本地优先、隐私优先、可 Docker 自架。底层用自研 BlockSuite 编辑器（万物皆块）与 CRDT 冲突合并，配 OctoBase（Rust）与 Yjs 同步引擎。痛点是"文档在 Notion、白板在 Miro、结论还要截图贴回去"的分裂。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt"><b>不是靠一次爆款功能复热，而是靠底层可复用。</b>GitCode 分析指出：monorepo 里躺着 5,508 个 TypeScript 文件、21 个子包、125 个数据库迁移、27 种语言 i18n——它把"文档+白板+数据库"做成了底层，让热度可以反复被拾起。11-20 重新出现在 Trending，单日 +170（另一口径 +474），canary 分支几乎每天发版（11-21 canary904）。省下 Notion + Miro 两份月费也是实用卖点。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">截稿时约 75,454 星、5,576 fork，如今 79.6k。7.5 万是"存量"（工程质量与生命周期），单日 +170 是"流量"（榜单曝光），是典型的常青项目二次曝光。</div></div>
+        <div class="facts"><span class="fact">累计 <b>79.6k</b>★</span><span class="fact">语言 <b>TypeScript</b></span><span class="fact">开源 <b>2022 年</b></span><span class="fact">性质 <b>二次曝光</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://blog.gitcode.com/311e5430c1253d15f9bbb75e21d99447.html" target="_blank" rel="noopener">GitCode 博客 · 7.5 万 star 之后，知识工作台又回到热度榜前列</a></li>
+          <li><a href="https://www.yeyulingfeng.com/a/1402782.html" target="_blank" rel="noopener">夜雨聆风 · 省掉 Notion 和 Miro 两份月费</a></li>
+          <li><a href="https://23daily.ai/story/f5d3eec6056dbbd5?lang=zh-Hant" target="_blank" rel="noopener">23 Daily · 结合规划、整理与创作的下一代知识库</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+    <!-- #16 autoclip -->
+    <div class="card proj">
+      <div class="proj-top">
+        <div class="rank">16</div>
+        <div class="proj-title">
+          <h3><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">zhouxiaoka/autoclip</a></h3>
+          <div class="tagline">一个链接，一键出片——把剪辑搬回你电脑</div>
+        </div>
+        <div class="badge">+718 / 日</div>
+      </div>
+      <div class="proj-body">
+        <div class="seg"><div class="label cause">前因</div><div class="txt">国内开发者 zhouxiaoka 的项目。痛点：把两小时的播客/访谈剪成十条竖屏短视频，光听打字幕、找金句、调人脸取景、写文案就要耗掉一下午；丢给云端 AI 剪辑平台则要付高额月费、忍受冗长上传转写。它把商业级"长片拆条"工作流拆成标准化模块，搬回本地执行。</div></div>
+        <div class="seg"><div class="label trigger">导火索</div><div class="txt">踩中"长视频转短视频"的内容风口。贴一个链接、选目标平台（抖音、小红书、TikTok、Reels、Shorts、B 站、YouTube），自动按画幅时长筛出至多 10 条高光片段，自带封面、标题、简介、话题和 ZIP 包；画面自动追踪说话人。<b>关键差异是剪辑、取景、渲染全在本机</b>，分析可选云端 API / Ollama / LM Studio，字幕支持本地 Whisper / SenseVoice。官方实测：1 小时 43 分英文访谈转小红书 7.5 分钟出 10 条，文字模型成本约 0.09 元。</div></div>
+        <div class="seg"><div class="label result">后果</div><div class="txt">11-02 约 11,194 星，如今 17.7k。MIT 协议，桌面 GUI / CLI / MCP 三种形态。README 敢直接贴"成片截图"，说明对出片质量有底气。</div></div>
+        <div class="facts"><span class="fact">累计 <b>17.7k</b>★</span><span class="fact">语言 <b>Python</b></span><span class="fact">许可 <b>MIT</b></span><span class="fact">成本 <b>最低约 0.09 元</b></span></div>
+        <div class="src"><div class="src-t">来源</div><ol>
+          <li><a href="https://www.toutiao.com/a7710043291118486079" target="_blank" rel="noopener">今日头条 · 一条链接出十条短视频，这开源工具把剪辑搬回你电脑</a></li>
+          <li><a href="https://www.aiposthub.com/zhouxiaoka-autoclip-ai-video-editor" target="_blank" rel="noopener">AI 邮报 · 1.3 万星开源 AI 剪辑桌面工具</a></li>
+          <li><a href="https://23daily.ai/story/ce3bf530c35576de?lang=zh-Hant" target="_blank" rel="noopener">23 Daily · 开源 AI 视频剪辑与内容再创作工具</a></li>
+        </ol></div>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>今日完整榜单</h2><span class="en">Full Trending List</span></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>#</th><th>项目</th><th>今日新增</th><th>累计星</th><th>语言</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">elementalsouls/Claude-BugHunter</a></td><td class="up">+1,608</td><td>26.4k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>2</td><td><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></td><td class="up">+922</td><td>328.5k</td><td><span class="lang">Shell</span></td></tr>
+          <tr><td>3</td><td><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></td><td class="up">+666</td><td>67.1k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>4</td><td><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></td><td class="up">+660</td><td>72.3k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>5</td><td><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">cursor/plugins</a></td><td class="up">+243</td><td>20.1k</td><td><span class="lang">TypeScript</span></td></tr>
+          <tr><td>6</td><td><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a></td><td class="up">+822</td><td>211.9k</td><td><span class="lang">TypeScript</span></td></tr>
+          <tr><td>7</td><td><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></td><td class="up">+146</td><td>33.7k</td><td><span class="lang">C</span></td></tr>
+          <tr><td>8</td><td><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></td><td class="up">+151</td><td>13.0k</td><td><span class="lang">C++</span></td></tr>
+          <tr><td>9</td><td><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></td><td class="up">+725</td><td>74.6k</td><td><span class="lang">HTML</span></td></tr>
+          <tr><td>10</td><td><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></td><td class="up">+675</td><td>76.5k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>11</td><td><a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">google-labs-code/stitch-skills</a></td><td class="up">+311</td><td>13.7k</td><td><span class="lang">TypeScript</span></td></tr>
+          <tr><td>12</td><td><a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">mjmirza/app-store-compliance</a></td><td class="up">+530</td><td>8.1k</td><td><span class="lang">Shell</span></td></tr>
+          <tr><td>13</td><td><a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">Tracer-Cloud/opensre</a></td><td class="up">+328</td><td>16.2k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>14</td><td><a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">toeverything/AFFiNE</a></td><td class="up">+474</td><td>79.6k</td><td><span class="lang">TypeScript</span></td></tr>
+          <tr><td>15</td><td><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">XiaoYouChR/Ghost-Downloader-3</a></td><td class="up">+836</td><td>20.1k</td><td><span class="lang">Python</span></td></tr>
+          <tr><td>16</td><td><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">zhouxiaoka/autoclip</a></td><td class="up">+718</td><td>17.7k</td><td><span class="lang">Python</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:12px;color:var(--sub);margin-top:10px">注：榜单顺序为 GitHub 官方 Trending 页原始排序（非严格按今日新增）；星数为抓取时快照，实时数字略有浮动。</p>
+  </section>
+
+  <footer>
+    报告生成于 2026-11-28 · 数据源：GitHub 官方 Trending 页 + 多家科技媒体交叉核实<br>
+    所有链接均可点击跳转原文 · 本报告自包含、可离线查看、支持打印
+  </footer>
+
+</div>
+</body>
+</html>
