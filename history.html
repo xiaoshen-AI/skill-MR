@@ -59,11 +59,16 @@
       <div class="sec-head"><h2>涨势最猛 Top 10</h2><span class="en">Top 10</span></div>
       <div class="bars" id="bars"></div>
     </section>
+    <section>
+      <div class="sec-head"><h2>多源情报 · 来源标注</h2><span class="en">Sources</span></div>
+      <div class="note">仅显示最新一次多源抓取结果（历史期次不单独留存）。</div>
+      <div id="sourcesHist"></div>
+    </section>
   </div>
 </main>
 
 <footer>
-  数据源：GitHub 官方 Trending 日榜/周榜/月榜 · 商机方向为模式推演，非投资建议<br>
+  数据源：GitHub 官方 Trending 日/周/月榜 + 20+ 平台多源情报 · 商机方向为模式推演，非投资建议<br>
   <span id="genTime"></span>
 </footer>
 
@@ -123,6 +128,7 @@
   document.getElementById('prevBtn').addEventListener('click',()=>{ if(idx>0){idx--;render();} });
   document.getElementById('nextBtn').addEventListener('click',()=>{ if(idx<GH.periodsOf(curDim).length-1){idx++;render();} });
   render();
+  GH.renderSources('#sourcesHist', { repoOnly: 5 });
 })();
 </script>
 </body>
