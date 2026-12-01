@@ -7,11 +7,14 @@
   2. rankings_history.json —— 每日三维度快照 {日期:{daily/weekly/monthly:[...]}}
   3. GitHub热门项目商机日报-*.html —— 每期日榜历史（反解）
   4. build_report.py 的 PLANS / REPOS —— 商机方案 + 中文简介
+  5. sources_data.json —— 多源情报（20+ 平台：榜单/博主媒体/包仓库），每条带来源平台
 
 输出 window.PORTAL_DATA，三页共用；纯静态、file:// 双击即可加载。
   D.rankings = {daily:{date:snap}, weekly:{date:snap}, monthly:{date:snap}}
   D.snapshots = D.rankings.daily  （兼容旧代码）
   D.meta.periods = 日榜日期轴（三维度共用）
+  D.sources = 多源元数据 + 各源条目（含 source 字段）
+  D.mentions = {repo: [{source,...}]}  用于给榜单/商机条目标注来源平台
 """
 import ast
 import glob
@@ -141,6 +144,38 @@ def main():
                                  "repos": decorate(dims["monthly"], cn_desc)}
 
     periods = sorted(daily.keys(), reverse=True)
+
+    # ===== 多源情报：sources_data.json =====
+    sources_payload = {"date": "", "generated": "", "stats": {}, "sources": [], "mentions": {}, "unavailable": []}
+    p_src = os.path.join(WORKDIR, "sources_data.json")
+    if os.path.isfile(p_src):
+        try:
+            loaded = json.load(open(p_src, encoding="utf-8"))
+            # 只保留有效源、且每条去掉过长的空字段，控制文件体积
+            kept = []
+            for s in loaded.get("sources", []):
+                if not s.get("ok") or not s.get("items"):
+                    continue
+                items = [{
+                    "title": it.get("title", ""), "url": it.get("url", ""),
+                    "desc": it.get("desc", ""), "repo": it.get("repo", ""),
+                    "score": it.get("score", 0), "time": it.get("time", ""),
+                } for it in s["items"]]
+                kept.append({
+                    "id": s["id"], "name": s["name"], "type": s["type"],
+                    "url": s["url"], "count": len(items), "items": items,
+                })
+            sources_payload = {
+                "date": loaded.get("date", ""),
+                "generated": loaded.get("generated", ""),
+                "stats": loaded.get("stats", {}),
+                "sources": kept,
+                "mentions": loaded.get("mentions", {}),
+                "unavailable": loaded.get("unavailable", []),
+            }
+        except Exception as e:
+            print("WARN sources_data.json parse failed:", e)
+
     data = {
         "meta": {
             "title": "GitHub 热门项目商机站",
@@ -153,6 +188,12 @@ def main():
         "plans": load_plans(),
         "rankings": {"daily": daily, "weekly": weekly, "monthly": monthly},
         "snapshots": daily,  # 兼容旧代码
+        "sources": sources_payload["sources"],
+        "sourceMeta": {
+            "date": sources_payload["date"], "generated": sources_payload["generated"],
+            "stats": sources_payload["stats"], "unavailable": sources_payload["unavailable"],
+        },
+        "mentions": sources_payload["mentions"],
     }
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -164,6 +205,7 @@ def main():
     print("WROTE", OUT)
     print("periods:", periods)
     print("plans:", len(data["plans"]))
+    print("sources:", len(data["sources"]), "mentions:", len(data["mentions"]))
     for dim in ("daily", "weekly", "monthly"):
         snaps = data["rankings"][dim]
         print(f"  [{dim}] {len(snaps)} days:",
