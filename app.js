@@ -201,6 +201,22 @@
       '<div class="kpi"><b>' + D.plans.length + '</b><small>可落地商机方向</small></div>';
   }
 
+  // 某 repo 被哪些站外源提及（多源情报交叉标注）
+  function sourcesFor(repo) {
+    if (!repo || !D.mentions) return [];
+    return D.mentions[repo] || D.mentions[repo.toLowerCase()] || [];
+  }
+  function sourceTags(repo, max) {
+    const srcs = sourcesFor(repo);
+    if (!srcs.length) return '';
+    const names = [];
+    srcs.forEach(s => { if (names.indexOf(s.source) < 0) names.push(s.source); });
+    return '<div class="src-tags">📡 ' + names.slice(0, max || 4).map(n =>
+      '<span class="src-tag">' + esc(n) + '</span>').join('') +
+      (names.length > (max || 4) ? '<span class="src-tag more">+' + (names.length - (max || 4)) + '</span>' : '') +
+      '</div>';
+  }
+
   function renderRows(date, limit, dim) {
     dim = dim || 'daily';
     const box = $('#rows');
@@ -215,10 +231,70 @@
         '<div class="info">' +
           '<div class="name"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.repo) + ' ↗</a></div>' +
           '<div class="desc">' + esc(r.desc) + '</div>' +
+          sourceTags(r.repo, 5) +
         '</div>' +
         '<div class="lang"><span>' + esc(r.lang) + '</span></div>' +
         '<div class="nums"><div class="today">+' + fmt(r.today) + '</div><div class="total">★ ' + fmt(r.total) + '</div></div>' +
       '</div>').join('');
+  }
+
+  // 多源情报：按平台分组展示，每条标来源；只显示识别出 GitHub repo 的条目（对找商机更有用）
+  function renderSources(boxId, opts) {
+    const box = $(boxId);
+    if (!box) return;
+    opts = opts || {};
+    const sources = (D.sources || []).slice();
+    if (!sources.length) {
+      box.innerHTML = '<div class="note">暂无多源情报数据，等待下一次抓取。</div>';
+      return;
+    }
+    const totalItems = sources.reduce((a, s) => a + (s.items ? s.items.length : 0), 0);
+    const meta = D.sourceMeta || {};
+    const st = meta.stats || {};
+    let html = '<div class="src-summary">已接入 <b>' + sources.length + '</b> 个有效平台' +
+      (st.total_sources ? '（尝试 ' + st.total_sources + ' 个）' : '') +
+      '，共 <b>' + fmt(totalItems) + '</b> 条情报' +
+      (st.repos_mentioned ? '，其中 <b>' + fmt(st.repos_mentioned) + '</b> 条指向 GitHub 项目' : '') +
+      '</div>';
+    // 类型分组
+    const byType = {};
+    sources.forEach(s => { (byType[s.type] = byType[s.type] || []).push(s); });
+    const typeOrder = ['博主/媒体', '榜单', '包仓库', '需求信号'];
+    const shown = opts.repoOnly
+      ? src => src.items.filter(it => it.repo).slice(0, opts.repoOnly)
+      : src => src.items.slice(0, opts.perSource || 4);
+
+    typeOrder.forEach(type => {
+      const group = byType[type];
+      if (!group) return;
+      html += '<div class="src-group"><div class="src-group-title">' + esc(type) +
+        ' <small>' + group.length + ' 个平台</small></div><div class="src-grid">';
+      group.forEach(s => {
+        const items = shown(s);
+        html += '<div class="src-card"><div class="src-card-h">' +
+          '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + ' ↗</a>' +
+          '<span class="src-count">' + s.count + ' 条</span></div><ul class="src-list">';
+        if (!items.length) {
+          html += '<li class="muted">该源本轮无 GitHub 项目，其余见原始平台</li>';
+        }
+        items.forEach(it => {
+          html += '<li>' + (it.repo
+            ? '<a href="https://github.com/' + esc(it.repo) + '" target="_blank" rel="noopener" class="repo-link">' + esc(it.repo) + '</a>'
+            : (it.url ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title.slice(0, 38)) + '</a>' : esc(it.title.slice(0, 38)))) +
+            (it.title && it.repo ? '<div class="it-title">' + esc(it.title.slice(0, 70)) + '</div>' : '') +
+            '</li>';
+        });
+        html += '</ul></div>';
+      });
+      html += '</div></div>';
+    });
+
+    const un = meta.unavailable || [];
+    if (un.length) {
+      html += '<details class="src-un"><summary>本轮未取到的平台（' + un.length + ' 个，点击展开）</summary><ul>' +
+        un.map(u => '<li>' + esc(u.name) + '：' + esc(u.reason) + '</li>').join('') + '</ul></details>';
+    }
+    box.innerHTML = html;
   }
 
   function renderBars(date, dim) {
@@ -264,6 +340,7 @@
     D, $, $$, fmt, esc, shortDate, weekday, initNav,
     DIMS, DIM_LABEL, periodsOf, snapOf, latestOf, renderDimBar,
     computeSignals, renderSignals, renderKpis, renderRows, renderBars, renderPlans,
+    sourcesFor, sourceTags, renderSources,
     priorOf
   };
 })();
