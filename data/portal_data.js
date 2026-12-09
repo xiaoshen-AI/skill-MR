@@ -2,6 +2,7 @@ window.PORTAL_DATA = {
   "meta": {
     "title": "GitHub 热门项目商机站",
     "periods": [
+      "2026-12-09",
       "2026-12-08",
       "2026-12-07",
       "2026-12-05",
@@ -12,8 +13,8 @@ window.PORTAL_DATA = {
       "2026-11-30",
       "2026-11-28"
     ],
-    "count": 9,
-    "generated": "2026-12-08 08:48",
+    "count": 10,
+    "generated": "2026-12-09 08:43",
     "dims": [
       "daily",
       "weekly",
@@ -29,7 +30,7 @@ window.PORTAL_DATA = {
     {
       "title": "用零订阅开源工具做「内容代生产」接单",
       "sort_key": 7,
-      "pattern": "对应 Niko1221/Strata（+2852，今日冠军，消费级硬件一键跑大模型）、magnitudedev/magnitude（+1026，把模型拆分到普通 Mac / PC 的 GPU、内存和 SSD）、jackwener/OpenCLI（+124，把网站变成 CLI 并复用已登录浏览器）—— 今日榜单主线是「装在自己机器上、复用现成账号、把重复劳动交给 Agent」；工具开源免费了，替别人把它用起来、交付成品就是利润。",
+      "pattern": "对应 magnitudedev/magnitude（+1409，把模型拆到普通 Mac / PC 的 GPU、内存和 SSD）、unslothai/unsloth（+465，本地 UI 跑通并训练 LLM）、jackwener/OpenCLI（+575，把网站变成 CLI 并复用已登录浏览器）—— 今日榜单主线仍是「装在自己机器上、复用现成账号、把重复劳动交给 Agent」；工具开源免费了，替别人把它用起来、交付成品就是利润。",
       "threshold": "50～200 元。一台能上网的电脑即可，工具开源免费；可选花几十块买素材 / 字体会员提升成品质感。",
       "first": "装一个本地 AI 工具（如 OpenWorker 桌面版）+ 一份免费技能包，做 2 份样品：一份「某行业调研简报」、一份「活动页草图」。拿样品去闲鱼 / 豆瓣 / 朋友圈发「帮小商家做调研简报和页面草图」，先接 3 单练手。",
       "income": "30～100 元/份简报或草图、20～50 元/张配图。攒够 10 个作品集后涨到 100～300 元/单，再包月接「每周 5 份」稳定客户。收钱对象是内容创作者、小商家、培训机构。",
@@ -39,7 +40,7 @@ window.PORTAL_DATA = {
     {
       "title": "卖「AI 技能包 / 提示词模板」数字产品",
       "sort_key": 14,
-      "pattern": "对应 RinDig/icm-architect（+1293，把流程设计成 Agent 工作区）、tt-a1i/archify（+712，把代码库变成图表和 PR 讲解）、ChromeDevTools/chrome-devtools-mcp（+432，把调试能力开放给编码 Agent）—— 今日榜单里多个项目在做同一件事：把某个领域的 know-how 打包成 AI 能直接调用的技能、MCP 服务和可复用结构。",
+      "pattern": "对应 RinDig/icm-architect（+1709，今日冠军，把流程设计成 Agent 工作区）、ChromeDevTools/chrome-devtools-mcp（+398，把调试能力开放给编码 Agent）、ruvnet/ruflo（+129，多 Agent 编排框架）—— 今日榜单里多个项目在做同一件事：把某个领域的 know-how 打包成 AI 能直接调用的技能、MCP 服务和可复用结构。",
       "threshold": "0～20 元。闲鱼 / 爱发电开店免费；最多花十几块做一张封面图。",
       "first": "挑一个足够窄的场景（如「餐饮店朋友圈文案」「Excel 常用公式」「租房避坑话术」），用免费 AI 把经验整理成 10～20 条可直接复制的提示词 / 规则，导出 PDF，当天上架闲鱼，标题写清「帮用户省什么时间」。",
       "income": "9.9～49 元/份。先低价冲 20 个真实好评，再提到 29～99 元；积累案例后出「按你的场景定制版」199 元起。收钱对象是同平台的零散买家，不投广告、不囤货。",
@@ -49,7 +50,7 @@ window.PORTAL_DATA = {
     {
       "title": "卖「自查清单 / 避坑表」一次性文档",
       "sort_key": 14,
-      "pattern": "对应 Infisical/infisical（+582，密钥 / 证书 / 权限管理）、BitterSecurity/Decepticon（+684，红队自主 Agent）、lukasz-madon/awesome-remote-job（+1780，远程岗位与资源清单）—— 今日榜单里「把散落的坑、规则、岗位、步骤整理成可勾选 / 可复用结构」反复出现；热点会退，清单型资产能长期复用。",
+      "pattern": "对应 rohitg00/ai-engineering-from-scratch（+219，把 AI 工程的学、练、交付整理成完整路线）、BitterSecurity/Decepticon（+714，红队自主 Agent）、helm/helm 与 prometheus/prometheus 等一批老牌清单型基础设施（+23 / +43 仍在榜）—— 今日榜单里「把散落的坑、规则、步骤整理成可勾选 / 可复用结构」反复出现；热点会退，清单型资产能长期复用。",
       "threshold": "0～10 元。腾讯文档 / Canva 免费版足够做一份排版清晰的清单。",
       "first": "选一个高频踩坑场景（如「淘宝新店被罚的 30 个动作」「简历被 HR 刷掉的常见写法」「装修合同里的坑」），把你亲历或公开可查的案例整理成 30～50 条 + 一张可勾选自查表，导出 PDF。",
       "income": "9.9～39 元/份，配「付费答疑」59 元/次。每个新案例都补进清单，出「行业版 / 进阶版」再卖一轮。收钱对象是即将踩坑、愿花小钱买安心的普通人。",
@@ -59,7 +60,7 @@ window.PORTAL_DATA = {
     {
       "title": "做「跨源信息简报」付费订阅",
       "sort_key": 28,
-      "pattern": "对应 lukasz-madon/awesome-remote-job（+1780，把远程岗位与资源汇成精选清单）、tt-a1i/archify（+712，把代码库和计划变成一页答案）、jackwener/OpenCLI（+124，把网站信息变成可调用 CLI）—— 本质都是把分散信息整理成别人懒得整理的成品；工具越普及，「有人替我盯、替我汇总」越值钱。",
+      "pattern": "对应 jackwener/OpenCLI（+575，把网站信息变成可调用 CLI）、thesysdev/openui（+1187，让 AI 直接产出可交互界面）、rohitg00/ai-engineering-from-scratch（+219，把分散知识汇成一条路线）—— 本质都是把分散信息整理成别人懒得整理的成品；工具越普及，「有人替我盯、替我汇总」越值钱。",
       "threshold": "0～30 元。飞书文档 / Notion / 腾讯文档建订阅免费；可选花十几块买个域名提升信任感。",
       "first": "选一个细分、刚需、更新快的信息（如「本地新出租房」「某品类二手成交价」「行业招标公示」），先用免费 AI + 公开网页整理 3 期样刊，发到微信群 / 小红书拉 20 个种子读者。",
       "income": "19～99 元/月订阅；满 100 名付费后涨价，叠加「帮找特定信息」59 元/次。收钱对象是信息焦虑的具体人群，不依赖大流量。",
@@ -69,7 +70,7 @@ window.PORTAL_DATA = {
     {
       "title": "做「自包含单文件小工具」卖断 + 定制",
       "sort_key": 28,
-      "pattern": "对应 Niko1221/Strata（+2852，一键装、跨硬件本地跑）、magnitudedev/magnitude（+1026，普通电脑拆分模型资源）、jundot/omlx（+305，菜单栏里跑）—— 今日用户明显偏好「装在自己机器上、不联网也能用、不被订阅绑定」的形态；一个文件 / 一个本地应用双击就能跑，是最容易收一次性钱的载体。",
+      "pattern": "对应 magnitudedev/magnitude（+1409，普通电脑拆分模型资源、一键就能跑）、jesdga95/basalt（+618，本地一键推理）、andrewyng/openworker（+247，本地优先桌面 Agent）—— 今日用户明显偏好「装在自己机器上、不联网也能用、不被订阅绑定」的形态；一个文件 / 一个本地应用双击就能跑，是最容易收一次性钱的载体。",
       "threshold": "0～50 元。代码可用免费 AI 生成，网盘托管免费，前期完全零成本。",
       "first": "找一个「小而痛」的需求（如「快递费计算器」「排班表生成器」「标签拼版计算器」），用 AI 生成一个双击即开的自包含 HTML 工具，免费版放网盘引流，留一个「高级功能」入口。",
       "income": "9.9～99 元高级功能解锁费，或按需求定制 199～999 元/个。收钱对象是被 Excel 和网页广告折磨的普通用户；工具零边际成本，卖第二份几乎不花时间。",
@@ -79,9 +80,9 @@ window.PORTAL_DATA = {
     {
       "title": "做「AI 工具平民化教学」内容 + 社群",
       "sort_key": 56,
-      "pattern": "对应 Niko1221/Strata（+2852，消费级硬件一键跑大模型）、unslothai/unsloth（+483，本地 UI 训练模型）、jesdga95/basalt（+523，NVIDIA Blackwell 本地推理）—— 把高深技术降维成「小白也能照着做」的路线图和教程，是这个榜单反复出现的爆款公式。",
+      "pattern": "对应 unslothai/unsloth（+465，本地 UI 训练模型）、rohitg00/ai-engineering-from-scratch（+219，从零学 AI 工程的实战路线）、ChromeDevTools/chrome-devtools-mcp（+398，把专业调试能力开放给 Agent）—— 把高深技术降维成「小白也能照着做」的路线图和教程，是这个榜单反复出现的爆款公式。",
       "threshold": "0～30 元。手机 + 免费剪辑工具即可开号，无需投流。",
-      "first": "挑一个今日上榜的开源工具（如 OpenWorker 或 mattpocock/skills），用手机录一遍「从零到能用」的全过程，剪成 3 分钟小白教程发到 B站 / 小红书 / 抖音，主页放「完整教程文档 + 答疑群」入口。",
+      "first": "挑一个今日上榜的开源工具（如 andrewyng/openworker 或 RinDig/icm-architect），用手机录一遍「从零到能用」的全过程，剪成 3 分钟小白教程发到 B站 / 小红书 / 抖音，主页放「完整教程文档 + 答疑群」入口。",
       "income": "平台流量分成 + 付费教程 29～199 元 + 答疑社群 99 元/年。收钱对象是被 AI 工具门槛挡住、想抄作业的普通人；内容还在，收入就还在。",
       "payback": "8～16 周。内容需要养，起量慢；但只要有一条视频跑起来，长尾收入能持续半年以上。",
       "risk": "起量不确定、平台规则会变、需要持续产出。别把宝押在单条爆款上，固定每周 2 条、连续做 3 个月再评估；教程必须真能让人跑通，否则口碑崩。"
@@ -1108,8 +1109,7 @@ window.PORTAL_DATA = {
             "desc": "Agent 技能：把任何流程、想法或问题设计成 ICM 工作区（用文件夹结构当 Agent 架构），也能把现有文件夹重构成这样的结构。",
             "lang": "Python",
             "today": 1293,
-            "total": 8796,
-            "forks": 817
+            "total": 8796
           },
           {
             "repo": "Niko1221/Strata",
@@ -1117,8 +1117,7 @@ window.PORTAL_DATA = {
             "desc": "消费级硬件一键跑大模型：Windows / Linux / Mac 全平台一键安装，Strata 推理引擎通吃 Intel、AMD、Nvidia、Apple 芯片，数据不出本机。",
             "lang": "C++",
             "today": 2852,
-            "total": 56200,
-            "forks": 6522
+            "total": 56200
           },
           {
             "repo": "bitcoin/bitcoin",
@@ -1126,8 +1125,7 @@ window.PORTAL_DATA = {
             "desc": "比特币核心客户端的集成 / 暂存仓库，最老牌的开源区块链基础设施。",
             "lang": "C++",
             "today": 573,
-            "total": 92062,
-            "forks": 39849
+            "total": 92062
           },
           {
             "repo": "thesysdev/openui",
@@ -1135,8 +1133,7 @@ window.PORTAL_DATA = {
             "desc": "生成式 UI 的开放标准：让 AI 直接产出可交互界面，而不只是吐文本。",
             "lang": "TypeScript",
             "today": 1306,
-            "total": 20583,
-            "forks": 1596
+            "total": 20583
           },
           {
             "repo": "Infisical/infisical",
@@ -1144,8 +1141,7 @@ window.PORTAL_DATA = {
             "desc": "开源的密钥、证书、访问权限与 AI Agent 安全管理平台。",
             "lang": "TypeScript",
             "today": 582,
-            "total": 33074,
-            "forks": 2914
+            "total": 33074
           },
           {
             "repo": "jesdga95/basalt",
@@ -1153,8 +1149,7 @@ window.PORTAL_DATA = {
             "desc": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
             "lang": "C++",
             "today": 523,
-            "total": 4017,
-            "forks": 776
+            "total": 4017
           },
           {
             "repo": "magnitudedev/magnitude",
@@ -1162,8 +1157,7 @@ window.PORTAL_DATA = {
             "desc": "开源推理引擎：把模型拆分到 GPU、内存和 SSD，让普通 Mac / PC 也能跑，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
             "lang": "Rust",
             "today": 1026,
-            "total": 11761,
-            "forks": 938
+            "total": 11761
           },
           {
             "repo": "unslothai/unsloth",
@@ -1171,8 +1165,7 @@ window.PORTAL_DATA = {
             "desc": "本地 UI 跑通并训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen、DeepSeek、Gemma、FLUX 等。",
             "lang": "Python",
             "today": 483,
-            "total": 82119,
-            "forks": 7852
+            "total": 82119
           },
           {
             "repo": "jundot/omlx",
@@ -1180,26 +1173,15 @@ window.PORTAL_DATA = {
             "desc": "Apple Silicon 专用 LLM 推理服务器：连续批处理 + SSD 缓存，直接从 macOS 菜单栏管理。",
             "lang": "Python",
             "today": 305,
-            "total": 25013,
-            "forks": 2542
+            "total": 25013
           },
           {
             "repo": "lukasz-madon/awesome-remote-job",
             "url": "https://github.com/lukasz-madon/awesome-remote-job",
-            "desc": "远程工作与远程资源精选清单，持续收录可远程岗位和配套工具。",
-            "lang": "",
-            "today": 1780,
-            "total": 54257,
-            "forks": 5250
-          },
-          {
-            "repo": "flectar/mail",
-            "url": "https://github.com/flectar/mail",
             "desc": "从零打造的高性能邮件客户端：启动快、响应原生，空闲时仅占约 20MB 私有内存。",
             "lang": "Rust",
             "today": 270,
-            "total": 2998,
-            "forks": 244
+            "total": 2998
           },
           {
             "repo": "jackwener/OpenCLI",
@@ -1207,8 +1189,7 @@ window.PORTAL_DATA = {
             "desc": "把任意网站变成 CLI，并让 AI Agent 直接使用你已经登录的浏览器。",
             "lang": "JavaScript",
             "today": 124,
-            "total": 32190,
-            "forks": 3195
+            "total": 32190
           },
           {
             "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -1216,8 +1197,7 @@ window.PORTAL_DATA = {
             "desc": "把 Chrome DevTools 的调试能力开放给编码 Agent 的 MCP 服务。",
             "lang": "TypeScript",
             "today": 432,
-            "total": 61762,
-            "forks": 5194
+            "total": 61762
           },
           {
             "repo": "avelino/awesome-go",
@@ -1225,8 +1205,7 @@ window.PORTAL_DATA = {
             "desc": "Go 语言框架、库与软件精选清单。",
             "lang": "Go",
             "today": 219,
-            "total": 198201,
-            "forks": 13881
+            "total": 198201
           },
           {
             "repo": "tt-a1i/archify",
@@ -1234,8 +1213,7 @@ window.PORTAL_DATA = {
             "desc": "Agent 技能：把想法、计划或代码库变成交互式图表、一页答案、架构诊断、故事视频和 PR 讲解，支持 10 种图表。",
             "lang": "JavaScript",
             "today": 712,
-            "total": 105430,
-            "forks": 7259
+            "total": 105430
           },
           {
             "repo": "BitterSecurity/Decepticon",
@@ -1243,8 +1221,203 @@ window.PORTAL_DATA = {
             "desc": "面向红队的自主攻击 Agent。",
             "lang": "Python",
             "today": 684,
-            "total": 8521,
-            "forks": 1717
+            "total": 8521
+          }
+        ]
+      },
+      "2026-12-09": {
+        "date": "2026-12-09",
+        "snapshot": "2026-12-09 08:37（GMT+8，三周期榜单 + 多源情报）",
+        "fetch": "官方页面直取（fetch_trending.py 一次抓完 ?since=daily/weekly/monthly，未走 Search API；三周期均一次成功）+ 多源脚本直连 23 个平台（21 个有效，Reddit / V2EX 超时，其余固定无接口项如实列出）",
+        "repos": [
+          {
+            "repo": "ChromeDevTools/chrome-devtools-mcp",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+            "desc": "把 Chrome DevTools 的调试能力开放给编码 Agent 的 MCP 服务。",
+            "lang": "TypeScript",
+            "today": 398,
+            "total": 62232,
+            "forks": 5250
+          },
+          {
+            "repo": "helm/helm",
+            "url": "https://github.com/helm/helm",
+            "desc": "Kubernetes 的包管理器，用 Helm Chart 安装和管理集群应用。",
+            "lang": "Go",
+            "today": 23,
+            "total": 30726,
+            "forks": 7991
+          },
+          {
+            "repo": "RinDig/icm-architect",
+            "url": "https://github.com/RinDig/icm-architect",
+            "desc": "Agent 技能：把任何流程、想法或问题设计成 ICM 工作区（用文件夹结构当 Agent 架构），也能把现有文件夹重构成这样的结构。",
+            "lang": "Python",
+            "today": 1709,
+            "total": 10028,
+            "forks": 971
+          },
+          {
+            "repo": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo",
+            "desc": "多 Agent 编排框架：部署智能体集群、协调自主工作流，带自适应记忆、自学习、联邦与向量 RAG，原生对接 Claude Code / Codex 等。",
+            "lang": "TypeScript",
+            "today": 129,
+            "total": 83397,
+            "forks": 9859
+          },
+          {
+            "repo": "prettier/prettier",
+            "url": "https://github.com/prettier/prettier",
+            "desc": "有主见的代码格式化器，一键统一代码风格。",
+            "lang": "JavaScript",
+            "today": 19,
+            "total": 52662,
+            "forks": 5120
+          },
+          {
+            "repo": "fluxcd/flux2",
+            "url": "https://github.com/fluxcd/flux2",
+            "desc": "面向 Kubernetes 的开放可扩展持续交付方案，基于 GitOps Toolkit。",
+            "lang": "Go",
+            "today": 13,
+            "total": 8694,
+            "forks": 866
+          },
+          {
+            "repo": "rohitg00/ai-engineering-from-scratch",
+            "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+            "desc": "从零学 AI 工程：学、做、把成果交付给别人的完整实战路线。",
+            "lang": "Python",
+            "today": 219,
+            "total": 82376,
+            "forks": 14892
+          },
+          {
+            "repo": "thesysdev/openui",
+            "url": "https://github.com/thesysdev/openui",
+            "desc": "生成式 UI 的开放标准：让 AI 直接产出可交互界面，而不只是吐文本。",
+            "lang": "TypeScript",
+            "today": 1187,
+            "total": 21536,
+            "forks": 1691
+          },
+          {
+            "repo": "elastic/elasticsearch",
+            "url": "https://github.com/elastic/elasticsearch",
+            "desc": "免费开源的分布式 RESTful 搜索引擎。",
+            "lang": "Java",
+            "today": 18,
+            "total": 79090,
+            "forks": 26176
+          },
+          {
+            "repo": "nodejs/node",
+            "url": "https://github.com/nodejs/node",
+            "desc": "Node.js JavaScript 运行时。",
+            "lang": "JavaScript",
+            "today": 45,
+            "total": 123742,
+            "forks": 37997
+          },
+          {
+            "repo": "magnitudedev/magnitude",
+            "url": "https://github.com/magnitudedev/magnitude",
+            "desc": "开源推理引擎：把模型拆分到 GPU、内存和 SSD，让普通 Mac / PC 也能跑，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
+            "lang": "Rust",
+            "today": 1409,
+            "total": 13058,
+            "forks": 1098
+          },
+          {
+            "repo": "BitterSecurity/Decepticon",
+            "url": "https://github.com/BitterSecurity/Decepticon",
+            "desc": "面向红队的自主攻击 Agent。",
+            "lang": "Python",
+            "today": 714,
+            "total": 9204,
+            "forks": 1829
+          },
+          {
+            "repo": "unslothai/unsloth",
+            "url": "https://github.com/unslothai/unsloth",
+            "desc": "本地 UI 跑通并训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen、DeepSeek、Gemma、FLUX 等。",
+            "lang": "Python",
+            "today": 465,
+            "total": 82536,
+            "forks": 7946
+          },
+          {
+            "repo": "rancher/rancher",
+            "url": "https://github.com/rancher/rancher",
+            "desc": "完整的容器管理平台，统一管理多集群 Kubernetes。",
+            "lang": "Go",
+            "today": 14,
+            "total": 26213,
+            "forks": 3276
+          },
+          {
+            "repo": "goharbor/harbor",
+            "url": "https://github.com/goharbor/harbor",
+            "desc": "CNCF 毕业的开源容器镜像仓库，支持策略、权限控制、漏洞扫描与签名。",
+            "lang": "Go",
+            "today": 24,
+            "total": 30030,
+            "forks": 5503
+          },
+          {
+            "repo": "zeux/meshoptimizer",
+            "url": "https://github.com/zeux/meshoptimizer",
+            "desc": "网格优化库，让 3D 网格更小、渲染更快。",
+            "lang": "C++",
+            "today": 27,
+            "total": 9309,
+            "forks": 824
+          },
+          {
+            "repo": "jesdga95/basalt",
+            "url": "https://github.com/jesdga95/basalt",
+            "desc": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
+            "lang": "C++",
+            "today": 618,
+            "total": 4590,
+            "forks": 919
+          },
+          {
+            "repo": "prometheus/prometheus",
+            "url": "https://github.com/prometheus/prometheus",
+            "desc": "Prometheus 监控系统与时序数据库。",
+            "lang": "Go",
+            "today": 43,
+            "total": 68399,
+            "forks": 11152
+          },
+          {
+            "repo": "grafana/loki",
+            "url": "https://github.com/grafana/loki",
+            "desc": "类似 Prometheus 的日志聚合系统。",
+            "lang": "Go",
+            "today": 29,
+            "total": 29521,
+            "forks": 4266
+          },
+          {
+            "repo": "jackwener/OpenCLI",
+            "url": "https://github.com/jackwener/OpenCLI",
+            "desc": "把任意网站变成 CLI，并让 AI Agent 直接使用你已经登录的浏览器（内置 170+ 站点适配器）。",
+            "lang": "JavaScript",
+            "today": 575,
+            "total": 32764,
+            "forks": 3295
+          },
+          {
+            "repo": "andrewyng/openworker",
+            "url": "https://github.com/andrewyng/openworker",
+            "desc": "吴恩达团队的本地优先桌面 AI Agent：在已用的工具里做调研、写作、审代码和执行任务，可自带云端或本地模型、操作需人工审批；另附 Harness SDK 可开发自己的 Agent 应用（简介据官方仓库 README 网页补全）。",
+            "lang": "Python",
+            "today": 247,
+            "total": 22174,
+            "forks": 3281
           }
         ]
       }
@@ -2227,7 +2400,7 @@ window.PORTAL_DATA = {
           {
             "repo": "bitcoin/bitcoin",
             "url": "https://github.com/bitcoin/bitcoin",
-            "desc": "比特币核心客户端的集成 / 暂存仓库，最老牌的开源区块链基础设施。",
+            "desc": "Bitcoin Core integration/staging tree",
             "lang": "C++",
             "today": 724,
             "total": 91689,
@@ -2374,6 +2547,148 @@ window.PORTAL_DATA = {
             "today": 5405,
             "total": 334453,
             "forks": 29942
+          }
+        ]
+      },
+      "2026-12-09": {
+        "date": "2026-12-09",
+        "snapshot": "",
+        "fetch": "官方 Trending 周榜",
+        "repos": [
+          {
+            "repo": "VoltAgent/awesome-design-md",
+            "url": "https://github.com/VoltAgent/awesome-design-md",
+            "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+            "lang": "",
+            "today": 7273,
+            "total": 137523,
+            "forks": 15023
+          },
+          {
+            "repo": "anthropics/formal-math",
+            "url": "https://github.com/anthropics/formal-math",
+            "desc": "",
+            "lang": "Lean",
+            "today": 804,
+            "total": 2317,
+            "forks": 289
+          },
+          {
+            "repo": "p-e-w/heretic",
+            "url": "https://github.com/p-e-w/heretic",
+            "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+            "lang": "Python",
+            "today": 1942,
+            "total": 46439,
+            "forks": 9251
+          },
+          {
+            "repo": "jesdga95/basalt",
+            "url": "https://github.com/jesdga95/basalt",
+            "desc": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
+            "lang": "C++",
+            "today": 1879,
+            "total": 4590,
+            "forks": 919
+          },
+          {
+            "repo": "stablyai/orca",
+            "url": "https://github.com/stablyai/orca",
+            "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+            "lang": "TypeScript",
+            "today": 17137,
+            "total": 166427,
+            "forks": 10703
+          },
+          {
+            "repo": "andrewyng/openworker",
+            "url": "https://github.com/andrewyng/openworker",
+            "desc": "吴恩达团队的本地优先桌面 AI Agent：在已用的工具里做调研、写作、审代码和执行任务，可自带云端或本地模型、操作需人工审批；另附 Harness SDK 可开发自己的 Agent 应用（简介据官方仓库 README 网页补全）。",
+            "lang": "Python",
+            "today": 2300,
+            "total": 22174,
+            "forks": 3281
+          },
+          {
+            "repo": "magnitudedev/magnitude",
+            "url": "https://github.com/magnitudedev/magnitude",
+            "desc": "开源推理引擎：把模型拆分到 GPU、内存和 SSD，让普通 Mac / PC 也能跑，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
+            "lang": "Rust",
+            "today": 3172,
+            "total": 13058,
+            "forks": 1098
+          },
+          {
+            "repo": "bitcoin/bitcoin",
+            "url": "https://github.com/bitcoin/bitcoin",
+            "desc": "Bitcoin Core integration/staging tree",
+            "lang": "C++",
+            "today": 1486,
+            "total": 92223,
+            "forks": 39853
+          },
+          {
+            "repo": "jundot/omlx",
+            "url": "https://github.com/jundot/omlx",
+            "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+            "lang": "Python",
+            "today": 1007,
+            "total": 25163,
+            "forks": 2596
+          },
+          {
+            "repo": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+            "lang": "Python",
+            "today": 3692,
+            "total": 82399,
+            "forks": 7488
+          },
+          {
+            "repo": "kunkundi/crossdesk",
+            "url": "https://github.com/kunkundi/crossdesk",
+            "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+            "lang": "C++",
+            "today": 2514,
+            "total": 12753,
+            "forks": 1402
+          },
+          {
+            "repo": "zhouxiaoka/autoclip",
+            "url": "https://github.com/zhouxiaoka/autoclip",
+            "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+            "lang": "Python",
+            "today": 3360,
+            "total": 23362,
+            "forks": 3023
+          },
+          {
+            "repo": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins",
+            "desc": "Cursor plugin specification and official plugins",
+            "lang": "TypeScript",
+            "today": 1782,
+            "total": 22550,
+            "forks": 2654
+          },
+          {
+            "repo": "cathrynlavery/diagram-design",
+            "url": "https://github.com/cathrynlavery/diagram-design",
+            "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+            "lang": "HTML",
+            "today": 3943,
+            "total": 80798,
+            "forks": 5553
+          },
+          {
+            "repo": "Infisical/infisical",
+            "url": "https://github.com/Infisical/infisical",
+            "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+            "lang": "TypeScript",
+            "today": 2408,
+            "total": 33382,
+            "forks": 2911
           }
         ]
       }
@@ -3775,6 +4090,166 @@ window.PORTAL_DATA = {
             "forks": 16882
           }
         ]
+      },
+      "2026-12-09": {
+        "date": "2026-12-09",
+        "snapshot": "",
+        "fetch": "官方 Trending 月榜",
+        "repos": [
+          {
+            "repo": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter",
+            "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+            "lang": "Python",
+            "today": 31462,
+            "total": 36734,
+            "forks": 3448
+          },
+          {
+            "repo": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+            "lang": "TypeScript",
+            "today": 8707,
+            "total": 17406,
+            "forks": 1811
+          },
+          {
+            "repo": "backnotprop/plannotator",
+            "url": "https://github.com/backnotprop/plannotator",
+            "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+            "lang": "TypeScript",
+            "today": 7132,
+            "total": 16971,
+            "forks": 1392
+          },
+          {
+            "repo": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+            "lang": "Python",
+            "today": 15596,
+            "total": 82399,
+            "forks": 7488
+          },
+          {
+            "repo": "anthropics/skills",
+            "url": "https://github.com/anthropics/skills",
+            "desc": "Public repository for Agent Skills",
+            "lang": "Python",
+            "today": 17301,
+            "total": 205927,
+            "forks": 24123
+          },
+          {
+            "repo": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything",
+            "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+            "lang": "Python",
+            "today": 13760,
+            "total": 72002,
+            "forks": 6645
+          },
+          {
+            "repo": "p-e-w/heretic",
+            "url": "https://github.com/p-e-w/heretic",
+            "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+            "lang": "Python",
+            "today": 6583,
+            "total": 46439,
+            "forks": 9251
+          },
+          {
+            "repo": "meta/astryx",
+            "url": "https://github.com/meta/astryx",
+            "desc": "An open source design system that's fully customizable and agent ready",
+            "lang": "TypeScript",
+            "today": 20739,
+            "total": 35571,
+            "forks": 2784
+          },
+          {
+            "repo": "kajisho5/ffmpeg-skill",
+            "url": "https://github.com/kajisho5/ffmpeg-skill",
+            "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+            "lang": "Python",
+            "today": 10400,
+            "total": 15229,
+            "forks": 1161
+          },
+          {
+            "repo": "pingdotgg/t3code",
+            "url": "https://github.com/pingdotgg/t3code",
+            "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+            "lang": "TypeScript",
+            "today": 41921,
+            "total": 93555,
+            "forks": 16002
+          },
+          {
+            "repo": "tradermonty/claude-trading-skills",
+            "url": "https://github.com/tradermonty/claude-trading-skills",
+            "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+            "lang": "Python",
+            "today": 6588,
+            "total": 10294,
+            "forks": 1541
+          },
+          {
+            "repo": "ZhuLinsen/daily_stock_analysis",
+            "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+            "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+            "lang": "Python",
+            "today": 9209,
+            "total": 76888,
+            "forks": 59775
+          },
+          {
+            "repo": "obsidianmd/obsidian-skills",
+            "url": "https://github.com/obsidianmd/obsidian-skills",
+            "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+            "lang": "Shell",
+            "today": 6464,
+            "total": 57408,
+            "forks": 4025
+          },
+          {
+            "repo": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers",
+            "desc": "An agentic skills framework & software development methodology that works.",
+            "lang": "Shell",
+            "today": 24572,
+            "total": 335032,
+            "forks": 29918
+          },
+          {
+            "repo": "LadybirdBrowser/ladybird",
+            "url": "https://github.com/LadybirdBrowser/ladybird",
+            "desc": "Truly independent web browser",
+            "lang": "Rust",
+            "today": 4369,
+            "total": 71089,
+            "forks": 3439
+          },
+          {
+            "repo": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind",
+            "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+            "lang": "Python",
+            "today": 11339,
+            "total": 76108,
+            "forks": 9953
+          },
+          {
+            "repo": "ggml-org/llama.cpp",
+            "url": "https://github.com/ggml-org/llama.cpp",
+            "desc": "LLM inference in C/C++",
+            "lang": "C++",
+            "today": 5822,
+            "total": 138299,
+            "forks": 26857
+          }
+        ]
       }
     }
   },
@@ -4798,8 +5273,7 @@ window.PORTAL_DATA = {
           "desc": "Agent 技能：把任何流程、想法或问题设计成 ICM 工作区（用文件夹结构当 Agent 架构），也能把现有文件夹重构成这样的结构。",
           "lang": "Python",
           "today": 1293,
-          "total": 8796,
-          "forks": 817
+          "total": 8796
         },
         {
           "repo": "Niko1221/Strata",
@@ -4807,8 +5281,7 @@ window.PORTAL_DATA = {
           "desc": "消费级硬件一键跑大模型：Windows / Linux / Mac 全平台一键安装，Strata 推理引擎通吃 Intel、AMD、Nvidia、Apple 芯片，数据不出本机。",
           "lang": "C++",
           "today": 2852,
-          "total": 56200,
-          "forks": 6522
+          "total": 56200
         },
         {
           "repo": "bitcoin/bitcoin",
@@ -4816,8 +5289,7 @@ window.PORTAL_DATA = {
           "desc": "比特币核心客户端的集成 / 暂存仓库，最老牌的开源区块链基础设施。",
           "lang": "C++",
           "today": 573,
-          "total": 92062,
-          "forks": 39849
+          "total": 92062
         },
         {
           "repo": "thesysdev/openui",
@@ -4825,8 +5297,7 @@ window.PORTAL_DATA = {
           "desc": "生成式 UI 的开放标准：让 AI 直接产出可交互界面，而不只是吐文本。",
           "lang": "TypeScript",
           "today": 1306,
-          "total": 20583,
-          "forks": 1596
+          "total": 20583
         },
         {
           "repo": "Infisical/infisical",
@@ -4834,8 +5305,7 @@ window.PORTAL_DATA = {
           "desc": "开源的密钥、证书、访问权限与 AI Agent 安全管理平台。",
           "lang": "TypeScript",
           "today": 582,
-          "total": 33074,
-          "forks": 2914
+          "total": 33074
         },
         {
           "repo": "jesdga95/basalt",
@@ -4843,8 +5313,7 @@ window.PORTAL_DATA = {
           "desc": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
           "lang": "C++",
           "today": 523,
-          "total": 4017,
-          "forks": 776
+          "total": 4017
         },
         {
           "repo": "magnitudedev/magnitude",
@@ -4852,8 +5321,7 @@ window.PORTAL_DATA = {
           "desc": "开源推理引擎：把模型拆分到 GPU、内存和 SSD，让普通 Mac / PC 也能跑，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
           "lang": "Rust",
           "today": 1026,
-          "total": 11761,
-          "forks": 938
+          "total": 11761
         },
         {
           "repo": "unslothai/unsloth",
@@ -4861,8 +5329,7 @@ window.PORTAL_DATA = {
           "desc": "本地 UI 跑通并训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen、DeepSeek、Gemma、FLUX 等。",
           "lang": "Python",
           "today": 483,
-          "total": 82119,
-          "forks": 7852
+          "total": 82119
         },
         {
           "repo": "jundot/omlx",
@@ -4870,26 +5337,15 @@ window.PORTAL_DATA = {
           "desc": "Apple Silicon 专用 LLM 推理服务器：连续批处理 + SSD 缓存，直接从 macOS 菜单栏管理。",
           "lang": "Python",
           "today": 305,
-          "total": 25013,
-          "forks": 2542
+          "total": 25013
         },
         {
           "repo": "lukasz-madon/awesome-remote-job",
           "url": "https://github.com/lukasz-madon/awesome-remote-job",
-          "desc": "远程工作与远程资源精选清单，持续收录可远程岗位和配套工具。",
-          "lang": "",
-          "today": 1780,
-          "total": 54257,
-          "forks": 5250
-        },
-        {
-          "repo": "flectar/mail",
-          "url": "https://github.com/flectar/mail",
           "desc": "从零打造的高性能邮件客户端：启动快、响应原生，空闲时仅占约 20MB 私有内存。",
           "lang": "Rust",
           "today": 270,
-          "total": 2998,
-          "forks": 244
+          "total": 2998
         },
         {
           "repo": "jackwener/OpenCLI",
@@ -4897,8 +5353,7 @@ window.PORTAL_DATA = {
           "desc": "把任意网站变成 CLI，并让 AI Agent 直接使用你已经登录的浏览器。",
           "lang": "JavaScript",
           "today": 124,
-          "total": 32190,
-          "forks": 3195
+          "total": 32190
         },
         {
           "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -4906,8 +5361,7 @@ window.PORTAL_DATA = {
           "desc": "把 Chrome DevTools 的调试能力开放给编码 Agent 的 MCP 服务。",
           "lang": "TypeScript",
           "today": 432,
-          "total": 61762,
-          "forks": 5194
+          "total": 61762
         },
         {
           "repo": "avelino/awesome-go",
@@ -4915,8 +5369,7 @@ window.PORTAL_DATA = {
           "desc": "Go 语言框架、库与软件精选清单。",
           "lang": "Go",
           "today": 219,
-          "total": 198201,
-          "forks": 13881
+          "total": 198201
         },
         {
           "repo": "tt-a1i/archify",
@@ -4924,8 +5377,7 @@ window.PORTAL_DATA = {
           "desc": "Agent 技能：把想法、计划或代码库变成交互式图表、一页答案、架构诊断、故事视频和 PR 讲解，支持 10 种图表。",
           "lang": "JavaScript",
           "today": 712,
-          "total": 105430,
-          "forks": 7259
+          "total": 105430
         },
         {
           "repo": "BitterSecurity/Decepticon",
@@ -4933,8 +5385,203 @@ window.PORTAL_DATA = {
           "desc": "面向红队的自主攻击 Agent。",
           "lang": "Python",
           "today": 684,
-          "total": 8521,
-          "forks": 1717
+          "total": 8521
+        }
+      ]
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "snapshot": "2026-12-09 08:37（GMT+8，三周期榜单 + 多源情报）",
+      "fetch": "官方页面直取（fetch_trending.py 一次抓完 ?since=daily/weekly/monthly，未走 Search API；三周期均一次成功）+ 多源脚本直连 23 个平台（21 个有效，Reddit / V2EX 超时，其余固定无接口项如实列出）",
+      "repos": [
+        {
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "desc": "把 Chrome DevTools 的调试能力开放给编码 Agent 的 MCP 服务。",
+          "lang": "TypeScript",
+          "today": 398,
+          "total": 62232,
+          "forks": 5250
+        },
+        {
+          "repo": "helm/helm",
+          "url": "https://github.com/helm/helm",
+          "desc": "Kubernetes 的包管理器，用 Helm Chart 安装和管理集群应用。",
+          "lang": "Go",
+          "today": 23,
+          "total": 30726,
+          "forks": 7991
+        },
+        {
+          "repo": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "desc": "Agent 技能：把任何流程、想法或问题设计成 ICM 工作区（用文件夹结构当 Agent 架构），也能把现有文件夹重构成这样的结构。",
+          "lang": "Python",
+          "today": 1709,
+          "total": 10028,
+          "forks": 971
+        },
+        {
+          "repo": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "desc": "多 Agent 编排框架：部署智能体集群、协调自主工作流，带自适应记忆、自学习、联邦与向量 RAG，原生对接 Claude Code / Codex 等。",
+          "lang": "TypeScript",
+          "today": 129,
+          "total": 83397,
+          "forks": 9859
+        },
+        {
+          "repo": "prettier/prettier",
+          "url": "https://github.com/prettier/prettier",
+          "desc": "有主见的代码格式化器，一键统一代码风格。",
+          "lang": "JavaScript",
+          "today": 19,
+          "total": 52662,
+          "forks": 5120
+        },
+        {
+          "repo": "fluxcd/flux2",
+          "url": "https://github.com/fluxcd/flux2",
+          "desc": "面向 Kubernetes 的开放可扩展持续交付方案，基于 GitOps Toolkit。",
+          "lang": "Go",
+          "today": 13,
+          "total": 8694,
+          "forks": 866
+        },
+        {
+          "repo": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "desc": "从零学 AI 工程：学、做、把成果交付给别人的完整实战路线。",
+          "lang": "Python",
+          "today": 219,
+          "total": 82376,
+          "forks": 14892
+        },
+        {
+          "repo": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "desc": "生成式 UI 的开放标准：让 AI 直接产出可交互界面，而不只是吐文本。",
+          "lang": "TypeScript",
+          "today": 1187,
+          "total": 21536,
+          "forks": 1691
+        },
+        {
+          "repo": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "desc": "免费开源的分布式 RESTful 搜索引擎。",
+          "lang": "Java",
+          "today": 18,
+          "total": 79090,
+          "forks": 26176
+        },
+        {
+          "repo": "nodejs/node",
+          "url": "https://github.com/nodejs/node",
+          "desc": "Node.js JavaScript 运行时。",
+          "lang": "JavaScript",
+          "today": 45,
+          "total": 123742,
+          "forks": 37997
+        },
+        {
+          "repo": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "desc": "开源推理引擎：把模型拆分到 GPU、内存和 SSD，让普通 Mac / PC 也能跑，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
+          "lang": "Rust",
+          "today": 1409,
+          "total": 13058,
+          "forks": 1098
+        },
+        {
+          "repo": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "desc": "面向红队的自主攻击 Agent。",
+          "lang": "Python",
+          "today": 714,
+          "total": 9204,
+          "forks": 1829
+        },
+        {
+          "repo": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "desc": "本地 UI 跑通并训练 LLM 与扩散模型，支持 GGUF、MLX、Qwen、DeepSeek、Gemma、FLUX 等。",
+          "lang": "Python",
+          "today": 465,
+          "total": 82536,
+          "forks": 7946
+        },
+        {
+          "repo": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "desc": "完整的容器管理平台，统一管理多集群 Kubernetes。",
+          "lang": "Go",
+          "today": 14,
+          "total": 26213,
+          "forks": 3276
+        },
+        {
+          "repo": "goharbor/harbor",
+          "url": "https://github.com/goharbor/harbor",
+          "desc": "CNCF 毕业的开源容器镜像仓库，支持策略、权限控制、漏洞扫描与签名。",
+          "lang": "Go",
+          "today": 24,
+          "total": 30030,
+          "forks": 5503
+        },
+        {
+          "repo": "zeux/meshoptimizer",
+          "url": "https://github.com/zeux/meshoptimizer",
+          "desc": "网格优化库，让 3D 网格更小、渲染更快。",
+          "lang": "C++",
+          "today": 27,
+          "total": 9309,
+          "forks": 824
+        },
+        {
+          "repo": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "desc": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。",
+          "lang": "C++",
+          "today": 618,
+          "total": 4590,
+          "forks": 919
+        },
+        {
+          "repo": "prometheus/prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "desc": "Prometheus 监控系统与时序数据库。",
+          "lang": "Go",
+          "today": 43,
+          "total": 68399,
+          "forks": 11152
+        },
+        {
+          "repo": "grafana/loki",
+          "url": "https://github.com/grafana/loki",
+          "desc": "类似 Prometheus 的日志聚合系统。",
+          "lang": "Go",
+          "today": 29,
+          "total": 29521,
+          "forks": 4266
+        },
+        {
+          "repo": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "desc": "把任意网站变成 CLI，并让 AI Agent 直接使用你已经登录的浏览器（内置 170+ 站点适配器）。",
+          "lang": "JavaScript",
+          "today": 575,
+          "total": 32764,
+          "forks": 3295
+        },
+        {
+          "repo": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "desc": "吴恩达团队的本地优先桌面 AI Agent：在已用的工具里做调研、写作、审代码和执行任务，可自带云端或本地模型、操作需人工审批；另附 Harness SDK 可开发自己的 Agent 应用（简介据官方仓库 README 网页补全）。",
+          "lang": "Python",
+          "today": 247,
+          "total": 22174,
+          "forks": 3281
         }
       ]
     }
@@ -4948,244 +5595,244 @@ window.PORTAL_DATA = {
       "count": 30,
       "items": [
         {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "title": "After the Lead Detonation in Iowa",
+          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
           "desc": "",
           "repo": "",
-          "score": 341,
-          "time": "2026-12-08 05:06"
+          "score": 254,
+          "time": "2026-12-09 04:58"
         },
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "url": "https://news.ycombinator.com/item?id=50798828",
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "desc": "",
           "repo": "",
-          "score": 604,
-          "time": "2026-12-08 02:46"
+          "score": 797,
+          "time": "2026-12-09 01:03"
         },
         {
-          "title": "AI circular financing, mapped: is there an AI bubble?",
-          "url": "https://ai-circular-economy.com/",
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
           "desc": "",
           "repo": "",
-          "score": 29,
-          "time": "2026-12-08 08:08"
-        },
-        {
-          "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-          "desc": "",
-          "repo": "",
-          "score": 125,
-          "time": "2026-12-08 05:20"
-        },
-        {
-          "title": "Beyond the Theorem Economy",
-          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-          "desc": "",
-          "repo": "",
-          "score": 25,
-          "time": "2026-12-08 07:56"
-        },
-        {
-          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-          "url": "https://cohere.com/blog/transcribe-2",
-          "desc": "",
-          "repo": "",
-          "score": 225,
-          "time": "2026-12-08 03:49"
-        },
-        {
-          "title": "They are vibecoding in the field",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-          "desc": "",
-          "repo": "",
-          "score": 420,
-          "time": "2026-12-08 01:00"
-        },
-        {
-          "title": "Ask HN: Is Learning a Waste of Time?",
-          "url": "https://news.ycombinator.com/item?id=50797973",
-          "desc": "",
-          "repo": "",
-          "score": 289,
-          "time": "2026-12-08 01:37"
-        },
-        {
-          "title": "Small acts of kindness matter more than you think (2023)",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-          "desc": "",
-          "repo": "",
-          "score": 269,
-          "time": "2026-12-08 00:44"
-        },
-        {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "desc": "",
-          "repo": "",
-          "score": 140,
-          "time": "2026-12-07 23:39"
-        },
-        {
-          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-          "desc": "",
-          "repo": "",
-          "score": 85,
-          "time": "2026-12-06 08:55"
-        },
-        {
-          "title": "First footage of an anglerfish sucking prey into its toothed maw",
-          "url": "https://www.cbc.ca/lite/story/9.7447059",
-          "desc": "",
-          "repo": "",
-          "score": 21,
-          "time": "2026-12-06 09:50"
-        },
-        {
-          "title": "Critical Vulnerability Chain in TeamViewer Clients",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-          "desc": "",
-          "repo": "",
-          "score": 518,
-          "time": "2026-12-07 19:35"
-        },
-        {
-          "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
-          "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
-          "desc": "",
-          "repo": "",
-          "score": 43,
-          "time": "2026-12-04 23:33"
-        },
-        {
-          "title": "Xbox CLI",
-          "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-          "desc": "",
-          "repo": "xbox/cli",
           "score": 160,
-          "time": "2026-12-03 20:13"
+          "time": "2026-12-09 03:57"
         },
         {
-          "title": "A Better UTF-8 Automaton",
-          "url": "https://orlp.net/blog/utf8-dfa/",
+          "title": "Vega",
+          "url": "https://www.nianticspatial.com/blog/vega",
           "desc": "",
           "repo": "",
-          "score": 86,
-          "time": "2026-12-06 20:55"
+          "score": 252,
+          "time": "2026-12-09 03:19"
         },
         {
-          "title": "GitHub needs collective moderation primitives",
-          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "desc": "",
           "repo": "",
-          "score": 176,
-          "time": "2026-12-08 00:54"
+          "score": 621,
+          "time": "2026-12-08 22:48"
         },
         {
-          "title": "Disruption with GitHub Actions",
-          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
           "desc": "",
           "repo": "",
-          "score": 94,
-          "time": "2026-12-08 03:30"
+          "score": 283,
+          "time": "2026-12-09 01:00"
         },
         {
-          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "title": "GameStop sells Bitcoin stake for over $300M.00 loss",
+          "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
           "desc": "",
           "repo": "",
-          "score": 348,
-          "time": "2026-12-07 21:02"
+          "score": 4,
+          "time": "2026-12-09 08:32"
         },
         {
-          "title": "No New Crops",
-          "url": "https://ambrook.com/offrange/perspective/no-new-crops",
+          "title": "The New Autodidacts",
+          "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
           "desc": "",
           "repo": "",
-          "score": 23,
-          "time": "2026-12-02 21:00"
+          "score": 97,
+          "time": "2026-12-08 13:33"
         },
         {
-          "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-          "url": "https://www.runconverge.com/careers/product-engineer",
+          "title": "Why did big pharmaceutical companies abandon antibiotics?",
+          "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
           "desc": "",
           "repo": "",
-          "score": 1,
-          "time": "2026-12-08 01:01"
+          "score": 75,
+          "time": "2026-12-05 21:10"
         },
         {
-          "title": "Lawmakers Probe Data Security at ID Verification Firms",
-          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "title": "Life has seven secrets but I can only remember one at a time",
+          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
           "desc": "",
           "repo": "",
-          "score": 170,
-          "time": "2026-12-07 23:19"
+          "score": 183,
+          "time": "2026-12-09 00:36"
         },
         {
-          "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-          "url": "https://defyallchallenges.com/",
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
           "desc": "",
           "repo": "",
-          "score": 78,
-          "time": "2026-12-08 03:11"
+          "score": 227,
+          "time": "2026-12-08 19:43"
         },
         {
-          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
           "desc": "",
           "repo": "",
-          "score": 493,
-          "time": "2026-12-07 18:46"
+          "score": 600,
+          "time": "2026-12-08 22:25"
         },
         {
-          "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-          "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-          "desc": "",
-          "repo": "FrickHazard/typescript-riemann-hypothesis",
-          "score": 3,
-          "time": "2026-12-08 08:30"
-        },
-        {
-          "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-          "url": "https://arxiv.org/abs/2612.07426",
+          "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
           "desc": "",
           "repo": "",
-          "score": 150,
-          "time": "2026-12-08 00:26"
+          "score": 45,
+          "time": "2026-12-09 04:39"
         },
         {
-          "title": "Tesla and SpaceX end talks over merger",
-          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
           "desc": "",
           "repo": "",
-          "score": 304,
-          "time": "2026-12-07 20:12"
+          "score": 1412,
+          "time": "2026-12-08 16:17"
         },
         {
-          "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-          "url": "https://github.com/gfire-sigs/gvx",
-          "desc": "",
-          "repo": "gfire-sigs/gvx",
-          "score": 51,
-          "time": "2026-12-05 23:20"
-        },
-        {
-          "title": "So all software is free as in money now?",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
           "desc": "",
           "repo": "",
-          "score": 485,
-          "time": "2026-12-07 16:43"
+          "score": 106,
+          "time": "2026-12-09 01:19"
         },
         {
-          "title": "Show HN: A map of where your savings would last a lifetime",
-          "url": "https://wheretoretire.app",
+          "title": "The EU is sneaking Chat Control through the backdoor",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
           "desc": "",
           "repo": "",
-          "score": 66,
-          "time": "2026-12-08 02:50"
+          "score": 625,
+          "time": "2026-12-09 00:59"
+        },
+        {
+          "title": "The War Thunder Forum Closure",
+          "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+          "desc": "",
+          "repo": "",
+          "score": 120,
+          "time": "2026-12-08 05:11"
+        },
+        {
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "desc": "",
+          "repo": "",
+          "score": 746,
+          "time": "2026-12-08 20:57"
+        },
+        {
+          "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+          "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+          "desc": "",
+          "repo": "",
+          "score": 88,
+          "time": "2026-12-03 21:21"
+        },
+        {
+          "title": "Frank Miller has died",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+          "desc": "",
+          "repo": "",
+          "score": 232,
+          "time": "2026-12-09 01:15"
+        },
+        {
+          "title": "Plasma physics progress towards fusion energy",
+          "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+          "desc": "",
+          "repo": "",
+          "score": 114,
+          "time": "2026-12-09 00:04"
+        },
+        {
+          "title": "Copilot Fusion",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "desc": "",
+          "repo": "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "score": 146,
+          "time": "2026-12-09 01:50"
+        },
+        {
+          "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+          "url": "https://melmagazine.com/en-us/story/mudflap-girl",
+          "desc": "",
+          "repo": "",
+          "score": 6,
+          "time": "2026-12-05 03:53"
+        },
+        {
+          "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+          "url": "https://news.ycombinator.com/item?id=50779728",
+          "desc": "",
+          "repo": "",
+          "score": 8,
+          "time": "2026-12-06 08:54"
+        },
+        {
+          "title": "Repair vs. Replace",
+          "url": "https://kaverennedy.substack.com/p/repair-vs-replace",
+          "desc": "",
+          "repo": "",
+          "score": 14,
+          "time": "2026-12-04 21:00"
+        },
+        {
+          "title": "Every infra tool eventually hosts a Minecraft server",
+          "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+          "desc": "",
+          "repo": "",
+          "score": 55,
+          "time": "2026-12-08 22:01"
+        },
+        {
+          "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+          "url": "https://www.nature.com/articles/s43247-025-02904-y",
+          "desc": "",
+          "repo": "",
+          "score": 84,
+          "time": "2026-12-06 07:57"
+        },
+        {
+          "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+          "url": "https://github.com/olegantonyan/discfw",
+          "desc": "",
+          "repo": "olegantonyan/discfw",
+          "score": 38,
+          "time": "2026-12-06 04:37"
+        },
+        {
+          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "url": "https://superspl.at/scene/5a0f9818",
+          "desc": "",
+          "repo": "",
+          "score": 160,
+          "time": "2026-12-08 20:47"
+        },
+        {
+          "title": "Measuring the impact of ads on Netflix",
+          "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+          "desc": "",
+          "repo": "",
+          "score": 45,
+          "time": "2026-12-08 22:45"
         }
       ]
     },
@@ -5197,164 +5844,164 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "url": "https://news.ycombinator.com/item?id=50798828",
-          "desc": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year",
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "desc": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to any",
           "repo": "",
-          "score": 601,
-          "time": "2026-12-07T18:46"
+          "score": 1412,
+          "time": "2026-12-08T08:17"
         },
         {
-          "title": "Critical Vulnerability Chain in TeamViewer Clients",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "desc": "",
           "repo": "",
-          "score": 517,
-          "time": "2026-12-07T11:35"
+          "score": 796,
+          "time": "2026-12-08T17:03"
         },
         {
-          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
           "desc": "",
           "repo": "",
-          "score": 492,
-          "time": "2026-12-07T10:46"
+          "score": 746,
+          "time": "2026-12-08T12:57"
         },
         {
-          "title": "So all software is free as in money now?",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "title": "The EU is sneaking Chat Control through the backdoor",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
           "desc": "",
           "repo": "",
-          "score": 485,
-          "time": "2026-12-07T08:43"
+          "score": 622,
+          "time": "2026-12-08T16:59"
         },
         {
-          "title": "They are vibecoding in the field",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "desc": "",
           "repo": "",
-          "score": 417,
-          "time": "2026-12-07T17:00"
+          "score": 621,
+          "time": "2026-12-08T14:48"
         },
         {
-          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "desc": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work o",
+          "repo": "",
+          "score": 600,
+          "time": "2026-12-08T14:25"
+        },
+        {
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
           "desc": "",
           "repo": "",
-          "score": 342,
-          "time": "2026-12-07T13:02"
+          "score": 282,
+          "time": "2026-12-08T17:00"
         },
         {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-          "desc": "https://agus.red/writeups/tcp-port-hijack/",
-          "repo": "",
-          "score": 340,
-          "time": "2026-12-07T21:06"
-        },
-        {
-          "title": "Tesla and SpaceX end talks over merger",
-          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-          "desc": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
-          "repo": "",
-          "score": 303,
-          "time": "2026-12-07T12:12"
-        },
-        {
-          "title": "Ask HN: Is Learning a Waste of Time?",
-          "url": "https://news.ycombinator.com/item?id=50797973",
-          "desc": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" i",
-          "repo": "",
-          "score": 287,
-          "time": "2026-12-07T17:37"
-        },
-        {
-          "title": "Small acts of kindness matter more than you think (2023)",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "title": "After the Lead Detonation in Iowa",
+          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
           "desc": "",
           "repo": "",
-          "score": 269,
-          "time": "2026-12-07T16:44"
+          "score": 254,
+          "time": "2026-12-08T20:58"
         },
         {
-          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-          "url": "https://cohere.com/blog/transcribe-2",
+          "title": "Vega",
+          "url": "https://www.nianticspatial.com/blog/vega",
           "desc": "",
           "repo": "",
-          "score": 222,
-          "time": "2026-12-07T19:49"
+          "score": 251,
+          "time": "2026-12-08T19:19"
         },
         {
-          "title": "GitHub needs collective moderation primitives",
-          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "title": "Frank Miller has died",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
           "desc": "",
           "repo": "",
-          "score": 174,
-          "time": "2026-12-07T16:54"
+          "score": 232,
+          "time": "2026-12-08T17:15"
         },
         {
-          "title": "Lawmakers Probe Data Security at ID Verification Firms",
-          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
           "desc": "",
           "repo": "",
-          "score": 170,
-          "time": "2026-12-07T15:19"
+          "score": 226,
+          "time": "2026-12-08T11:43"
         },
         {
-          "title": "Xbox CLI",
-          "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+          "title": "Life has seven secrets but I can only remember one at a time",
+          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
           "desc": "",
-          "repo": "xbox/cli",
+          "repo": "",
+          "score": 183,
+          "time": "2026-12-08T16:36"
+        },
+        {
+          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "url": "https://superspl.at/scene/5a0f9818",
+          "desc": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044",
+          "repo": "",
           "score": 160,
-          "time": "2026-12-03T12:13"
+          "time": "2026-12-08T12:47"
         },
         {
-          "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-          "url": "https://arxiv.org/abs/2612.07426",
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
           "desc": "",
           "repo": "",
-          "score": 150,
-          "time": "2026-12-07T16:26"
+          "score": 157,
+          "time": "2026-12-08T19:57"
         },
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (f",
-          "repo": "",
-          "score": 140,
-          "time": "2026-12-07T15:39"
+          "title": "Copilot Fusion",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "desc": "",
+          "repo": "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "score": 146,
+          "time": "2026-12-08T17:50"
         },
         {
-          "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "title": "The War Thunder Forum Closure",
+          "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
           "desc": "",
           "repo": "",
-          "score": 125,
-          "time": "2026-12-07T21:20"
+          "score": 120,
+          "time": "2026-12-07T21:11"
         },
         {
-          "title": "Disruption with GitHub Actions",
-          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+          "title": "Plasma physics progress towards fusion energy",
+          "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
           "desc": "",
           "repo": "",
-          "score": 94,
-          "time": "2026-12-07T19:30"
+          "score": 114,
+          "time": "2026-12-08T16:04"
         },
         {
-          "title": "A Better UTF-8 Automaton",
-          "url": "https://orlp.net/blog/utf8-dfa/",
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
           "desc": "",
           "repo": "",
-          "score": 85,
-          "time": "2026-12-06T12:55"
+          "score": 104,
+          "time": "2026-12-08T17:19"
         },
         {
-          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+          "title": "The New Autodidacts",
+          "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
           "desc": "",
           "repo": "",
-          "score": 84,
-          "time": "2026-12-06T00:55"
+          "score": 97,
+          "time": "2026-12-08T05:33"
+        },
+        {
+          "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+          "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+          "desc": "",
+          "repo": "",
+          "score": 88,
+          "time": "2026-12-03T13:21"
         }
       ]
     },
@@ -5366,204 +6013,204 @@ window.PORTAL_DATA = {
       "count": 25,
       "items": [
         {
-          "title": "Morrow - Company Brain / Company OS",
-          "url": "https://www.producthunt.com/products/morrow-5",
-          "desc": "One brain for your company's people and AI agents Discussion | Link",
+          "title": "coemic",
+          "url": "https://www.producthunt.com/products/coemic",
+          "desc": "Voice comics you can watch, listen to, read and flip Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T04:03:26-08:00"
+          "time": "2026-12-06T07:56:02-08:00"
         },
         {
-          "title": "Motn 2.0",
-          "url": "https://www.producthunt.com/products/motn-ai",
-          "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+          "title": "Signal",
+          "url": "https://www.producthunt.com/products/vouch-4",
+          "desc": "Turn one customer interview into a full case study campaign Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-05T18:20:33-08:00"
+          "time": "2026-12-07T18:34:51-08:00"
         },
         {
-          "title": "axel.md",
-          "url": "https://www.producthunt.com/products/axel-3",
-          "desc": "Agent orchestration in the terminal, designed for Rex Discussion | Link",
+          "title": "Buffy by Freebuff",
+          "url": "https://www.producthunt.com/products/freebuff-2",
+          "desc": "Your 100% free, unlimited personal AI assistant Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-11-03T14:39:14-08:00"
+          "time": "2026-12-04T20:19:53-08:00"
         },
         {
-          "title": "OpenPencil",
-          "url": "https://www.producthunt.com/products/openpencil-2",
-          "desc": "Open-source, self-hostable Figma-compatible design workspace Discussion | Link",
+          "title": "Trigger.dev: Agent observability",
+          "url": "https://www.producthunt.com/products/trigger-dev",
+          "desc": "See why your AI agent runs fail, then fix and replay them Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-11-28T17:07:16-08:00"
+          "time": "2026-12-07T12:39:20-08:00"
         },
         {
-          "title": "Cruise",
-          "url": "https://www.producthunt.com/products/cruise-2",
-          "desc": "Open-source software factory: from ticket to reviewed PR Discussion | Link",
+          "title": "Mito Health",
+          "url": "https://www.producthunt.com/products/mito-health",
+          "desc": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-01T17:21:03-08:00"
+          "time": "2026-12-07T10:15:36-08:00"
         },
         {
-          "title": "Prestream",
-          "url": "https://www.producthunt.com/products/prestream",
-          "desc": "Interview answers in your Mac's notch, 100% local Discussion | Link",
+          "title": "Yarkr",
+          "url": "https://www.producthunt.com/products/yarkr",
+          "desc": "Explore 469k+ skills, agents and MCP configs for your AI Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T07:47:49-08:00"
+          "time": "2026-12-07T00:56:22-08:00"
         },
         {
-          "title": "Lossless Locker",
-          "url": "https://www.producthunt.com/products/lossless-locker",
-          "desc": "Take your music back. Stream it everywhere. Discussion | Link",
+          "title": "Mo for Pull Requests",
+          "url": "https://www.producthunt.com/products/momentic-3",
+          "desc": "Catch bugs before you merge with automated PR testing Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-11-12T21:25:32-08:00"
+          "time": "2026-12-07T09:36:18-08:00"
         },
         {
-          "title": "Centaur Video",
-          "url": "https://www.producthunt.com/products/centaur-video",
-          "desc": "Create more human videos with help of an AI harness. Discussion | Link",
+          "title": "Deckbell",
+          "url": "https://www.producthunt.com/products/deckbell",
+          "desc": "The issue tracker with chat and coding agents built in Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T23:55:28-08:00"
+          "time": "2026-12-02T23:32:56-08:00"
         },
         {
-          "title": "Verduni",
-          "url": "https://www.producthunt.com/products/verduni",
-          "desc": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
+          "title": "Supermux Applets",
+          "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
+          "desc": "Ask your agent for a little app for all your devices. Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T16:37:07-08:00"
+          "time": "2026-12-07T11:03:07-08:00"
         },
         {
-          "title": "Index for Mac",
-          "url": "https://www.producthunt.com/products/unite-for-macos",
-          "desc": "A Finder that finds things for you Discussion | Link",
+          "title": "Shotik",
+          "url": "https://www.producthunt.com/products/shotik",
+          "desc": "The AI growth engineer for your app Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T07:37:59-08:00"
+          "time": "2026-12-07T09:38:34-08:00"
         },
         {
-          "title": "SubQ Savant",
-          "url": "https://www.producthunt.com/products/subq-savant",
-          "desc": "A 4M-token reasoning model for long documents and code Discussion | Link",
+          "title": "Aux Browser",
+          "url": "https://www.producthunt.com/products/aux-browser",
+          "desc": "The browser built for you and your agents Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-02T08:17:14-08:00"
+          "time": "2026-12-07T09:42:50-08:00"
         },
         {
-          "title": "HelpRange",
-          "url": "https://www.producthunt.com/products/helprange",
-          "desc": "Let buyers ask their own AI about your data room Discussion | Link",
+          "title": "Pen Buddy",
+          "url": "https://www.producthunt.com/products/pen-buddy",
+          "desc": "Notes and study, rebuilt for the AI era Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T01:09:23-08:00"
+          "time": "2026-10-28T14:08:41-07:00"
         },
         {
-          "title": "Human Context MCP",
-          "url": "https://www.producthunt.com/products/socialprofiler",
-          "desc": "Insights & icebreakers for every contact from Socialprofiler Discussion | Link",
+          "title": "Hestia",
+          "url": "https://www.producthunt.com/products/hestia",
+          "desc": "A calm to-do list that forgives, for you and your agents Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-11-29T19:57:06-08:00"
+          "time": "2026-12-07T09:04:53-08:00"
         },
         {
-          "title": "OpenBase by Afterfault",
-          "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-          "desc": "Browser infrastructure for AI agents Discussion | Link",
+          "title": "Triagic",
+          "url": "https://www.producthunt.com/products/triagic",
+          "desc": "AI that investigates support tickets on your own systems. Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T08:56:30-08:00"
+          "time": "2026-09-21T13:27:47-07:00"
         },
         {
-          "title": "Opaline",
-          "url": "https://www.producthunt.com/products/rudel",
-          "desc": "Local analytics for Claude Code, Codex and Antigravity Discussion | Link",
+          "title": "Zo Cloud",
+          "url": "https://www.producthunt.com/products/zo-computer",
+          "desc": "Infrastructure for autonomous software Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T12:27:39-08:00"
+          "time": "2026-12-07T10:24:06-08:00"
         },
         {
-          "title": "Featurebase",
-          "url": "https://www.producthunt.com/products/featurebase",
-          "desc": "All your customer-facing tools in one place Discussion | Link",
+          "title": "Loopback Inbox",
+          "url": "https://www.producthunt.com/products/loopback-inbox",
+          "desc": "One inbox for every agent you run Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-03T05:00:49-08:00"
+          "time": "2026-12-07T15:51:14-08:00"
         },
         {
-          "title": "Virtual Audio Cable",
-          "url": "https://www.producthunt.com/products/virtual-audio-cable",
-          "desc": "Record, route and mix audio between Windows apps Discussion | Link",
+          "title": "Shotmaxxing",
+          "url": "https://www.producthunt.com/products/shotmaxxing",
+          "desc": "The screen recorder for your AI agent to film demos Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T09:47:18-08:00"
+          "time": "2026-12-06T05:10:07-08:00"
         },
         {
-          "title": "FirstRun",
-          "url": "https://www.producthunt.com/products/firstrun",
-          "desc": "Free AI onboarding audits on your own Claude plan Discussion | Link",
+          "title": "simpane",
+          "url": "https://www.producthunt.com/products/simpane",
+          "desc": "iOS Simulator and Android Emulator inside your terminal Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T08:56:06-08:00"
+          "time": "2026-12-06T02:41:57-08:00"
         },
         {
-          "title": "numen",
-          "url": "https://www.producthunt.com/products/numen-2",
-          "desc": "A proactive AI assistant without an app Discussion | Link",
+          "title": "Sayo",
+          "url": "https://www.producthunt.com/products/sayo",
+          "desc": "Real-time AI translator for calls and videos Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-04T09:37:32-08:00"
+          "time": "2026-12-06T08:40:19-08:00"
         },
         {
-          "title": "Gemini 4 Live & Live Translate",
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "desc": "Faster live voice AI and speech translation in 70+ languages Discussion | Link",
+          "title": "Gopu",
+          "url": "https://www.producthunt.com/products/gopu",
+          "desc": "Tap one key, get a reply drafted from what's on screen Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-02T09:19:12-08:00"
+          "time": "2026-12-01T22:31:54-08:00"
         },
         {
-          "title": "HippO",
-          "url": "https://www.producthunt.com/products/hippo-3",
-          "desc": "Your workstation's AI coding agents, in your pocket Discussion | Link",
+          "title": "ProhostAI",
+          "url": "https://www.producthunt.com/products/prohostai",
+          "desc": "Chat with AI agents & people in group chats, channels + DMs Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T22:03:43-08:00"
+          "time": "2026-12-03T12:53:56-08:00"
         },
         {
-          "title": "Xtensio for Claude and ChatGPT",
-          "url": "https://www.producthunt.com/products/xtensio",
-          "desc": "AI researches, writes, designs. Team edits. Client says yes. Discussion | Link",
+          "title": "Reflex Workflows",
+          "url": "https://www.producthunt.com/products/reflex-5",
+          "desc": "Build AI workflows into the software that runs your business Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-02T11:17:01-08:00"
+          "time": "2026-12-07T16:01:36-08:00"
         },
         {
-          "title": "Refgrow 3.0",
-          "url": "https://www.producthunt.com/products/refgrow",
-          "desc": "Turn your users into affiliates, inside your app Discussion | Link",
+          "title": "Weave Code Max",
+          "url": "https://www.producthunt.com/products/weave",
+          "desc": "High-quality coding agent work for $10 / month Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-11-30T03:57:53-08:00"
+          "time": "2026-12-07T09:50:46-08:00"
         },
         {
-          "title": "Ante",
-          "url": "https://www.producthunt.com/products/ante-3",
-          "desc": "The knowledge base for the AI era Discussion | Link",
+          "title": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco",
+          "desc": "Test webhooks without leaving your coding agent Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T23:22:25-08:00"
+          "time": "2026-12-07T12:25:43-08:00"
         },
         {
-          "title": "egomemo",
-          "url": "https://www.producthunt.com/products/egomemo",
-          "desc": "A Mac notes app that keeps your references in view Discussion | Link",
+          "title": "Remix 2.0",
+          "url": "https://www.producthunt.com/products/remix-9",
+          "desc": "Idea→researched→tested→shipped, by agents on your real app Discussion | Link",
           "repo": "",
           "score": 0,
-          "time": "2026-12-06T18:24:42-08:00"
+          "time": "2026-12-06T22:42:06-08:00"
         }
       ]
     },
@@ -5575,204 +6222,204 @@ window.PORTAL_DATA = {
       "count": 25,
       "items": [
         {
-          "title": "I made an actual Drum Machine in Excel",
-          "url": "https://www.youtube.com/watch?v=To2JIXGoYzA",
+          "title": "Zig, C, Rust and Go: Which One for Which Job",
+          "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
           "desc": "",
           "repo": "",
-          "score": 13,
-          "time": "2019-11-06T14:54"
+          "score": 24,
+          "time": "2026-12-08T12:09"
         },
         {
-          "title": "Tabs or spaces for indentation? Statistics on 3.8 million Perl files created in 24 years",
-          "url": "https://squareperl.com/en/tabs-vs-spaces-in-millions-of-perl-files",
+          "title": "Formatting code blocks in HTML",
+          "url": "https://ratfactor.com/cards/html-code-blocks",
           "desc": "",
           "repo": "",
-          "score": 12,
-          "time": "2019-11-06T10:35"
+          "score": 16,
+          "time": "2026-12-08T09:53"
         },
         {
-          "title": "WordGrinder - A terminal only text editor",
-          "url": "http://cowlark.com/wordgrinder/index.html",
+          "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+          "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
           "desc": "",
           "repo": "",
-          "score": 8,
-          "time": "2019-11-06T17:22"
+          "score": 14,
+          "time": "2026-12-08T14:27"
         },
         {
-          "title": "Modding Games and Freezing Fish",
-          "url": "https://blog.witchoflight.com/2019/modding-games-and-freezing-fish/",
+          "title": "Gödel’s letter to von Neumann (1956)",
+          "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
           "desc": "",
           "repo": "",
-          "score": 8,
-          "time": "2019-11-06T16:10"
+          "score": 38,
+          "time": "2026-12-07T21:14"
         },
         {
-          "title": "Project Silica proof of concept stores Warner Bros. ‘Superman’ movie on quartz glass",
-          "url": "https://news.microsoft.com/innovation-stories/ignite-project-silica-superman/",
+          "title": "Anneal : Formal verification for Rust programs in Lean 4",
+          "url": "https://anneal.rs/",
           "desc": "",
           "repo": "",
           "score": 9,
-          "time": "2019-11-06T08:54"
+          "time": "2026-12-08T10:16"
         },
         {
-          "title": "Using Asserts in Embedded Systems",
-          "url": "https://interrupt.memfault.com/blog/asserts-in-embedded-systems",
+          "title": "The Tech Stack for My First Book",
+          "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+          "desc": "",
+          "repo": "",
+          "score": 55,
+          "time": "2026-12-07T09:58"
+        },
+        {
+          "title": "Inside the Intel 8087 chip: logarithm algorithms",
+          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+          "desc": "",
+          "repo": "",
+          "score": 9,
+          "time": "2026-12-08T12:49"
+        },
+        {
+          "title": "An open letter to web framework authors",
+          "url": "https://open-letter-web-devs.stardustdb.com/",
           "desc": "",
           "repo": "",
           "score": 6,
-          "time": "2019-11-06T11:41"
+          "time": "2026-12-08T10:14"
         },
         {
-          "title": "CockroachDB's Vectorized SQL Engine",
-          "url": "https://www.cockroachlabs.com/blog/how-we-built-a-vectorized-sql-engine/",
+          "title": "Making rustc faster with TPDE",
+          "url": "https://technop.org/blog/tpde/",
           "desc": "",
           "repo": "",
-          "score": 3,
-          "time": "2019-11-06T20:20"
+          "score": 4,
+          "time": "2026-12-08T17:03"
         },
         {
-          "title": "Making Mystery-Solving Easier with auto_explain",
-          "url": "http://richyen.com/postgres/2019/11/06/auto_explain.html",
+          "title": "Incident Report: Ingestion Outage",
+          "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
           "desc": "",
           "repo": "",
-          "score": 1,
-          "time": "2019-11-07T02:15"
+          "score": 9,
+          "time": "2026-12-08T07:53"
         },
         {
-          "title": "Microsoft Japan tested a four-day work week and productivity jumped by 40%",
-          "url": "https://www.theguardian.com/technology/2019/nov/04/microsoft-japan-four-day-work-week-productivity",
+          "title": "Document Everything",
+          "url": "https://gracefulliberty.com/articles/document-everything/",
           "desc": "",
           "repo": "",
-          "score": 49,
-          "time": "2019-11-06T00:34"
+          "score": 44,
+          "time": "2026-12-07T07:58"
         },
         {
-          "title": "MLPerf Inference v0.5 results",
-          "url": "https://mlperf.org/press#mlperf-inference-v0.5-results",
-          "desc": "",
-          "repo": "",
-          "score": 2,
-          "time": "2019-11-06T21:38"
-        },
-        {
-          "title": "What I’ve learned about accessibility in SPAs",
-          "url": "https://nolanlawson.com/2019/11/05/what-ive-learned-about-accessibility-in-spas/",
-          "desc": "",
-          "repo": "",
-          "score": 54,
-          "time": "2019-11-05T08:52"
-        },
-        {
-          "title": "Facebook Libra is Architecturally Unsound",
-          "url": "http://www.stephendiehl.com/posts/libra.html",
-          "desc": "",
-          "repo": "",
-          "score": 73,
-          "time": "2019-11-05T07:46"
-        },
-        {
-          "title": "Demystifying Async Programming in Javascript",
-          "url": "https://yunchi.dev/posts/demystifying-async/",
-          "desc": "",
-          "repo": "",
-          "score": 1,
-          "time": "2019-11-07T00:10"
-        },
-        {
-          "title": "Base64 encoding and decoding at almost the speed of a memory copy",
-          "url": "https://arxiv.org/pdf/1910.05109.pdf",
-          "desc": "",
-          "repo": "",
-          "score": 19,
-          "time": "2019-11-05T22:29"
-        },
-        {
-          "title": "How to make your C codebase rusty: rewriting keyboard firmware keymap in Rust",
-          "url": "https://about.houqp.me/posts/rusty-c/",
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/",
           "desc": "",
           "repo": "",
           "score": 32,
-          "time": "2019-11-05T13:13"
+          "time": "2026-12-07T19:29"
         },
         {
-          "title": "Anime Girls Holding Programming Books",
-          "url": "https://github.com/laynH/Anime-Girls-Holding-Programming-Books",
-          "desc": "",
-          "repo": "laynH/Anime-Girls-Holding-Programming-Books",
-          "score": 12,
-          "time": "2019-11-06T04:20"
-        },
-        {
-          "title": "Stop using ridiculously low DNS TTLs",
-          "url": "https://00f.net/2019/11/03/stop-using-low-dns-ttls/",
+          "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+          "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
           "desc": "",
           "repo": "",
-          "score": 30,
-          "time": "2019-11-05T14:27"
+          "score": 59,
+          "time": "2026-12-07T07:32"
         },
         {
-          "title": "Detecting hand-marked video clips with TensorFlow",
-          "url": "https://blog.softwaremill.com/detecting-hand-marked-video-clips-with-tensorflow-d244b5fbd3a9",
+          "title": "From Sequential to Parallel Maximum Subarray Sum",
+          "url": "https://liljedue.dk/blog/maximum-subarray-sum/",
           "desc": "",
           "repo": "",
           "score": 7,
-          "time": "2019-11-06T02:58"
+          "time": "2026-12-08T06:55"
         },
         {
-          "title": "A sorted array with O(lg n) access and O(sqrt(n)) inserts and deletes",
-          "url": "https://github.com/senderista/sorted-vec",
-          "desc": "",
-          "repo": "senderista/sorted-vec",
-          "score": 19,
-          "time": "2019-11-05T16:48"
-        },
-        {
-          "title": "WASM, waPC, and waSCA with Kevin Hoffman",
-          "url": "https://www.youtube.com/watch?v=wuCgMTX5fb4",
+          "title": "If you use Tokio, you should override the default allocator",
+          "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
           "desc": "",
           "repo": "",
-          "score": 3,
-          "time": "2019-11-06T09:37"
+          "score": 21,
+          "time": "2026-12-07T16:33"
         },
         {
-          "title": "The Post-Incident Review Issue 1: Autumn/Winter 2019",
-          "url": "https://zine.incidentlabs.io/",
+          "title": "Economics be damned",
+          "url": "https://blog.happyfellow.dev/economics-be-damned/",
           "desc": "",
           "repo": "",
-          "score": 2,
-          "time": "2019-11-06T13:11"
+          "score": 30,
+          "time": "2026-12-07T05:00"
         },
         {
-          "title": "Adding a (predictable) branch to existing code can increase branch mispredictions",
-          "url": "https://lemire.me/blog/2019/11/06/adding-a-predictable-branch-to-existing-code-can-increase-branch-mispredictions/",
+          "title": "Life in the fastlanes (2024)",
+          "url": "https://spiraldb.com/blog/life-in-the-fastlanes",
           "desc": "",
           "repo": "",
-          "score": 10,
-          "time": "2019-11-05T21:30"
+          "score": 4,
+          "time": "2026-12-08T08:09"
         },
         {
-          "title": "Smart Meters – Threats and Attacks to PRIME Meters",
-          "url": "https://www.tarlogic.com/en/blog/smart-meters-threats-and-attacks-to-prime-meters/",
+          "title": "Playing Whack-a-Mole with Syslinux",
+          "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
           "desc": "",
           "repo": "",
-          "score": 6,
-          "time": "2019-11-06T04:45"
+          "score": 4,
+          "time": "2026-12-08T02:17"
         },
         {
-          "title": "An implementation of \"Strand\", a parallel Prolog dialect",
-          "url": "http://www.call-with-current-continuation.org/strand/strand.html",
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
           "desc": "",
           "repo": "",
-          "score": 26,
-          "time": "2019-11-05T05:43"
+          "score": 17,
+          "time": "2026-12-07T18:14"
         },
         {
-          "title": "Generating API clients based on OpenAPI v3 specifications",
-          "url": "https://98elements.com/blog/generating-api-clients-based-on-openapi-v3-specifications/",
+          "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+          "url": "https://agus.red/writeups/tcp-port-hijack/",
           "desc": "",
           "repo": "",
-          "score": 3,
-          "time": "2019-11-06T07:00"
+          "score": 23,
+          "time": "2026-12-07T16:03"
+        },
+        {
+          "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+          "url": "https://kerkour.com/rust-fast-cryptography",
+          "desc": "",
+          "repo": "",
+          "score": 16,
+          "time": "2026-12-07T14:22"
+        },
+        {
+          "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+          "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+          "desc": "",
+          "repo": "",
+          "score": 13,
+          "time": "2026-12-07T18:11"
+        },
+        {
+          "title": "How to Stop Generic Type Explosion in Rust",
+          "url": "https://edvong.com/stop-generic-type-explosion/",
+          "desc": "",
+          "repo": "",
+          "score": 16,
+          "time": "2026-12-07T14:28"
+        },
+        {
+          "title": "Security incident follow-up",
+          "url": "https://hex.pm/blog/security-incident-follow-up",
+          "desc": "",
+          "repo": "",
+          "score": 34,
+          "time": "2026-12-07T10:25"
+        },
+        {
+          "title": "GitHub needs collective moderation primitives",
+          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "desc": "",
+          "repo": "",
+          "score": 25,
+          "time": "2026-12-07T11:28"
         }
       ]
     },
@@ -5788,47 +6435,63 @@ window.PORTAL_DATA = {
           "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
           "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
           "repo": "",
-          "score": 175,
+          "score": 221,
           "time": "2026-12-06T13:50"
-        },
-        {
-          "title": "What was your win this week?",
-          "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-          "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-          "repo": "",
-          "score": 122,
-          "time": "2026-12-04T14:00"
         },
         {
           "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
           "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
           "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
           "repo": "",
-          "score": 82,
+          "score": 90,
           "time": "2026-12-04T17:14"
+        },
+        {
+          "title": "What was your win this week?",
+          "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+          "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+          "repo": "",
+          "score": 128,
+          "time": "2026-12-04T14:00"
         },
         {
           "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
           "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
           "desc": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
           "repo": "",
-          "score": 166,
+          "score": 169,
           "time": "2026-12-02T17:50"
+        },
+        {
+          "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+          "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+          "desc": "Hello everyone! Some of you may already seen the message of the status of our...",
+          "repo": "",
+          "score": 108,
+          "time": "2026-12-07T15:10"
         },
         {
           "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
           "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
           "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
           "repo": "",
-          "score": 78,
+          "score": 81,
           "time": "2026-12-04T19:19"
+        },
+        {
+          "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+          "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+          "desc": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
+          "repo": "",
+          "score": 97,
+          "time": "2026-12-08T06:24"
         },
         {
           "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
           "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
           "desc": "TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share...",
           "repo": "",
-          "score": 100,
+          "score": 102,
           "time": "2026-12-04T18:28"
         },
         {
@@ -5836,47 +6499,55 @@ window.PORTAL_DATA = {
           "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
           "desc": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
           "repo": "",
-          "score": 126,
+          "score": 134,
           "time": "2026-12-04T11:36"
         },
         {
-          "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
-          "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-          "desc": "Hello everyone! Some of you may already seen the message of the status of our...",
+          "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+          "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+          "desc": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
           "repo": "",
-          "score": 61,
-          "time": "2026-12-07T15:10"
-        },
-        {
-          "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-          "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-          "desc": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your...",
-          "repo": "",
-          "score": 25,
-          "time": "2026-12-04T14:10"
+          "score": 122,
+          "time": "2026-12-05T12:22"
         },
         {
           "title": "The latent heat of developer tools",
           "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
           "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
           "repo": "",
-          "score": 19,
+          "score": 31,
           "time": "2026-12-07T14:11"
+        },
+        {
+          "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+          "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+          "desc": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your...",
+          "repo": "",
+          "score": 26,
+          "time": "2026-12-04T14:10"
         },
         {
           "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
           "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
           "desc": "Hoi hoi! 😸 It's Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us...",
           "repo": "",
-          "score": 100,
+          "score": 109,
           "time": "2026-12-06T12:30"
+        },
+        {
+          "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+          "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+          "desc": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+          "repo": "",
+          "score": 90,
+          "time": "2026-12-06T18:19"
         },
         {
           "title": "The Third Cup: A Place to Land",
           "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
           "desc": "A quiet afternoon, a delayed release, and a few questions left for another cup. The...",
           "repo": "",
-          "score": 115,
+          "score": 117,
           "time": "2026-12-03T09:14"
         },
         {
@@ -5884,24 +6555,16 @@ window.PORTAL_DATA = {
           "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
           "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
           "repo": "",
-          "score": 41,
+          "score": 42,
           "time": "2026-12-03T15:40"
         },
         {
-          "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
-          "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
-          "desc": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+          "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+          "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+          "desc": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
           "repo": "",
-          "score": 83,
-          "time": "2026-12-06T18:19"
-        },
-        {
-          "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-          "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-          "desc": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
-          "repo": "",
-          "score": 91,
-          "time": "2026-12-05T12:22"
+          "score": 85,
+          "time": "2026-12-06T18:28"
         },
         {
           "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
@@ -5912,36 +6575,20 @@ window.PORTAL_DATA = {
           "time": "2026-12-02T13:12"
         },
         {
-          "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-          "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
-          "desc": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
+          "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
+          "url": "https://dev.to/shubhradev/reliable-background-jobs-in-nodejs-with-bullmq-paid-twice-still-no-cake-18il",
+          "desc": "Maya orders a chocolate cake for her friend's birthday. The party starts at 6. She taps Pay, and the...",
           "repo": "",
-          "score": 69,
-          "time": "2026-12-01T16:30"
+          "score": 52,
+          "time": "2026-12-02T15:10"
         },
         {
-          "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-          "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-          "desc": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
-          "repo": "",
-          "score": 63,
-          "time": "2026-12-06T18:28"
-        },
-        {
-          "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-          "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
-          "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it.",
-          "repo": "",
-          "score": 25,
-          "time": "2026-12-04T17:57"
-        },
-        {
-          "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
-          "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-          "desc": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
+          "title": "The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee",
+          "url": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
+          "desc": "The espresso machine at the café was called Gerald. It was a bean-to-cup model: you pressed a button,...",
           "repo": "",
           "score": 56,
-          "time": "2026-12-03T16:30"
+          "time": "2026-12-04T14:52"
         }
       ]
     },
@@ -5953,51 +6600,27 @@ window.PORTAL_DATA = {
       "count": 25,
       "items": [
         {
-          "title": "wrong-nebula/sculta",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-          "repo": "wrong-nebula/sculta",
-          "score": 12723,
-          "time": "2026-12-02"
-        },
-        {
           "title": "larpcity/larp",
           "url": "https://github.com/larpcity/larp",
           "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
           "repo": "larpcity/larp",
-          "score": 9313,
+          "score": 12020,
           "time": "2026-12-05"
-        },
-        {
-          "title": "mxhm11cr/WSM",
-          "url": "https://github.com/mxhm11cr/WSM",
-          "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-          "repo": "mxhm11cr/WSM",
-          "score": 5075,
-          "time": "2026-12-02"
         },
         {
           "title": "HKUDS/Game-Anything",
           "url": "https://github.com/HKUDS/Game-Anything",
           "desc": "Game-Anything: Play Games. Learn Anything",
           "repo": "HKUDS/Game-Anything",
-          "score": 2375,
+          "score": 3559,
           "time": "2026-12-06"
-        },
-        {
-          "title": "luka0x12/Lyra",
-          "url": "https://github.com/luka0x12/Lyra",
-          "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-          "repo": "luka0x12/Lyra",
-          "score": 1814,
-          "time": "2026-12-02"
         },
         {
           "title": "MiniMax-AI/MFlashKV",
           "url": "https://github.com/MiniMax-AI/MFlashKV",
           "desc": "",
           "repo": "MiniMax-AI/MFlashKV",
-          "score": 1504,
+          "score": 2368,
           "time": "2026-12-05"
         },
         {
@@ -6005,7 +6628,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/xikhar/pixelcore",
           "desc": "An Agent Skill for making pixel art games and animations",
           "repo": "xikhar/pixelcore",
-          "score": 1469,
+          "score": 1944,
           "time": "2026-12-04"
         },
         {
@@ -6013,15 +6636,39 @@ window.PORTAL_DATA = {
           "url": "https://github.com/google-deepmind/formal-papers",
           "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
           "repo": "google-deepmind/formal-papers",
-          "score": 1274,
+          "score": 1405,
           "time": "2026-12-04"
+        },
+        {
+          "title": "atomsprout/vphone-windows",
+          "url": "https://github.com/atomsprout/vphone-windows",
+          "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+          "repo": "atomsprout/vphone-windows",
+          "score": 1287,
+          "time": "2026-12-06"
+        },
+        {
+          "title": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+          "repo": "sai2fast/zword",
+          "score": 1270,
+          "time": "2026-12-07"
+        },
+        {
+          "title": "Covex-Code/covex-neuron",
+          "url": "https://github.com/Covex-Code/covex-neuron",
+          "desc": "",
+          "repo": "Covex-Code/covex-neuron",
+          "score": 1259,
+          "time": "2026-12-05"
         },
         {
           "title": "MiniMax-AI/MiniMax-M4",
           "url": "https://github.com/MiniMax-AI/MiniMax-M4",
           "desc": "",
           "repo": "MiniMax-AI/MiniMax-M4",
-          "score": 1182,
+          "score": 1227,
           "time": "2026-12-03"
         },
         {
@@ -6029,31 +6676,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/RX-003/g1-multiline-research",
           "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
           "repo": "RX-003/g1-multiline-research",
-          "score": 1086,
-          "time": "2026-12-03"
-        },
-        {
-          "title": "atomsprout/vphone-windows",
-          "url": "https://github.com/atomsprout/vphone-windows",
-          "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-          "repo": "atomsprout/vphone-windows",
-          "score": 925,
-          "time": "2026-12-06"
-        },
-        {
-          "title": "DimitriFourny/vibeOS",
-          "url": "https://github.com/DimitriFourny/vibeOS",
-          "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-          "repo": "DimitriFourny/vibeOS",
-          "score": 868,
-          "time": "2026-12-04"
-        },
-        {
-          "title": "sarvarbekabdupattoyev/dictator-win",
-          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-          "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-          "repo": "sarvarbekabdupattoyev/dictator-win",
-          "score": 819,
+          "score": 1186,
           "time": "2026-12-03"
         },
         {
@@ -6061,7 +6684,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/datawhalechina/how-agentic",
           "desc": "📚 《从零开始设计智能体》",
           "repo": "datawhalechina/how-agentic",
-          "score": 791,
+          "score": 1167,
           "time": "2026-12-04"
         },
         {
@@ -6069,7 +6692,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/EL4CTEO/rust-blender-mcp",
           "desc": "Blender MCP, in Rust. 20x faster tool calls.",
           "repo": "EL4CTEO/rust-blender-mcp",
-          "score": 734,
+          "score": 1009,
           "time": "2026-12-03"
         },
         {
@@ -6077,80 +6700,104 @@ window.PORTAL_DATA = {
           "url": "https://github.com/nvdriver/nvdriver-windows",
           "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
           "repo": "nvdriver/nvdriver-windows",
-          "score": 729,
+          "score": 924,
           "time": "2026-12-03"
         },
         {
-          "title": "VRonGitHub/RustCord",
-          "url": "https://github.com/VRonGitHub/RustCord",
-          "desc": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
-          "repo": "VRonGitHub/RustCord",
-          "score": 692,
-          "time": "2026-12-02"
+          "title": "DimitriFourny/vibeOS",
+          "url": "https://github.com/DimitriFourny/vibeOS",
+          "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+          "repo": "DimitriFourny/vibeOS",
+          "score": 904,
+          "time": "2026-12-04"
         },
         {
-          "title": "huladabang/luci-theme-maofan",
-          "url": "https://github.com/huladabang/luci-theme-maofan",
-          "desc": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-          "repo": "huladabang/luci-theme-maofan",
-          "score": 642,
-          "time": "2026-12-02"
+          "title": "shengshu-ai/Vidu-S3",
+          "url": "https://github.com/shengshu-ai/Vidu-S3",
+          "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+          "repo": "shengshu-ai/Vidu-S3",
+          "score": 852,
+          "time": "2026-12-07"
+        },
+        {
+          "title": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+          "repo": "QwinkleTee/fastsh",
+          "score": 842,
+          "time": "2026-12-06"
+        },
+        {
+          "title": "sarvarbekabdupattoyev/dictator-win",
+          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+          "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+          "repo": "sarvarbekabdupattoyev/dictator-win",
+          "score": 818,
+          "time": "2026-12-03"
+        },
+        {
+          "title": "liebridunin1973/meshmuse",
+          "url": "https://github.com/liebridunin1973/meshmuse",
+          "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+          "repo": "liebridunin1973/meshmuse",
+          "score": 782,
+          "time": "2026-12-07"
         },
         {
           "title": "BilibiliSponsorBlock/plugin",
           "url": "https://github.com/BilibiliSponsorBlock/plugin",
           "desc": "小电视空降助手（Re 复活版？）",
           "repo": "BilibiliSponsorBlock/plugin",
-          "score": 634,
+          "score": 777,
           "time": "2026-12-05"
+        },
+        {
+          "title": "aporiafox/AI-Xue",
+          "url": "https://github.com/aporiafox/AI-Xue",
+          "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+          "repo": "aporiafox/AI-Xue",
+          "score": 700,
+          "time": "2026-12-04"
         },
         {
           "title": "vercel-labs/tui",
           "url": "https://github.com/vercel-labs/tui",
           "desc": "Fast terminal apps in TypeScript, compiled to native",
           "repo": "vercel-labs/tui",
-          "score": 617,
+          "score": 682,
           "time": "2026-12-05"
         },
         {
-          "title": "Kenzamn/lily",
-          "url": "https://github.com/Kenzamn/lily",
-          "desc": "",
-          "repo": "Kenzamn/lily",
-          "score": 519,
-          "time": "2026-12-02"
+          "title": "onuncapca1973/patchmind-free-api-for-blender",
+          "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+          "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+          "repo": "onuncapca1973/patchmind-free-api-for-blender",
+          "score": 644,
+          "time": "2026-12-07"
         },
         {
-          "title": "viante-ai/free-face-recognition",
-          "url": "https://github.com/viante-ai/free-face-recognition",
-          "desc": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
-          "repo": "viante-ai/free-face-recognition",
-          "score": 455,
-          "time": "2026-12-04"
+          "title": "righrasliastif1987/quadsmith",
+          "url": "https://github.com/righrasliastif1987/quadsmith",
+          "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+          "repo": "righrasliastif1987/quadsmith",
+          "score": 641,
+          "time": "2026-12-07"
         },
         {
-          "title": "PIE-xu/WCDuoGlass",
-          "url": "https://github.com/PIE-xu/WCDuoGlass",
-          "desc": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
-          "repo": "PIE-xu/WCDuoGlass",
-          "score": 442,
-          "time": "2026-12-05"
+          "title": "peroroti1973/biomewright",
+          "url": "https://github.com/peroroti1973/biomewright",
+          "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+          "repo": "peroroti1973/biomewright",
+          "score": 638,
+          "time": "2026-12-07"
         },
         {
-          "title": "matheusmongarde/zapflow",
-          "url": "https://github.com/matheusmongarde/zapflow",
-          "desc": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-          "repo": "matheusmongarde/zapflow",
-          "score": 436,
-          "time": "2026-12-02"
-        },
-        {
-          "title": "coytx/gora",
-          "url": "https://github.com/coytx/gora",
-          "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-          "repo": "coytx/gora",
-          "score": 419,
-          "time": "2026-12-05"
+          "title": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "desc": "Curated list of awesome Claude trading resources.",
+          "repo": "RitOnchain/awesome-claude-trading",
+          "score": 631,
+          "time": "2026-12-08"
         }
       ]
     },
@@ -6166,7 +6813,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/troxler/awesome-css-frameworks",
           "desc": "List of awesome CSS frameworks in 2026",
           "repo": "troxler/awesome-css-frameworks",
-          "score": 9611,
+          "score": 9615,
           "time": "2017-09-01"
         },
         {
@@ -6190,7 +6837,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
           "desc": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
           "repo": "VoltAgent/awesome-ai-agent-papers",
-          "score": 1934,
+          "score": 1936,
           "time": "2026-02-10"
         },
         {
@@ -6214,7 +6861,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/dongyubin/Awesome-Zlibrary",
           "desc": "2026年12月更新，Z站官方网站，Z-library，官方Z-lib镜像网址及入口Z-library，官方Z-lib镜像网址及入口",
           "repo": "dongyubin/Awesome-Zlibrary",
-          "score": 1086,
+          "score": 1100,
           "time": "2026-03-14"
         },
         {
@@ -6222,7 +6869,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/worldbench/awesome-3d-4d-world-models",
           "desc": "[TPAMI 2026] 3D and 4D World Modeling: A Survey",
           "repo": "worldbench/awesome-3d-4d-world-models",
-          "score": 1035,
+          "score": 1036,
           "time": "2025-06-20"
         },
         {
@@ -6254,7 +6901,7 @@ window.PORTAL_DATA = {
           "url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
           "desc": "🟢 2026 Deals Live - Black Friday & Cyber Monday, Christmas & Holidays Deals for Developers, Techies & Entrepreneurs",
           "repo": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-          "score": 686,
+          "score": 687,
           "time": "2021-11-11"
         },
         {
@@ -6311,7 +6958,7 @@ window.PORTAL_DATA = {
           "url": "https://crates.io/crates/ABC-ECS",
           "desc": "A simple, fast, and flexible Entity-Component-System library for Rust.",
           "repo": "",
-          "score": 194,
+          "score": 197,
           "time": "2024-07-25T15:52"
         },
         {
@@ -6319,7 +6966,7 @@ window.PORTAL_DATA = {
           "url": "https://crates.io/crates/ABC_Game_Engine",
           "desc": "A simple, fast, and flexible Game Engine written in Rust, with simplicity in mind.",
           "repo": "",
-          "score": 137,
+          "score": 138,
           "time": "2024-07-25T16:22"
         },
         {
@@ -6380,83 +7027,83 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "ai v7.1.1",
+          "title": "ai v7.1.2",
           "url": "https://www.npmjs.com/package/ai",
           "desc": "AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model using the Vercel AI Gateway or go direct to OpenAI, Anthropic, Google, or any other model provider.",
           "repo": "vercel/ai",
-          "score": 49617335,
+          "score": 50110699,
           "time": ""
         },
         {
-          "title": "@ai-sdk/gateway v4.0.163",
+          "title": "@ai-sdk/gateway v4.0.164",
           "url": "https://www.npmjs.com/package/@ai-sdk/gateway",
           "desc": "The Gateway provider for the [AI SDK](https://ai-sdk.dev/docs) allows the use of a wide variety of AI models and providers.",
           "repo": "vercel/ai",
-          "score": 48284788,
+          "score": 48818510,
           "time": ""
         },
         {
-          "title": "@ai-sdk/google v4.0.133",
-          "url": "https://www.npmjs.com/package/@ai-sdk/google",
-          "desc": "The **[Google provider](https://ai-sdk.dev/providers/ai-sdk-providers/google)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Google Generative AI](https://ai.google/discover/generativeai/) APIs.",
-          "repo": "vercel/ai",
-          "score": 15027336,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/anthropic v4.0.115",
-          "url": "https://www.npmjs.com/package/@ai-sdk/anthropic",
-          "desc": "The **[Anthropic provider](https://ai-sdk.dev/providers/ai-sdk-providers/anthropic)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Anthropic Messages API](https://docs.anthropic.com/claude/reference/messages_post).",
-          "repo": "vercel/ai",
-          "score": 25292573,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/typesafe-ai v3.0.47",
-          "url": "https://www.npmjs.com/package/@ai-sdk/typesafe-ai",
-          "desc": "AI SDK integration for Typesafe AI",
-          "repo": "vercel/ai",
-          "score": 773549,
-          "time": ""
-        },
-        {
-          "title": "@firebase/ai v3.1.0",
-          "url": "https://www.npmjs.com/package/@firebase/ai",
-          "desc": "The Firebase AI SDK",
-          "repo": "firebase/firebase-js-sdk",
-          "score": 14229242,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/azure v4.0.138",
-          "url": "https://www.npmjs.com/package/@ai-sdk/azure",
-          "desc": "The **[Azure provider](https://ai-sdk.dev/providers/ai-sdk-providers/azure)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the Azure OpenAI API.",
-          "repo": "vercel/ai",
-          "score": 4430550,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/react v4.0.196",
-          "url": "https://www.npmjs.com/package/@ai-sdk/react",
-          "desc": "[React](https://react.dev/) UI components for the [AI SDK](https://ai-sdk.dev/docs):",
-          "repo": "vercel/ai",
-          "score": 14265944,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/google-vertex v5.0.155",
-          "url": "https://www.npmjs.com/package/@ai-sdk/google-vertex",
-          "desc": "The **[Google Vertex provider](https://ai-sdk.dev/providers/ai-sdk-providers/google-vertex)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Google Vertex AI](https://cloud.google.com/vertex-ai) APIs.",
-          "repo": "vercel/ai",
-          "score": 6610610,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/openai v4.0.130",
+          "title": "@ai-sdk/openai v4.0.131",
           "url": "https://www.npmjs.com/package/@ai-sdk/openai",
           "desc": "The **[OpenAI provider](https://ai-sdk.dev/providers/ai-sdk-providers/openai)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the OpenAI chat and completion APIs and embedding model support for the OpenAI embeddings API.",
           "repo": "vercel/ai",
-          "score": 26333335,
+          "score": 26434645,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/google v4.0.134",
+          "url": "https://www.npmjs.com/package/@ai-sdk/google",
+          "desc": "The **[Google provider](https://ai-sdk.dev/providers/ai-sdk-providers/google)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Google Generative AI](https://ai.google/discover/generativeai/) APIs.",
+          "repo": "vercel/ai",
+          "score": 15090383,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/xai v5.0.58",
+          "url": "https://www.npmjs.com/package/@ai-sdk/xai",
+          "desc": "The **[xAI Grok provider](https://ai-sdk.dev/providers/ai-sdk-providers/xai)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the xAI chat and completion APIs.",
+          "repo": "vercel/ai",
+          "score": 4586878,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/deepseek v3.0.95",
+          "url": "https://www.npmjs.com/package/@ai-sdk/deepseek",
+          "desc": "The **[DeepSeek provider](https://ai-sdk.dev/providers/ai-sdk-providers/deepseek)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [DeepSeek](https://www.deepseek.com) platform.",
+          "repo": "vercel/ai",
+          "score": 4631366,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/azure v4.0.139",
+          "url": "https://www.npmjs.com/package/@ai-sdk/azure",
+          "desc": "The **[Azure provider](https://ai-sdk.dev/providers/ai-sdk-providers/azure)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the Azure OpenAI API.",
+          "repo": "vercel/ai",
+          "score": 4491295,
+          "time": ""
+        },
+        {
+          "title": "@posthog/ai v8.24.2",
+          "url": "https://www.npmjs.com/package/@posthog/ai",
+          "desc": "PostHog Node.js AI integrations",
+          "repo": "PostHog/posthog-js",
+          "score": 1351526,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/anthropic v4.0.116",
+          "url": "https://www.npmjs.com/package/@ai-sdk/anthropic",
+          "desc": "The **[Anthropic provider](https://ai-sdk.dev/providers/ai-sdk-providers/anthropic)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Anthropic Messages API](https://docs.anthropic.com/claude/reference/messages_post).",
+          "repo": "vercel/ai",
+          "score": 25479029,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/amazon-bedrock v5.0.156",
+          "url": "https://www.npmjs.com/package/@ai-sdk/amazon-bedrock",
+          "desc": "The **[Amazon Bedrock provider](https://ai-sdk.dev/providers/ai-sdk-providers/amazon-bedrock)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the Amazon Bedrock [converse API](https://docs.aws.amazon.com/bedrock/latest/APIR",
+          "repo": "vercel/ai",
+          "score": 6968052,
           "time": ""
         },
         {
@@ -6464,79 +7111,79 @@ window.PORTAL_DATA = {
           "url": "https://www.npmjs.com/package/@google/generative-ai",
           "desc": "Google AI JavaScript SDK",
           "repo": "google/generative-ai-js",
-          "score": 4771975,
+          "score": 4818452,
           "time": ""
         },
         {
-          "title": "@genkit-ai/ai v1.44.0",
-          "url": "https://www.npmjs.com/package/@genkit-ai/ai",
-          "desc": "Genkit AI framework generative AI APIs.",
-          "repo": "genkit-ai/genkit",
-          "score": 286852,
+          "title": "@firebase/ai v3.1.0",
+          "url": "https://www.npmjs.com/package/@firebase/ai",
+          "desc": "The Firebase AI SDK",
+          "repo": "firebase/firebase-js-sdk",
+          "score": 14412903,
           "time": ""
         },
         {
-          "title": "@ai-sdk/mcp v2.0.110",
+          "title": "@ai-sdk/react v4.0.197",
+          "url": "https://www.npmjs.com/package/@ai-sdk/react",
+          "desc": "[React](https://react.dev/) UI components for the [AI SDK](https://ai-sdk.dev/docs):",
+          "repo": "vercel/ai",
+          "score": 14440805,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/typesafe-ai v3.0.48",
+          "url": "https://www.npmjs.com/package/@ai-sdk/typesafe-ai",
+          "desc": "AI SDK integration for Typesafe AI",
+          "repo": "vercel/ai",
+          "score": 811304,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/google-vertex v5.0.156",
+          "url": "https://www.npmjs.com/package/@ai-sdk/google-vertex",
+          "desc": "The **[Google Vertex provider](https://ai-sdk.dev/providers/ai-sdk-providers/google-vertex)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [Google Vertex AI](https://cloud.google.com/vertex-ai) APIs.",
+          "repo": "vercel/ai",
+          "score": 6735144,
+          "time": ""
+        },
+        {
+          "title": "@ai-sdk/mcp v2.0.111",
           "url": "https://www.npmjs.com/package/@ai-sdk/mcp",
           "desc": "The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to MCP servers and use their tools with AI SDK functions like `generateText` and `streamText`.",
           "repo": "vercel/ai",
-          "score": 10955484,
+          "score": 11182350,
           "time": ""
         },
         {
-          "title": "@ai-sdk/xai v5.0.57",
-          "url": "https://www.npmjs.com/package/@ai-sdk/xai",
-          "desc": "The **[xAI Grok provider](https://ai-sdk.dev/providers/ai-sdk-providers/xai)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the xAI chat and completion APIs.",
-          "repo": "vercel/ai",
-          "score": 4516512,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/deepseek v3.0.94",
-          "url": "https://www.npmjs.com/package/@ai-sdk/deepseek",
-          "desc": "The **[DeepSeek provider](https://ai-sdk.dev/providers/ai-sdk-providers/deepseek)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the [DeepSeek](https://www.deepseek.com) platform.",
-          "repo": "vercel/ai",
-          "score": 4579706,
-          "time": ""
-        },
-        {
-          "title": "@ai-sdk/cohere v4.0.91",
+          "title": "@ai-sdk/cohere v4.0.92",
           "url": "https://www.npmjs.com/package/@ai-sdk/cohere",
           "desc": "The **[Cohere provider](https://ai-sdk.dev/providers/ai-sdk-providers/cohere)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the Cohere API.",
           "repo": "vercel/ai",
-          "score": 1321511,
+          "score": 1301855,
           "time": ""
         },
         {
-          "title": "@ai-sdk/otel v1.0.191",
+          "title": "@ai-sdk/otel v1.0.192",
           "url": "https://www.npmjs.com/package/@ai-sdk/otel",
           "desc": "The **OpenTelemetry integration** for the [AI SDK](https://ai-sdk.dev/docs) collects tracing spans for AI SDK calls and sends them through your configured OpenTelemetry setup.",
           "repo": "vercel/ai",
-          "score": 3350608,
+          "score": 3372985,
           "time": ""
         },
         {
-          "title": "@inngest/ai v0.1.8",
-          "url": "https://www.npmjs.com/package/@inngest/ai",
-          "desc": "AI adapter package for Inngest, providing type-safe interfaces to various AI providers including OpenAI, Anthropic, Gemini, Grok, and Azure OpenAI.",
-          "repo": "inngest/inngest-js",
-          "score": 3438786,
+          "title": "@genkit-ai/ai v1.45.0",
+          "url": "https://www.npmjs.com/package/@genkit-ai/ai",
+          "desc": "Genkit AI framework generative AI APIs.",
+          "repo": "genkit-ai/genkit",
+          "score": 286452,
           "time": ""
         },
         {
-          "title": "@ai-sdk/groq v4.0.91",
-          "url": "https://www.npmjs.com/package/@ai-sdk/groq",
-          "desc": "The **[Groq provider](https://ai-sdk.dev/providers/ai-sdk-providers/groq)** for the [AI SDK](https://ai-sdk.dev/docs) contains language model support for the Groq chat and completion APIs, transcription support, and browser search tool.",
-          "repo": "vercel/ai",
-          "score": 2773326,
-          "time": ""
-        },
-        {
-          "title": "@posthog/ai v8.24.1",
-          "url": "https://www.npmjs.com/package/@posthog/ai",
-          "desc": "PostHog Node.js AI integrations",
-          "repo": "PostHog/posthog-js",
-          "score": 1351287,
+          "title": "@traceloop/ai-semantic-conventions v0.27.0",
+          "url": "https://www.npmjs.com/package/@traceloop/ai-semantic-conventions",
+          "desc": "OpenTelemetry ai-specific semantic conventions",
+          "repo": "traceloop/openllmetry-js",
+          "score": 3964832,
           "time": ""
         }
       ]
@@ -6548,6 +7195,38 @@ window.PORTAL_DATA = {
       "url": "https://sspai.com",
       "count": 10,
       "items": [
+        {
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "url": "https://sspai.com/post/120201",
+          "desc": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:00:00 +0800"
+        },
+        {
+          "title": "我的 2026 年度好物",
+          "url": "https://sspai.com/post/120162",
+          "desc": "完美的商品并不存在。 查看全文",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 15:21:28 +0800"
+        },
+        {
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "url": "https://sspai.com/post/120065",
+          "desc": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 11:09:47 +0800"
+        },
+        {
+          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "url": "https://sspai.com/post/120177",
+          "desc": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 08:15:21 +0800"
+        },
         {
           "title": "派评 | 近期值得关注的 App",
           "url": "https://sspai.com/post/120157",
@@ -6595,38 +7274,6 @@ window.PORTAL_DATA = {
           "repo": "",
           "score": 0,
           "time": "Sat, 05 Dec 2026 17:01:11 +0800"
-        },
-        {
-          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-          "url": "https://sspai.com/post/120053",
-          "desc": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 15:57:37 +0800"
-        },
-        {
-          "title": "本周看什么 | 最近值得一看的 9 部作品",
-          "url": "https://sspai.com/post/120038",
-          "desc": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 18:39:05 +0800"
-        },
-        {
-          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-          "url": "https://sspai.com/post/119145",
-          "desc": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 14:48:59 +0800"
-        },
-        {
-          "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
-          "url": "https://sspai.com/post/119956",
-          "desc": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 11:06:19 +0800"
         }
       ]
     },
@@ -6638,164 +7285,164 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "用代码定义 Kibana 数据视图和 Discover 会话，并通过 CI/CD 部署",
-          "url": "https://juejin.cn/post/7716495265453932571",
-          "desc": "作者：来自 Elastic Teresa Alvarez Soler, Valerio Arvizzigno, Alejandro García Parrondo 现在，你可以用 JSON 定义数据视",
+          "title": "Elastic nightshift AI SRE 现已开放技术预览：排查每条告警，并主动监测告警规则未覆盖的问题",
+          "url": "https://juejin.cn/post/7716844684622774282",
+          "desc": "作者：来自 Elastic Luca Wintergerst 在 Elastic Observability Serverless 项目 中启用 Elastic nightshift。无论数据存放在哪",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:53:26 GMT"
+          "time": "Tue, 08 Dec 2026 23:46:05 GMT"
         },
         {
-          "title": "原来 SwiftUI 曾经真有开源的念头 -- 肘子的 Swift 周报 #165",
-          "url": "https://juejin.cn/post/7716495265453899803",
-          "desc": "从 SwiftUI 开源往事与 AI 时代价值谈起，涵盖 Swift 表达式、iCloud 合并、安全区域、可调整窗口迁移、表格性能及 AI 工程治理。",
+          "title": "jquick-pdf 气泡图集成：包路径、枚举大小写与固定随机种子",
+          "url": "https://juejin.cn/post/7716940570916519970",
+          "desc": "jquick-pdf 气泡图实战：四个字段挤一张图，颜色和大小怎么分工 摘要（meta description）：空气质量日报要在一张图上同时说清四件事：哪天、AQI 多少、PM2.5 多高、属于哪个",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:45:44 GMT"
+          "time": "Tue, 08 Dec 2026 22:52:37 GMT"
         },
         {
-          "title": "Elasticsearch 如何通过 ES|QL 直接查询 S3 上的文件，无需建立索引",
-          "url": "https://juejin.cn/post/7716491160870273033",
-          "desc": "作者：来自 Elastic Costin Lea Elasticsearch 的 ES|QL 现在可以直接查询 S3 上的 Parquet、CSV 和 NDJSON 文件。本文逐步解析查询引擎的工作过",
+          "title": "教智能体做梦：Elastic Context Engine 的四个记忆 API",
+          "url": "https://juejin.cn/post/7716830688976830502",
+          "desc": "作者：来自 Elastic Kathleen DeRusso 智能体 记忆通过普通 HTTP 提供，任何智能体运行框架都可以接入。原始对话记录会保留在会话记忆存储中，直到「做梦」流程从中提炼出值得保留",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:29:35 GMT"
+          "time": "Tue, 08 Dec 2026 23:20:50 GMT"
         },
         {
-          "title": "Java 生成政务受理回执：jquick-pdf 版式拆解与 checkbox 写法约束",
-          "url": "https://juejin.cn/post/7716471871486984207",
-          "desc": "jquick-pdf 业务受理回执单实战：一张会被撕成两半的 PDF 怎么排 摘要（meta description）：回执单是被撕开使用的：上半联窗口留存，下半联给申请人带走。这个物理动作决定了整页",
+          "title": "AWS 如何建设 AI 基础设施？对话亚马逊 CTO Werner Vogels",
+          "url": "https://juejin.cn/post/7716808229381406747",
+          "desc": "亚马逊 CTO Werner Vogels 对话《硅谷101》，复盘 AWS 架构演进与 AI 基建布局，分享自研芯片、企业务实落地及工程验证之道。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:06:17 GMT"
+          "time": "Tue, 08 Dec 2026 16:31:46 GMT"
         },
         {
-          "title": "Java 生成案卷封面 PDF：jquick-pdf 封面版式的字号层次与留白配比",
-          "url": "https://juejin.cn/post/7716494925198737443",
-          "desc": "jquick-pdf 档案案卷封面实战：三个问题定版式，再落 22pt 题名 摘要（meta description）：档案封面只有一页，信息却有九个要素，字号从 9pt 到 22pt 跨了四级。这类",
+          "title": "北通盘古手柄（BTP-PG01A）在 Windows 11 下固件升级卡 0%、灭灯断联的完整排坑记录",
+          "url": "https://juejin.cn/post/7716787851292770342",
+          "desc": "一、先说结论（TL;DR） 如果你在 Windows 11 上给北通盘古升级固件时遇到以下现象： 点击“更新”后，手柄直接灭灯，Windows 播放 USB 断联提示音； 北通智控界面一直卡在进度 0",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:19:41 GMT"
+          "time": "Tue, 08 Dec 2026 16:09:08 GMT"
         },
         {
-          "title": "NSGA-II：经典多目标进化算法是如何寻找 Pareto Front 的？",
-          "url": "https://juejin.cn/post/7716614268866674742",
-          "desc": "传统遗传算法尝试让一个种群不断接近最优解，而 NSGA-II 让一个种群不断接近多个目标之间的最优权衡。",
+          "title": "如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？",
+          "url": "https://juejin.cn/post/7716753843430326315",
+          "desc": "自从上半年公司给每个人开通 Codex 会员之后，前两个月，大家似乎都沉浸在 AI 编程带来的快感中，探索各种 Skill、MCP，每天都在接触新的工具和玩法。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 22:57:20 GMT"
+          "time": "Tue, 08 Dec 2026 15:46:53 GMT"
         },
         {
-          "title": "《拉斯维加斯》桌游规则",
-          "url": "https://juejin.cn/post/7716471871486836751",
-          "desc": "八颗骰子、六家俱乐部，同数先抵消。本文从掷骰、放置和结算讲起，逐一介绍 16 个扩展板块的触发条件与奖励，并说明双人局如何加入虚拟玩家。",
+          "title": "代码总是被嫌弃写的太烂？装上这个IDEA插件再试试！",
+          "url": "https://juejin.cn/post/7716753843430162475",
+          "desc": "1. SonarLint SonarLint 是一个代码质量检测插件，可以帮助我们检测出代码中的坏味道 SonarLint 插件 下载与安装 SonarLint 下载与安装 在需要检测的单个文件或者单",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:20:54 GMT"
+          "time": "Tue, 08 Dec 2026 14:45:51 GMT"
         },
         {
-          "title": "一款运行在 DSH（DeepSeek Harness）中的轻量便签插件",
-          "url": "https://juejin.cn/post/7716516494205141018",
-          "desc": "便签（dsh-sticky-notes） 一款运行在 DSH（DeepSeek Harness）中的轻量便签插件。左侧栏提供入口，打开后可在中央面板以彩色卡片形式记录想法，数据自动保存在浏览器本地。",
+          "title": "我的姥姥",
+          "url": "https://juejin.cn/post/7716743677734944831",
+          "desc": "很久没写文章了。 之前也瞎写过一些东西，后来慢慢懒得写了。没什么思路，也没什么动力，再加上最近实在太忙，整天忙忙碌碌的，好像也没什么时间停下来想点别的。 今天难得闲下来一会儿，随手看了些新闻资讯，娱乐",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:47:16 GMT"
+          "time": "Tue, 08 Dec 2026 14:21:31 GMT"
         },
         {
-          "title": "程序员的我还有多久会被AI完全替代？",
-          "url": "https://juejin.cn/post/7716491538499502118",
-          "desc": "我还有多久会被AI完全替代？被AI完全替代后，我靠什么挣钱谋生？ 大家可以参考我的经历和选择，结合自己的经历，探索适合自己的道路。 作为一个开发大头兵，我现在的竞争力有以下几点： 1、业务熟悉度 2、",
+          "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
+          "url": "https://juejin.cn/post/7716808229380997147",
+          "desc": "随着这一年以来 agent 的快速迭代，harness 工程越来越完善，很多工程师已经不满足每天调度 3-5 个 agent 执行任务了。 一方面这些 agent 串行执行，遇到可以并行的任务，太慢了",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:04:25 GMT"
+          "time": "Tue, 08 Dec 2026 14:15:18 GMT"
         },
         {
-          "title": "多租户框架怎么做\"事件订阅\"：四类事件、三种扇出语义与 fail-open 哲学",
-          "url": "https://juejin.cn/post/7716491160869847049",
-          "desc": "多租户框架怎么做\"事件订阅\"：四类事件、三种扇出语义与 fail-open 哲学 一、问题：三张配置表回答不了\"通知谁\" 多数 admin 框架的通知域长这样：渠道配置（SMTP/钉钉/飞书）、事件路",
+          "title": "用Semrush分析竞品外链发现两千多条垃圾，我总结了这套过滤规则",
+          "url": "https://juejin.cn/post/7716753843430080555",
+          "desc": "分析音频工具站竞品外链时，Semrush 显示两千多条外链，导出后发现多为零权重垃圾站群。本文分享辨别黑帽外链套路的四条清洗规则，以及如何通过竞品页脚反查真实有效的高质量导航收录目录。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:33:03 GMT"
+          "time": "Tue, 08 Dec 2026 13:52:25 GMT"
         },
         {
-          "title": "给多租户脚手架接审批引擎：不自研的集成清单与\"发起即终结\"竞态实录",
-          "url": "https://juejin.cn/post/7716491160869830665",
-          "desc": "给多租户脚手架接审批引擎：不自研的集成清单与\"发起即终结\"竞态实录 一、引擎不自研，宿主只做五件装配 自研审批引擎的下场在下游仓里见得太多：状态机写一半、会签或签语义靠 if、超时靠 cron 扫表、",
+          "title": "Dart 之静态分析与格式化",
+          "url": "https://juejin.cn/post/7716799648997572634",
+          "desc": "从报名表填错和排版不齐讲起，用可运行的例子解释 Dart 诊断、项目 lint、自动修复和格式化，以及怎样在持续集成中检查格式差异。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:32:11 GMT"
+          "time": "Tue, 08 Dec 2026 13:50:24 GMT"
         },
         {
-          "title": "openspec快速上手——配置与实现一个Change",
-          "url": "https://juejin.cn/post/7716491538499452966",
-          "desc": "初始化项目 创建项目目录。 运行初始化。 进入交互式配置流程。 用空格选择你使用的工具，选择Claude Code（如果也安装了Codex，则可以多选） skills与commands的区别如下。 s",
+          "title": "我做了一个叫「做不做」的大众决策社区",
+          "url": "https://juejin.cn/post/7716855622969524239",
+          "desc": "我们应该都会遇到过一些犹豫不决的事情，问了一圈，还是拿不定主意 为了解决大家（包括我自己在内）的这类烦恼，我为什么做了「做不做」大众决策社区 你截了张图，发给两个朋友。一个说：「趁年轻，去试试。」另一",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:29:50 GMT"
+          "time": "Tue, 08 Dec 2026 13:46:57 GMT"
         },
         {
-          "title": "苹果又给开发者挖坑：内购商品不再显示“元数据丢失”",
-          "url": "https://juejin.cn/post/7716498203596308522",
-          "desc": "苹果后台这次改版真挺离谱的，直接把“元数据缺失”给藏起来了，全混在“准备提交”里。以前在列表页扫一眼就知道哪个内购项有问题，现在倒好，得一个个点进去翻。做游戏的动辄几百个计费点，真要人肉排查，眼睛都得",
+          "title": "蓝牙之配对与安全",
+          "url": "https://juejin.cn/post/7716787851292327974",
+          "desc": "从蓝牙键盘首次连接需要输入数字讲起，说明配对、绑定、链路加密和功能授权各自解决什么问题，以及可解析私有地址怎样保护隐私。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:51:43 GMT"
+          "time": "Tue, 08 Dec 2026 13:41:35 GMT"
         },
         {
-          "title": "你明明买了大模型的 API Key，却还要在中间商那里再付一次「会员费」",
-          "url": "https://juejin.cn/post/7716490579140509746",
-          "desc": "算一笔账：你已经按官方价充了 Token 费，为什么还要为同一个输入框每月再付一次会员费。拆开 AI 产品的收费结构，讲清楚为什么中间商这一层在协议上早已没有护城河，以及一个本地客户端的开源实现。",
+          "title": "rustyfiles，让 Windows 资源管理器好用一万倍",
+          "url": "https://juejin.cn/post/7716736054167388194",
+          "desc": "铁子们，我标题党了，好用一万倍不至于，但我真的是太烦 Windows 自带的资源管理器了！ 相信用 Windows 系统的小伙伴应该跟我有同感吧，槽点真是罄竹难书啊。 那么接下来我将分享这个我已经实测",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:25:24 GMT"
+          "time": "Tue, 08 Dec 2026 13:31:51 GMT"
         },
         {
-          "title": "从零开始 Vibe Coding 移动端：PRD 到 App Store 的两个月",
-          "url": "https://juejin.cn/post/7716512074012868671",
-          "desc": "十月中旬，我用一份 PRD 开了一个新项目：一个放在 macOS 通知中心里的待办小组件。两个月后，它叫 Today TODO，已经在 Mac App Store 上架，更新到了 1.3。这中间改了四",
+          "title": "HN 585 分说\"裸日志完胜记忆系统\"，我在中文场景复刻了一遍：打平，坑在检索器上",
+          "url": "https://juejin.cn/post/7716808873264300083",
+          "desc": "复刻 HN 585 分\"裸日志完胜记忆系统\"：16 轮中文纪要喂三种方案，8 分打平；裸 FTS5 中文多词查询 10 连空、全靠 LIKE 兜底，agentic token 贵 2.8 倍。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:30:10 GMT"
+          "time": "Tue, 08 Dec 2026 13:25:26 GMT"
         },
         {
-          "title": "同一套 TypeScript 源码，怎么同时跑在 macOS 和 Windows 上",
-          "url": "https://juejin.cn/post/7716516494204780570",
-          "desc": "同一套 TypeScript 源码跑 macOS 和 Windows，难点不在平台判断，在于哪些能力该抽象。这篇讲平台抽象层怎么定边界、Seatbelt 配置的四条实现细节、Windows 缺少内核沙箱时如何用应用层约束逼近，以及三个能卡住发版的差异。",
+          "title": "【轻量化复现大模型 / π0.5】（6）训练 & 推理",
+          "url": "https://juejin.cn/post/7716736054167289890",
+          "desc": "【轻量化复现大模型 / π0.5】（6）训练 & 推理 0x00 概要 0x01 关键特色 1.1 训练和推理是否也分两步？ 1.2 Action 处理全过程 0x02 训练 2.1 数据流 2.2",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:13:52 GMT"
+          "time": "Tue, 08 Dec 2026 13:02:20 GMT"
         },
         {
-          "title": "13 家模型厂商，一个客户端：Provider 抽象怎么做才不用改代码",
-          "url": "https://juejin.cn/post/7716495265453244443",
-          "desc": "接 13 家大模型厂商，结果发现协议早就统一了，容易出错的全在配置层。这篇讲 Provider 抽象怎么切、为什么模型客户端一行没改、以及三个坑：reasoning_effort 省略不等于默认、/models 拉不到不等于配错、密钥不能只存一份。",
+          "title": "Agent 过度设计怎么防：能一句话讲清的，别写三层校验",
+          "url": "https://juejin.cn/post/7716868037878218778",
+          "desc": "Agent 修 bug 越改越复杂：三个小毛病，一行换算加两句规则就够，它却加了六层校验。这篇给一套判据——先分清程序缺事实还是模型判断错，缺事实才写代码，判断错优先写规则。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:13:42 GMT"
+          "time": "Tue, 08 Dec 2026 12:46:42 GMT"
         },
         {
-          "title": "Electron 里最贵的假设：渲染层是可信的",
-          "url": "https://juejin.cn/post/7716490579140476978",
-          "desc": "Electron 把浏览器塞进了你的进程，渲染层就不再可信。但「每个 ipcMain 通道都记得校验」这种约定，只要漏一个就等于没做。这篇讲三个具体做法：注册时包裹全通道、三层来源判定、反向推送通道白名单，以及 safeStorage 换签名后密钥必然失效时该怎么设计。",
+          "title": "Compose 智能重组：计算状态与延迟读取",
+          "url": "https://juejin.cn/post/7716808229380767771",
+          "desc": "介绍 Jetpack Compose 中 computedStateOf 与 derivedStateOf 的取舍，以及如何通过延迟状态读取把工作移到布局或绘制阶段，从而减少无效重组并正确评估优化收益",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:13:31 GMT"
+          "time": "Tue, 08 Dec 2026 12:37:01 GMT"
         },
         {
-          "title": "【轻量化复刻大模型 / π0.5】（5）PI0.5 训练全链路解析：数据、轨迹、标签",
-          "url": "https://juejin.cn/post/7716496227806412835",
-          "desc": "【轻量化复刻大模型 / π0.5】（5）PI0.5 训练全链路解析：数据、轨迹、标签 0x00 概要 0x01 总体训练链路 1.1 图例 1.2 Pre-training 预训练阶段 1.3 Pos",
+          "title": "前端html转pdf分页问题终极解决方案，已开源",
+          "url": "https://juejin.cn/post/7716747988887453747",
+          "desc": "欢迎转载文章 在线体验-纯前端生成10000页矢量pdf 仓库地址（欢迎 star） 做过 B 端报表、电子合同、审批单PDF导出的前端同学，产品经理应该给你提过这样的需求：“把页面上的这块 DOM",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:07:14 GMT"
+          "time": "Tue, 08 Dec 2026 12:25:39 GMT"
         },
         {
-          "title": "零登录、零后端、数据不出本机：我把自己每天在用的 AI 办公工作台开源了",
-          "url": "https://juejin.cn/post/7716471980005900314",
-          "desc": "零登录、零后端、数据不出本机：一个本地优先的开源 AI 办公工作台，装下对话、Agent、文档生产与会议纪要。",
+          "title": "Seedance 创作者看这里｜AI 长片、百万美元合约：敲开好莱坞的人，来上海了",
+          "url": "https://juejin.cn/post/7716787851291820070",
+          "desc": "12 月 18 日，FORCE 2026 Hero 创作者论坛在上海世博中心举行，Zack London、制片人 Shamberg 等分享 AI 长片、好莱坞合作与短剧出海经验。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 12:57:47 GMT"
+          "time": "Tue, 08 Dec 2026 11:49:51 GMT"
         }
       ]
     },
@@ -6807,164 +7454,164 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-          "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+          "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+          "url": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 19:00:32 GMT"
+          "time": "Wed, 09 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-          "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+          "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+          "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 18:50:17 GMT"
+          "time": "Tue, 08 Dec 2026 18:45:27 GMT"
         },
         {
-          "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
-          "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
+          "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+          "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 18:32:58 GMT"
+          "time": "Tue, 08 Dec 2026 18:33:56 GMT"
         },
         {
-          "title": "叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题",
-          "url": "https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article",
+          "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+          "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 18:16:42 GMT"
+          "time": "Tue, 08 Dec 2026 18:24:43 GMT"
         },
         {
-          "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
-          "url": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
+          "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
+          "url": "https://www.infoq.cn/article/DbDBSiA5sPcs0VKL2Q0Y?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:39:27 GMT"
+          "time": "Tue, 08 Dec 2026 18:17:21 GMT"
         },
         {
-          "title": "2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录",
-          "url": "https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article",
+          "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+          "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:25:58 GMT"
+          "time": "Tue, 08 Dec 2026 16:44:41 GMT"
         },
         {
-          "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
-          "url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+          "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+          "url": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:25:18 GMT"
+          "time": "Tue, 08 Dec 2026 16:23:48 GMT"
         },
         {
-          "title": "缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路",
-          "url": "https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article",
+          "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+          "url": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:00:00 GMT"
+          "time": "Tue, 08 Dec 2026 16:19:46 GMT"
         },
         {
-          "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit",
-          "url": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article",
+          "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+          "url": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:51:50 GMT"
+          "time": "Tue, 08 Dec 2026 16:02:43 GMT"
         },
         {
-          "title": "AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾",
-          "url": "https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF?utm_source=rss&utm_medium=article",
+          "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+          "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:51:27 GMT"
+          "time": "Tue, 08 Dec 2026 15:37:47 GMT"
         },
         {
-          "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
-          "url": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+          "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
+          "url": "https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:47:10 GMT"
+          "time": "Tue, 08 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
-          "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+          "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+          "url": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:29:27 GMT"
+          "time": "Tue, 08 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
-          "url": "https://www.infoq.cn/article/LmMG95V1p5ucrUUhJ5xi?utm_source=rss&utm_medium=article",
+          "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+          "url": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:21:31 GMT"
+          "time": "Tue, 08 Dec 2026 14:52:41 GMT"
         },
         {
-          "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
-          "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+          "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+          "url": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:00:00 GMT"
+          "time": "Tue, 08 Dec 2026 14:41:04 GMT"
         },
         {
-          "title": "Pinecone 让 PostgreSQL 边搜边筛，开发者追问：租户数据量差这么多，召回率还能稳住吗？",
-          "url": "https://www.infoq.cn/article/IFcdWOvHjm4UujahmcKs?utm_source=rss&utm_medium=article",
+          "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+          "url": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:00:00 GMT"
+          "time": "Tue, 08 Dec 2026 14:18:16 GMT"
         },
         {
-          "title": "1400 万 Token 上下文怎么训练？谷歌给 MaxText 加了四种并行策略",
-          "url": "https://www.infoq.cn/article/YMwVAaCbZMqtCQU1Qfez?utm_source=rss&utm_medium=article",
+          "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+          "url": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:00:00 GMT"
+          "time": "Tue, 08 Dec 2026 14:00:00 GMT"
         },
         {
-          "title": "5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修",
-          "url": "https://www.infoq.cn/article/YEuOLUXkGDBjuqGyuhRE?utm_source=rss&utm_medium=article",
+          "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+          "url": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 12:17:20 GMT"
+          "time": "Tue, 08 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
-          "url": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
+          "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+          "url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 12:11:32 GMT"
+          "time": "Tue, 08 Dec 2026 12:00:00 GMT"
         },
         {
-          "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
-          "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+          "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+          "url": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 12:01:07 GMT"
+          "time": "Tue, 08 Dec 2026 12:00:00 GMT"
         },
         {
-          "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
-          "url": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+          "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+          "url": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
           "desc": "点击查看原文>",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 12:00:00 GMT"
+          "time": "Tue, 08 Dec 2026 11:00:00 GMT"
         }
       ]
     },
@@ -6975,6 +7622,134 @@ window.PORTAL_DATA = {
       "url": "https://www.oschina.net",
       "count": 25,
       "items": [
+        {
+          "title": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+          "url": "https://www.oschina.net/news/504146",
+          "desc": "Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12月12日，以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，将在北京中关村国际创新中心举办。本次大会将汇聚开源领域技术专家、产业伙伴与开发者，共同探讨AI软件开源发展趋势，深度拆解前沿技术与落地...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 19:26:06 +0800"
+        },
+        {
+          "title": "FreeCAD 26.3 正式发布，未来将每年推出三个版本",
+          "url": "https://www.oschina.net/news/504145/freecad-26-3",
+          "desc": "开源 3D 建模软件 FreeCAD 近日发布了更新，版本号是 26.3。上一个版本是 1.1。 这不是跳过了 25 个大版本，是他们换了发布方案。发布说明里专门解释了这件事：「26.3 接在 1.1 之后，什么都没跳过，也什么都没改名。下一个版本会是 27.1。」 新的方案是每年发三个版本，版本号按日历年走。所以今年初的 1.1 之后是 26.3...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 18:26:19 +0800"
+        },
+        {
+          "title": "活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行",
+          "url": "https://my.oschina.net/u/4806939/blog/19828603",
+          "desc": "12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:46:37 +0800"
+        },
+        {
+          "title": "Linux 内核 TCP 端口被曝劫持漏洞，导致非特权用户也能接管",
+          "url": "https://www.oschina.net/news/504142/linux-kernel-tcp-port-hijack",
+          "desc": "12 月 7 日，Juan Agustin Niccolini 在 oss-security 邮件列表上公开了 Linux 内核 TCP 端口漏洞 CVE-2026-143532。 一句话概括：任何非特权用户、进程，或者沙箱里的应用，都能接管另一个进程正在用的 TCP 端口，并收走它的全部流量。 CVSS 7.8，High。 受影响的端口形状很具体：TCP、监听在 0.0.0.0、且没有同时监听 ...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:45:08 +0800"
+        },
+        {
+          "title": "LibreOffice 下载量和受赠资金迎来历史性暴涨",
+          "url": "https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice",
+          "desc": "3 个月前推出的 LibreOffice 26.8 是该项目的一个重要转折点，该版本创造了 LibreOffice 历史上“发布首周下载量突破 100 万”的新纪录。 据介绍，7 月和 8 月，LibreOffice 月下载量已经逼近 400 万次。9 月稳稳地过了 450 万。10 月和 11 月到了 550 万，逼近 600 万关口。换算下来，过去六个月平均每周下载超过一百万...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:11:02 +0800"
+        },
+        {
+          "title": "qKnow 智能体构建平台开源版 v2.4.5 发布：上线可视化系统配置，支持站点信息与品牌资源自定义",
+          "url": "https://www.oschina.net/news/504135",
+          "desc": "qKnow 智能体构建平台开源版 v2.4.5 正式发布。本次更新新增可视化系统配置页面，支持在线修改站点基础信息、备案信息及登录页和系统品牌素材，无需修改源码或重新打包，即可完成平台品牌自定义。 开源地址： https://gitee.com/qiantongtech/qKnow 01 系统配置：新增可视化配置页面 v2.4.5 新增可视化系统配置页面，将站...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 15:05:25 +0800"
+        },
+        {
+          "title": "SQLite 最后一个“纯人类手搓”版本",
+          "url": "https://www.oschina.net/news/504134/the-last-human-release-of-sqlite",
+          "desc": "SQLite 数据库创始人 D. Richard Hipp 在 12 月 3 日接受采访那天，聊到一半报出了一个数字：那天早上他已经收到 13 份 bug 报告。有些日子十份，有些日子二十份，今年秋天有那么几次超过四十。而他的团队以前一天只处理三四个。 但现在大部分 bug 报告不是人类写的。 「十月中的时候出了点事情，我不知道是什么，」他说...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 14:22:29 +0800"
+        },
+        {
+          "title": "🔥Jync 捷同 v2.7.0 发布：Kafka / RocketMQ 双向接入、ETL 工作流与开放集成",
+          "url": "https://www.oschina.net/news/504130",
+          "desc": "v2.7.0 是功能版：把消息队列做成完整的业务出口与事件源，新增可视化 ETL 工作流与面向外部平台的开放集成，同时带来 CDC 大事务自动抬升等稳定性改进。 新增 消息队列双角色：Kafka / RocketMQ 既可作事件目标（按行 JSON、主题模板、初始快照），也可作项目源把事件写回 JDBC / Redis ETL 工作流（DAG）：任务编排成有...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 12:25:18 +0800"
+        },
+        {
+          "title": "我们开源了 MDSS：让 AI 连续写几十个界面也不走样",
+          "url": "https://www.oschina.net/news/504129",
+          "desc": "现在用 AI 写前端页面，单看效果其实已经挺好了，版面工整、配色现代，搭个新项目原型很快。 可一旦要在已经跑起来的线上产品里加新页面，事情就变了：AI 写好一个独立页面不难，难的是严格对齐已上线的产品。 大多数线上产品没有能让 AI 直接读取的完整设计库，把网址或截图丢进对话框，模型也只能凭印象重画 Logo、顶栏...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 11:48:58 +0800"
+        },
+        {
+          "title": "AI 写的界面，为什么一眼就能认出来?",
+          "url": "https://www.oschina.net/news/504127/llm-ui-smell",
+          "desc": "有人拿电影打了个比方：电影最糟糕的东西是「没有动机的运镜」。你横移镜头穿过一个场景，最好是在跟着某个穿越场景的东西走，而那东西对故事重要。否则就只是「看我，我是个导演」的废话。一个不传达眩晕感的滑动变焦，只是导演在炫技。 同样的病已经感染了 AI 生成的软件。LLM 不停注入数字版的「没有动机的运镜」：为...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 11:42:31 +0800"
+        },
+        {
+          "title": "AI 比我聪明了，然后呢？",
+          "url": "https://www.oschina.net/news/504125/ai-is-smarter-than-me",
+          "desc": "知名安全黑客 George Hotz 写了篇标题叫《AI is Now Smarter than Me》的文章。里面没有修饰，就一句话：GPT Astra 6.2 是他见过第一个在小规模代码上能超过自己的模型。 他给了三个具体证据，都很有说服力。 一是让所有模型做 10-411 课程第一周的作业，Astra 是唯一一个隐藏测试零失败的，而它的代码长度只有 Kimi、O...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 11:21:06 +0800"
+        },
+        {
+          "title": "MiniMax 开源 MFlashKV，全国产 SSD 方案可降低约 99.4% 的成本",
+          "url": "https://www.oschina.net/news/504123/minimax-mflashkv",
+          "desc": "MiniMax M4 推理时最占显存的不是模型权重，是 KV Cache。上下文越长，这块内存涨得越凶，而且它得一直待在 HBM 里——HBM 是所有内存里最贵的那种。 MiniMax 开源了 MFlashKV，做的事很简单：把 KV Cache 的一部分搬到 NVMe SSD 上，让加速器直接读写。 官方给的数字是：全国产 SSD 方案可以降低约 99.4% 的成本。这个数...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 10:55:47 +0800"
+        },
+        {
+          "title": "开源网络协议分析工具 Wireshark 5.0.0 发布",
+          "url": "https://www.oschina.net/news/504122/wireshark-5-0-0",
+          "desc": "Wireshark 5.0 在 12 月正式发布了，这个版本没什么惊天动地的大功能，但有一件事值得说：它把「配置」这件事真正做成了树。 配置档（profile）现在可以嵌套了。一个配置档能继承父配置档的条目，也能继承同名全局配置档的条目。着色规则、标记规则、Decode As、保存的过滤器、过滤器宏，以及过滤器按钮、I/O 图表、绘图...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 10:37:13 +0800"
+        },
+        {
+          "title": "Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布",
+          "url": "https://www.oschina.net/news/504121",
+          "desc": "Skyeye 云企业级AI+零代码智能制造，智能制造一体化，采用 SpringBoot+ UNI-APP + Ant Design Vue 的零代码平台开发模式。包含 100 多种电子流程，CRM、PM、ERP、MES、ADM、OA、EHR、AI、项目、商城、财务、多班次考勤、薪资、招聘、云售后、论坛、问卷、报表设计、工作流、Saas 等功能。打造全网首套零代码、AI应用最广...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 09:20:52 +0800"
+        },
+        {
+          "title": "星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置",
+          "url": "https://www.oschina.net/news/504120",
+          "desc": "星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视频编辑任务不再被误判到文生视频）。 本版更新： 修复自动角色路由误判；装过 v2.2.0 的用户请覆盖安装 v2.2.1，设置和数据保留。 五套皮肤全部回归：星月学院、青瓷云鹤、锦鲤灯会、山海星图、草莓甜心，每套带专属道具和舞蹈...",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 00:59:45 +0800"
+        },
+        {
+          "title": "基于 MobileIMSDK 开源框架，即时通讯产品 RainbowChat v12.2 发布",
+          "url": "https://www.oschina.net/news/504118",
+          "desc": "1、v12.2 版更新内容 此版本主要更新内容是 UI 和功能细节优化提升。 详细更新内容（更多历史更新日志）： 1）优化了语音消息的 ui 气泡长度计算算法； 2）语音消息增加了未读标识（像某信一样的小红点）； 3）sqlite 所有表的字段等都进行了重构； 4）其它 ui 和功能细节优化提升。 2、开源工程 MobileIMSDK :droplet: ...",
+          "repo": "",
+          "score": 0,
+          "time": "Mon, 07 Dec 2026 23:00:26 +0800"
+        },
         {
           "title": "技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌",
           "url": "https://www.oschina.net/news/504116",
@@ -7046,134 +7821,6 @@ window.PORTAL_DATA = {
           "repo": "",
           "score": 0,
           "time": "Mon, 07 Dec 2026 11:36:21 +0800"
-        },
-        {
-          "title": "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明",
-          "url": "https://www.oschina.net/news/504102/anthropic-openai-joint-statement-cryptography",
-          "desc": "Anthropic 和 OpenAI 在 12 月 5 日发了一份联合声明。措辞很克制，但底下的事不小：两家在测试未发布模型时，各自独立发现保护互联网的某些密码学存在弱点。 要点是这几句：弱点出在底层数学里，一直就存在；不影响 NIST 的后量子标准；对公众不是即时威胁。 两家立刻报了美国政府，之后一直紧密配合，包括在披露什么、...",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 11:14:48 +0800"
-        },
-        {
-          "title": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
-          "url": "https://www.oschina.net/news/504101",
-          "desc": ":book: 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。 引入依赖、声明一个...",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 10:57:09 +0800"
-        },
-        {
-          "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
-          "url": "https://www.oschina.net/news/504085",
-          "desc": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在同一工作区，离开电脑后也能通过手机继续操作。v0.21.5 改进了多终端切换和远程交互。 终端切换器可以搜索标签，悬停时放大当前卡片并预览近期输出。靠近边缘时，列表会滑动，露出被遮住的卡片，方便先确认内容再切换。终端里的...",
-          "repo": "",
-          "score": 0,
-          "time": "Sun, 06 Dec 2026 20:59:45 +0800"
-        },
-        {
-          "title": "星甘StarGantt上线自定义日历：排期终于按自己的日子算了",
-          "url": "https://www.oschina.net/news/504084",
-          "desc": "做项目排期的人，大概率都踩过工期计算的坑： 任务写 10 天工期，到底算 10 个自然日，还是实打实的 10 个工作日？团队周六明明要上班，工具还默认周末休息，算出来的工期直接被无端拉长；遇上调休补班，系统识别不到，进度平白无故多出来一天。其实不是排期工具算法不行，核心问题在于，“工作日” 这件事，每个团队标准...",
-          "repo": "",
-          "score": 0,
-          "time": "Sun, 06 Dec 2026 20:56:40 +0800"
-        },
-        {
-          "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
-          "url": "https://www.oschina.net/news/504081",
-          "desc": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents》，面向安全负责人和架构师，讨论 AI Agent 进入生产后如何用零信任的方法做授权。 白皮书认为，Agent 在运行时自己决定调用哪些工具、带什么参数，而影响它决定的文本可能来自用户、网页、邮件、共享文档、其他工具的输出或其他 Agent。Agent 不...",
-          "repo": "",
-          "score": 0,
-          "time": "Sun, 06 Dec 2026 18:48:22 +0800"
-        },
-        {
-          "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
-          "url": "https://www.oschina.net/news/504076",
-          "desc": "开源 AI 编程命令行客户端 Verre 于 12 月 4 日发布 0.5.6 和 0.6.0。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使用本机已安装并登录的 Codex、Claude Code 等编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或 MCP，可在「原始日志」中查看底层通信。 0.6.0 主要更新 降低后台占用。后台...",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 06:58:11 +0800"
-        },
-        {
-          "title": "代码不再是瓶颈，那真正稀缺的是什么？",
-          "url": "https://www.oschina.net/news/504073",
-          "desc": "去年从 KubeCon 回来，bexx 脑子里装着一个点子：用 Rust 写一个 Kubernetes Gateway API 控制器，后面接一个 Rust 写的代理。性能上有余量，内存安全上有保障，是个干净的系统级问题。当时整个生态里符合 Gateway API 规范的 Rust 控制器，只有一个。 真动手的时候卡住了。Rust 的 Kubernetes 客户端库一直没能拿到持续...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 19:38:41 +0800"
-        },
-        {
-          "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
-          "url": "https://www.oschina.net/news/504072",
-          "desc": "额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Codex、Cursor、DeepSeek 这些分散在各家后台的额度收进一张卡片：用了多少、还剩多少、什么时候重置。这一版做了三件事：额度源补到 28 个并开放自定义接口，查询失败不再把上次的数据冲成红色「已超限」，界面多了俄语。 :arr...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 19:30:13 +0800"
-        },
-        {
-          "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
-          "url": "https://www.oschina.net/news/504071",
-          "desc": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版讲三件事：给 agent 一条能进 CI 的体检裁决、模型降级不再静默、升级先验签再换二进制。 phimint doctor：一条 CI 能门禁的裁决 agent 干活前最怕的是「配...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 18:25:37 +0800"
-        },
-        {
-          "title": "qData 开源数据中台 v1.6.10 发布：新增数据同步字段映射，优化 MySQL 兼容性与 ETL 权限管理",
-          "url": "https://www.oschina.net/news/504069",
-          "desc": "qData 数据中台开源版 v1.6.10 正式发布。本次更新围绕数据集成、数据资产和任务运行管理进行功能完善，数据同步支持源目标字段映射，同时优化 MySQL 数据源兼容性，并补充 ETL 任务项目权限校验。 开源地址： https://gitee.com/qiantongtech/qData 01 MySQL 数据库兼容：完善资产预览与数据查询能力 v1.6.10 完善了 My...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 17:11:43 +0800"
-        },
-        {
-          "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
-          "url": "https://www.oschina.net/news/504067",
-          "desc": "qData 主数据平台开源版 v1.0.3 正式发布。本次更新新增主数据域与模型目录状态配置，同时围绕质量任务操作管控、批量导入审批及页面信息展示进行优化，进一步完善主数据管理流程与使用体验。 开源地址： https://gitee.com/qiantongtech/qData-mdm 01 模型管理：新增主数据域与模型目录状态配置 v1.0.3 在「新增主数据域...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 15:48:25 +0800"
-        },
-        {
-          "title": "Orin v1.7.0 正式发布 向专业音乐播放器迈进",
-          "url": "https://www.oschina.net/news/504066",
-          "desc": "轻量、开源、跨平台的 Orin 音乐播放器迎来了 v1.7.0 版本！这一版我们把精力集中在了音质与播放核心上——换上了全新的音频引擎，补齐了发烧友最关心的采样率与缓冲设置，让 Orin 离\"Hi-Fi 播放器\"又近了一步。 一、播放引擎脱胎换骨 v1.7.0 最大的变化，是把底层播放引擎切换到了 miniaudio（malgo）。 Windows 下原生...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 15:38:44 +0800"
-        },
-        {
-          "title": "Chrome 计划停止信任使用 ECDSA P-256 算法的 CA 密钥",
-          "url": "https://www.oschina.net/news/504065",
-          "desc": "Chrome 宣布：自 2027 年 3 月 15 日起，停止信任使用 ECDSA P-256 (secp256r1) 算法的证书颁发机构 (CA) 密钥。 证书链上挂着 P-256 CA 的网站，那天之后会看到整页的安全警告——除非在此之前换掉证书。 Chrome 的说法是，受影响证书的新证书必须由不使用 ECDSA P-256 密钥的 CA 签发，“最好是符合 CNSA 1.0 的那一类...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 14:49:12 +0800"
-        },
-        {
-          "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
-          "url": "https://www.oschina.net/news/504062",
-          "desc": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 14:23:02 +0800"
-        },
-        {
-          "title": "DeepSeek 发布开源 AI 风险管控文件",
-          "url": "https://www.oschina.net/news/504061",
-          "desc": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 DeepSeek 一直是开源阵营里最激进的那一家——MIT 协议、全套权重、连推理工具代码都放出来。...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 14:11:38 +0800"
-        },
-        {
-          "title": "🔥Jync v2.6.0 · 多实例集群、ETL 运行监控与统一变更日志",
-          "url": "https://www.oschina.net/news/504060",
-          "desc": "本版概要 v2.6.0 新增多实例集群、ETL 运行监控与统一变更日志，并修复 PostgreSQL 元数据库 LOB 等可靠性问题；建议所有 2.5.x 用户升级。 新增 多实例集群：节点登记、心跳、在线状态与执行租约可视化，支持 ACTIVE/DRAINING/STOPPED、撤离与健康探针。 共享会话与部署：开启 Spring Session JDBC 后用户可在实例间无感...",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 14:04:33 +0800"
         }
       ]
     },
@@ -7184,6 +7831,94 @@ window.PORTAL_DATA = {
       "url": "https://www.solidot.org",
       "count": 20,
       "items": [
+        {
+          "title": "科学家发现一种隐藏生物钟与月球相关",
+          "url": "https://www.solidot.org/story?sid=86116",
+          "desc": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/Qom 社区的 192 位原居民，加州圈养的铜色伶猴(Plecturocebus cupreus) 。数据显示，当月球引力达到峰值时（每 15 天一次），人类平均入睡时间会推迟约 20-30 分钟。西雅图居民身上的关联更为显著——当地的人造光影响很大，表明月球引力产生的影响比月光更大。猴子身上也观察到了类似的睡眠模式。研究人员认为，月光和月球引力都可能在向人体传递信号，提示何时该入睡。当太阳和月球连成一线时，太阳引力会叠加在月球引力之上，也发挥了一定作用。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 22:57:02 +0800"
+        },
+        {
+          "title": "《战争雷霆》论坛关闭",
+          "url": "https://www.solidot.org/story?sid=86115",
+          "desc": "曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭。《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。最近几年情况发生了变化，官方论坛正逐渐被更快捷的网络交流方式所取代。现在是时候做出改变了。它宣布用 Discord 取代论坛进行游戏讨论。从 12 月 28 日起，《战争雷霆》官方论坛将转为只读模式；2 月 8 日之后论坛将彻底关闭，届时所有数据包括帖子、评论和私信都将被删除。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 22:25:06 +0800"
+        },
+        {
+          "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+          "url": "https://www.solidot.org/story?sid=86114",
+          "desc": "Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程，最后由他定稿。但在《Silk and Silver》DLC 中，Oltner 在 AI 帮助下亲自撰写了文本，直接予以批准，没有经过二次审批环节。他说，“问题出在这里。我的个人写作风格接近于 AI 文本风格：简洁利落、刻意追求机智感，辅以轻描淡写的场景铺垫，遵循着一种可预测的固定套路。因此在修改文本时，我采纳了比应有程度更多的 AI 建议。现在回顾后发现我的部分修改实际上让文本更接近 AI 风格",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 21:03:59 +0800"
+        },
+        {
+          "title": "Roman 望远镜发布首批图像",
+          "url": "https://www.solidot.org/story?sid=86113",
+          "desc": "NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的 L2 拉格朗日点。L2 点位于地球背向太阳一侧约 150 万公里处，是一个引力稳定的位置。望远镜预计将于 1 月初正式开始科学观测。Roman 望远镜核心任务包括探测暗能量、发现系外行星及验证广义相对论宇宙时空曲率。望远镜使用美国国家侦察局（NRO）捐赠的 2.4 米口径主镜（当年 NRO 捐赠了两台主镜），配备了两台科学仪器：3 亿像素多波段红外相机大视场仪表（WFI），能直接观测邻近恒星周围的类木行星的日冕仪（CGI）。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 18:03:31 +0800"
+        },
+        {
+          "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+          "url": "https://www.solidot.org/story?sid=86112",
+          "desc": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们的工作负担，其中 17% 称工作负担大幅增加。71% 的在职受访者表示 AI 缩短了项目周期，78% 表示 AI 增加了他们的工作压力。一位叫 Lisa 的受访者表示：“我们没有把 AI 用在真正该用的地方。我们只是在用它取代自己，这真的很糟。我觉得，无论是艺术家还是程序员，大家都在因为 AI 而丧失自己的专业技能。这太令人难过。有时甚至觉得，自己就像是做了脑叶切除手术一样——我不确定自己是否还能",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:45:50 +0800"
+        },
+        {
+          "title": "微软允许用户通过 Google 或苹果账号登陆 Xbox",
+          "url": "https://www.solidot.org/story?sid=86111",
+          "desc": "微软正允许用户通过 Google 或苹果账号登陆 Xbox，而不像以前只能用微软账号注册。微软 Xbox 业务 CEO Asha Sharma 公布的视频显示，以前的注册方法繁琐，还需要证明注册者是否是真人，整个过程耗时 26.9 秒，新的注册方法只需要 14.4 秒。Xbox CTO Scott Van Vliet 表示他们希望给予用户更轻松的体验。通过 Google 或苹果账号登陆 Xbox 的新选项将从本周起向符合条件的成年用户开放，计划 2027 年初提供给所有新账户。 新选项适用于各个 Xbox 产品平台，包括主机、PC、网页端和移动端，甚至包括《Minecraft》账户。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 17:07:25 +0800"
+        },
+        {
+          "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+          "url": "https://www.solidot.org/story?sid=86110",
+          "desc": "韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。攻击方从 11 月 29 日上午 5 时 25 分许对公司使用的算力基础设施服务系统发动攻击，之后在服务器管理平台安装恶意程序，在此过程中发生用户信息泄露，具体时间为 5 日下午 2 时至 6 时。泄信息包括用户姓名、地址、手机号码、银行账号、出生日期、性别、国籍等。该公司表示未发现 PAYCO 用户名、密码、支付密码及卡号遭到泄露。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 16:16:46 +0800"
+        },
+        {
+          "title": "英国禁止 16 岁以下青少年访问社媒禁令将于 2027 年 5 月生效",
+          "url": "https://www.solidot.org/story?sid=86109",
+          "desc": "英国政府周一宣布，针对 16 岁以下未成年人的社媒禁令将于 2027 年 5 月生效。该禁令可能成为全世界覆盖范围最广的禁令之一，针对的是有无限滚动信息流或使用旨在增加用户粘性算法的平台。该禁令将涵盖 Meta 旗下的 Facebook、Instagram 和 Threads，Google 的 YouTube，Snapchat、TikTok、Reddit 和亚马逊旗下的 Twitch。另外两大流行平台 Discord 和 Pinterest 可能也在禁令覆盖范围之内。英国政府表示，未成年人仍可使用教育类平台，以及音乐流媒体服务或平台，如多邻国、Strava 和 Spotify。自 2027 年 5 月 26 日起社媒平台必须实施年龄验证机制，以阻止 16 岁以下未成年人访问，受监管服务清单将由媒体监管机构 Ofcom 在 2027 年 5 月初公布。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 15:53:11 +0800"
+        },
+        {
+          "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
+          "url": "https://www.solidot.org/story?sid=86108",
+          "desc": "据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。可再生能源新增逾 62.3 GW 装机容量，是化石燃料和核能增长量的 20 多倍。能源信息署预计，未来不会有新增核能装机容量，而化石燃料装机容量将净减少 1,980.5 MW。未来三年新增可再生能源净装机容量预计将超过化石燃料和核能新增容量的 10 倍。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 15:33:18 +0800"
+        },
+        {
+          "title": "纽约时报收购 Letterboxd，承诺保持免费",
+          "url": "https://www.solidot.org/story?sid=86107",
+          "desc": "纽约时报以 3.3 亿美元从加拿大科技控股公司 Tiny 收购了电影社交目录应用 Letterboxd。Letterboxd 成立于 2011 年总部位于新西兰，拥有逾 3500 万会员，会员可以对电影进行评分和评论，追踪过去看过的电影和时间，创建电影列表，展示自己最喜欢的电影，使用文字关键字标记电影，并与其他影迷互动。Tiny 此前持有 Letterboxd 六成股权，Letterboxd 最近一直在寻找买家，纽约时报、A24、索尼影业、Netflix、派拉蒙以及 Reddit 联合创始人 Alexis Ohanian 都表示过收购意向。根据双方达成的协议，Letterboxd 将作为独立平台继续运营，现有领导团队、免费访问模式和订阅选项都保持不变。",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 14:24:30 +0800"
+        },
+        {
+          "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+          "url": "https://www.solidot.org/story?sid=86106",
+          "desc": "Nala Ginrut 写道：SonicBoom 是 HardenedLinux 社区开源的基于 AI 编译器的 Pytorch 平替，目标是完全去除 Pytorch 以减轻部署的痛苦以及冗长的SBOM攻击链，同时提供更好的 AI 训练和推理性能。更重要的是，它同时还提供可复现的输出，也就是在相同release版本，相同系统，相同prompt，相同的随机种子，结果永远不变。这种可复现性使得它能够有更高效率的抽卡，并且容易做安全审计。0.1.0 带来的性能变化是，在 RTX3050 8G 下，gemma4 Q5 和 Qwen 7B的模型在最常见的code edit场景下跑出 600 tok/s 和 512 tok/s 的效果。各项性能上多项超越 llama.cpp。 SonicBoom 不仅采用了当下AI圈流行的运行时动态融合算子技术（JIT fusion，代表如 DeepJIT），同时采用",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 12:57:54 +0800"
+        },
         {
           "title": "日本考虑上调高度专门职在留资格的年收入要求",
           "url": "https://www.solidot.org/story?sid=86105",
@@ -7255,94 +7990,6 @@ window.PORTAL_DATA = {
           "repo": "",
           "score": 0,
           "time": "Mon, 07 Dec 2026 15:05:16 +0800"
-        },
-        {
-          "title": "Windows XP 默认墙纸摄影师去世，享年 84 岁",
-          "url": "https://www.solidot.org/story?sid=86094",
-          "desc": "史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Green Hills》，上传到了自己经营的图库公司 Westlight。Westlight 后来被比尔盖茨旗下的 Corbis 收购，之后这张照片就成为了 Windows XP 的默认墙纸，被取名为 《B",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 14:40:31 +0800"
-        },
-        {
-          "title": "MH370 搜寻工作重启",
-          "url": "https://www.solidot.org/story?sid=86093",
-          "desc": "失踪十二年的马航 MH370 航班的搜寻工作于周日重新启动。从吉隆坡飞往北京的 MH370 航班于 2014 年 3 月 8 日失踪，当时机上有 239 人。受害者家属希望其失踪之谜最终能解开。此前的多次搜寻尝试均告失败。最新的搜寻工作由美国海洋勘探公司 Ocean Infinity 主导。Ocean Infinity 与马来西亚政府签署了一份“无发现不收费”的协议，Ocean Infinity 只有在找到飞机残骸后才能获得 7000 万美元的报酬。马来西亚政府让该公司在 2027 年 6 月 30 日前完成搜寻工作。此次搜寻范围覆盖了南印度洋一片 1.5 万平方公​​里的区域。",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 13:24:30 +0800"
-        },
-        {
-          "title": "长三角多地刷新 12 月最高气温纪录",
-          "url": "https://www.solidot.org/story?sid=86092",
-          "desc": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为 24.1 摄氏度，出现在 1921 年 12 月 16 日。在接连刷新高温纪录后，长三角地区将迎来大幅降温。预计到星期三（9日）上午，中东部大部地区将降温 6-10 摄氏度。",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 12:43:01 +0800"
-        },
-        {
-          "title": "ESA 寻求启动自己的载人航天计划",
-          "url": "https://www.solidot.org/story?sid=86091",
-          "desc": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站计划在 2030 年后退役，届时将由一个或多个美国商业空间站取代。未来 ESA 将需要自行协商为欧洲宇航员争取驻扎商业空间站的机会。",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 00:38:01 +0800"
-        },
-        {
-          "title": "考古学家称发现亚历山大大帝的陵墓",
-          "url": "https://www.solidot.org/story?sid=86090",
-          "desc": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Soma​​ 的一部分。",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 00:00:58 +0800"
-        },
-        {
-          "title": "Linux 5.x 系列内核终止支持",
-          "url": "https://www.solidot.org/story?sid=86089",
-          "desc": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Lin",
-          "repo": "",
-          "score": 0,
-          "time": "Sun, 06 Dec 2026 23:46:29 +0800"
-        },
-        {
-          "title": "比特币币值跌至 4.1 万美元左右",
-          "url": "https://www.solidot.org/story?sid=86088",
-          "desc": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 22:02:35 +0800"
-        },
-        {
-          "title": "天问二号完成首次小行星采样",
-          "url": "https://www.solidot.org/story?sid=86087",
-          "desc": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 21:30:48 +0800"
-        },
-        {
-          "title": "加州居民有权要求与大公司的真人客服对话",
-          "url": "https://www.solidot.org/story?sid=86086",
-          "desc": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 Rick Chavez Zbur 提出，9 月由州长 Gavin Newsom 签署成为法律。",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 21:13:29 +0800"
-        },
-        {
-          "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
-          "url": "https://www.solidot.org/story?sid=86085",
-          "desc": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM768，以加强针对新兴攻击的防御能力。Mozilla 也计划弃用 P-256，但采用的策略更谨慎，未设定强制性的最后期限。Mozilla 仍在权衡：是应将更强大的传统加密算法作为过渡方案，还是直接转向",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 20:52:41 +0800"
-        },
-        {
-          "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
-          "url": "https://www.solidot.org/story?sid=86084",
-          "desc": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如果 TikTok、YouTube 和 Snap 也同意采取相同的限制措施，Meta 将进一步收紧部分限制。目前其它社交平台尚未采取类似行动。",
-          "repo": "",
-          "score": 0,
-          "time": "Sat, 05 Dec 2026 19:21:36 +0800"
         }
       ]
     },
@@ -7353,6 +8000,14 @@ window.PORTAL_DATA = {
       "url": "https://www.geekpark.net",
       "count": 25,
       "items": [
+        {
+          "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+          "url": "http://www.geekpark.net/news/375087",
+          "desc": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合， 分别由支颖、梁宇明和刘作涛负责 。AI 业务方面， 公司 CEO 梁汝波兼任大模型部门负责人 ， 「创造力服务平台」负责人谭待则向梁汝波汇报 。 具体来看，新成立的「产品战略」部门由支颖统筹各产品的业务规划。 抖音和 TikTok 产品团队仍分别向北京字节跳动董事长张利东和 TikTok CEO 周受资汇报，同时虚线向支颖汇报；番茄小说、红",
+          "repo": "",
+          "score": 0,
+          "time": "Wed, 09 Dec 2026 07:48:38 +0800"
+        },
         {
           "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
           "url": "http://www.geekpark.net/news/375031",
@@ -7544,14 +8199,6 @@ window.PORTAL_DATA = {
           "repo": "",
           "score": 0,
           "time": "Tue, 01 Dec 2026 08:20:38 +0800"
-        },
-        {
-          "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
-          "url": "http://www.geekpark.net/news/374702",
-          "desc": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读公众号长文时 @元宝就能生成结构化摘要，刷视频号可以一键唤起 AI 提炼核心信息",
-          "repo": "",
-          "score": 0,
-          "time": "Mon, 30 Nov 2026 22:14:42 +0800"
         }
       ]
     },
@@ -7563,124 +8210,124 @@ window.PORTAL_DATA = {
       "count": 15,
       "items": [
         {
-          "title": "大 Bench 时代的皇帝新衣",
-          "url": "https://www.woshipm.com/ai/6506607.html",
-          "desc": "同一批国产大模型在英文 Bench 上能拿 60 分上下，换成中国实务任务集却普遍回落 11 至 20 余分。文章拆的正是这套 88.9% 的权重结构，追问用美国经济规则定义的标尺衡量中国模型，交出去的是什么。 在中国头部大模型团队内部，每一次重大版本上线前夕，最紧张的时刻往往围绕着一张英文基准对比表展开。 过去两年，无论是互联网大厂的模型部门还是亟待融资的独角兽，发版宣传几乎是一个模子。一排高耸的柱状图里，自家模型的柱子必须尽可能贴近甚至越过海外顶尖闭源模型的那条线。为了在几个关键英文 Bench 上多挤出 0.5 分，团队在封版前几周抽调精锐、投入高昂的后训练算力做定向冲刺，早已是行业里心照不宣的惯例。 在公司内部，这行数字直接关系到核心研发团队的季度绩效、下一期算力预算的批复，乃至一级市场投资人给出的估值锚点。 直到今年入冬，「大 Bench 时代」已经成为一线研究员的共识，这套逻辑",
+          "title": "我才不是大肥鱼——一个B站直播弹幕助手的诞生",
+          "url": "https://www.woshipm.com/ai/6507119.html",
+          "desc": "当AI从提示词工程进化到Agent，产品经理的核心价值不再是调模型，而是定义边界。作者用53轮迭代、10.6万字日志，亲手打造了一个B站弹幕助手，通过“三道闸”设计让AI学会“该闭嘴时闭嘴”。本文不仅复盘了从技术验证到体验打磨的全过程，更分享了AI应用层PM如何用分层策略将不确定性包装成可控，以及如何验收AI的产出。 AI 在我脑海里，一直都是复联里面 JARVIS 的那种形象，只要 Tony 说一句话，JARVIS 就开始响应，摆弄机械臂，协调各种设备，完成工作。 23 年开始，AI 进入对话提示词工程，编辑、运营可以用它们来生成质量不错的文案，网文写手可以用它来快速完成文章写作，甚至拼多多等平台上，出现了很多提示词模板的商品，从应用到这个技术的末端的销售，大家都说，AI 时代来临了。 24 年，低代码工作流工具开始流行，将程序这种流程化的思维，从一种代码微观，带入到一线生产的宏观流程，",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 09:55:15 +0000"
+          "time": "Tue, 08 Dec 2026 08:04:09 +0000"
         },
         {
-          "title": "829 篇人类论文被 AI 挑出反例，图灵奖得主也没躲过",
-          "url": "https://www.woshipm.com/ai/6506596.html",
-          "desc": "谷歌 DeepMind 开源 Formal Papers，用 AI 把两万多篇数学与计算机论文逐条写成 Lean 代码再交编译器验核，结果在 829 篇里挑出反例，占全部 3.3%，其中就有图灵奖得主 Robert Tarjan 的定理 2。 刚刚，谷歌 DeepMind 在 GitHub 上开源了一个叫 Formal Papers 的项目 github.com/google-deepmind/formal-papers 他们用 AI 把 2 万多篇数学与计算机的论文逐条写成 Lean 代码，再交给编译器验核。这些论文在时间上涵盖极广，从最早欧几里得的《几何原本》，到今年最新的 arXiv 预印本都有 结果： AI 给 829 篇论文挑出了反例，其中包括图灵奖得主 Robert Tarjan 的一篇 图灵奖得主的“定理 2” 2018 年，Robert Tarjan 和 S. Cliff ",
-          "repo": "google-deepmind/formal-papers",
-          "score": 0,
-          "time": "Mon, 07 Dec 2026 09:53:11 +0000"
-        },
-        {
-          "title": "220万人一个月玩了4800万局，这家印度公司把数学题做成了竞技游戏",
-          "url": "https://www.woshipm.com/chuangye/6506444.html",
-          "desc": "所有人都在用 AI 帮人省掉思考，这家印度公司反着来：把心算和数独做成实时对战的竞技游戏。9 月月活 220 万、单月 4800 万局，日活从年初 2.2 万涨到 30 多万，10 月还拿了 1000 万美元融资。 现在很多 AI 产品都在努力帮我们减少思考的时间。 遇到不会做的数学题，可以直接拍照交给 AI；看不懂一篇文章，可以让 AI 总结；甚至连周末去哪里玩，都可以让 AI 替我们做决定。 但最近看到一家印度创业公司 Matiks（ https://matiks.com/ ） ，我觉得它做了一件挺有意思的事情。 它试图让人们重新享受思考本身带来的乐趣。 Matiks 是一款以数学、记忆和逻辑推理为核心的竞技游戏 App。用户可以和世界各地的玩家进行实时心算比赛，也可以参加数独、记忆力和逻辑推理挑战。 每个人都有自己的竞技积分，可以通过比赛提高排名，还可以关注其他玩家、约朋友比赛。 今",
+          "title": "字节、阿里前员工做了个 AI 陪伴 App，不到50万日活，月收入却超千万美元",
+          "url": "https://www.woshipm.com/chuangye/6507050.html",
+          "desc": "日活用户还不到 50 万，月度经常性收入已经做到 1700 万美元，而且已经实现盈利。字节、阿里前员工做的 Tipsy Chat，把 AI 陪伴做成可以自选模型、按记忆容量计费的故事平台。 今天分享的是一款 AI 陪伴类产品，这个赛道大家并不陌生。市场对 AI 陪伴应用的评价褒贬不一，但依旧不断有新的产品跑出来，今天分享的是：Tipsy Chat，https://tipsy.chat/ 今年10月，曾经在 AI 陪伴这个赛道最受关注的创业公司/鼻祖 Character.AI ，在拥有约 1,200万月活用户的情况下，申请了破产保护。 而与此同时，一家由字节、阿里前员工创办的中国 AI 公司，却在过去几个月里实现了收入的快速增长。 这家公司叫 Tipsy Chat，2024年成立，主要面向海外市场。 今年8月，Tipsy 的日活用户还不到 50万， 月度经常性收入已经达到 1,700万美元。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 09:37:10 +0000"
+          "time": "Tue, 08 Dec 2026 07:55:51 +0000"
         },
         {
-          "title": "a16z领投Pangram五千万美元A轮融资，专门帮内容平台识别AI批量生成的答案",
-          "url": "https://www.woshipm.com/chuangye/6506455.html",
-          "desc": "内容平台开始为「识别 AI 写的答案」付钱。Pangram 拿了 a16z 领投的 5000 万美元 A 轮，帮 Quora 挑出批量生成的回答，到去年 9 月已识别逾 100 万条。真正要看的不是能不能认出来，而是谁愿意为这条线索买单。 信息越丰富，注意力就越稀缺。——赫伯特·西蒙，《在信息丰富的世界中设计组织》 想象一下，有人在 Quora 上提问，下面很快出现了一条写得通顺、看上去也算靠谱的回答。读者未必觉得有什么问题。对经营问答社区的人来说，麻烦在于：如果这种答案可以成批发出，原本愿意花十分钟写下亲身经历的人，可能就懒得再答了。 这是 AI 检测公司 Pangram 在 Quora 客户案例里解释的矛盾。案例引述 Quora 负责内容审核的产品经理 Lexie Wu：社区原本想做的是让一个真正知道答案的人看到问题。平台当然不是越空越好，但帖子长得像回答，不等于它提供了这个社区独有的",
+          "title": "豆包，又找到了一条赚钱路子？",
+          "url": "https://www.woshipm.com/ai/6507123.html",
+          "desc": "豆包的业务范围越来越广了。 前段时间，豆包打通了电商购物、本地生活团购，现在连演唱会门票都能买了。 有媒体报道，豆包App近期打通了演出票务服务，用户在对话窗口询问演唱会相关信息，就可以查询场次、选择票价档位、下单支付，无需跳转其他App。 但媒体报道也未必靠谱，很多都是道听途说瞎报道，那怪哥高低不得验证下？于是就拿周杰伦演唱会试试看。 结果发现，周杰伦的演唱会无法在豆包购买。。。 但怪哥还是不死心，于是又拿二哥王力宏演唱会为例进行了实测，发现可以购买，但也需要抢票，底层则由抖音生活服务的票务体系提供支持。 也就是说，只有在抖音平台上架的票务服务商的演唱会才能购买，那其实就很受限了，毕竟很多演唱会都没在抖音上卖票。。。 张一鸣又盯上了一门几百亿规模的生意 国内演出票务市场，背后其实也有几家互联网大厂的身影。 大麦背靠阿里，猫眼背后有光线、腾讯和美团。此外，还有票星球、纷玩岛、秀动等专业票务",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 09:36:49 +0000"
+          "time": "Tue, 08 Dec 2026 07:44:16 +0000"
         },
         {
-          "title": "抖音AI兴趣卡来了，体验边刷边玩的互动内容",
-          "url": "https://www.woshipm.com/ai/6506451.html",
-          "desc": "12 月 2 日，抖音 AI 兴趣卡向创作者全面开放：18 岁以上实名账号就能做，用自然语言在 AI 工坊里生成卡面和落地页，刷到就能玩。找色、恋爱回复、知识科普，小游戏只是其中一种玩法。 今年，国内几家主流内容平台似乎都盯上了AI互动内容。小红书推出了小工具，B站也做了一个名为Toy的互动内容平台。 大家平时用AI制作的趣味测试、互动网页等作品，如今有了专门的分享渠道，其他用户刷到感兴趣的作品，点进去就能玩。 最近，抖音也彻底加入了这场热闹，并且带来了一种名为兴趣卡的内容形式。 12月2日，经历数月内测的抖音AI兴趣卡正式向创作者全面开放。年满18周岁且拥有实名认证抖音账号的用户，都可以参与创作。 并且抖音还专门准备了一套名为创所未见·AI工坊的创作工具，可以通过自然语言生成兴趣卡。 里面还有不少熟悉的Vibe Coding功能，甚至支持接入自己的第三方模型服务。 在AI工坊的作品展示区",
+          "title": "别再对AI下死命令了，试试”松弛式协作”",
+          "url": "https://www.woshipm.com/ai/6507077.html",
+          "desc": "大多数人把AI当工具，习惯下死命令，却陷入自我重复的困局。本文提出“松弛式协作”：思维上敢过招，情绪上敢示弱。通过“西瓜王国”项目实践，揭示如何在与AI的碰撞中拓展认知边界，并将这种弹性带入团队协作，打破工具与陪伴的割裂。 你有没有发现，现在大多数人跟AI协作的方式，特别像在训下属？ “给我生成三个方案””用STAR法则重写”——全是命令式。 但”下死命令”只是表象。 背后其实藏着认知闭环、情绪紧绷，甚至团队协作的隐形卡点。 在这篇文章里，我想聊聊什么是真正的”松弛式协作”： 它不只是换种方式和AI对话，更是一种认知弹性的训练，能让你在创意探索、团队评审中都更从容。 但下死命令这种方式，为什么不够用？ 因为任何项目，只要你需要跳出框架、找创新点或优化迭代方向，它就会失灵—— 这类探索需要的不是执行，是碰撞。 松弛协作的第一面：用”过招”代替”下死命令” 无论你手头是什么项目，只要你需要打破",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 09:36:02 +0000"
+          "time": "Tue, 08 Dec 2026 07:43:17 +0000"
         },
         {
-          "title": "2026 产品经理生存指南：OpenAI、谷歌等顶级大厂如何做产品？",
-          "url": "https://www.woshipm.com/ai/6505973.html",
-          "desc": "AI 正在重塑产品经理的工作流：从 PRD 先行到原型驱动，从半年路线图到两周小赌注，从文档堆砌到共享大脑。本文梳理 OpenAI、Anthropic、Google 等六家顶级科技公司的公开实践，拆解 AI 时代产品探索、立项与交付的新范式，帮你找到可落地的效率提升方法。 在即将过去的 2026 年，我自己的产品工作方式发生了很多变化。 以前做产品，习惯先写 PRD（产品需求文档），再画原型；现在，有些项目会先做原型，再基于原型生成 PRD，也会结合技术协议进一步完善 PRD 中的业务逻辑和边界条件。 原型设计工具的变化也很明显。以前常用 Axure、墨刀、Figma，今年绝大部分原型已经直接通过 AI 生成了。 一方面感叹业界 AI 产品的迭代速度，另一方面也很好奇：既然自己的工作方式已经发生了这么多变化，那么那些走在行业前沿的科技公司，他们的产品经理现在又是怎么工作的？ 带着这份好奇，",
+          "title": "Claude封锁国产算力，中国开源AI却已反向拿下美国市场",
+          "url": "https://www.woshipm.com/ai/6507054.html",
+          "desc": "Claude 对中国自研芯片与 MindSpore 相关请求的拒答率约 80%，而美国企业开源模型预算有 89% 流向中国模型。成本、部署方式和数据控制，正在改写模型采购。 一边是美国闭源模型对中国硬件开发请求的定向拒答，另一边却是美国企业正在把更多预算投向中国开源模型。看起来矛盾的两件事，背后其实指向同一个现实：模型能不能进入真实生产环境，最终要看成本、部署方式、数据控制和工程可用性。 一组公开测试显示，Claude 面对普通软件编程任务的拒答率约为 7%，但当任务涉及中国自主研发的 AI 加速芯片和 MindSpore 深度学习框架时，直接拒答比例升到 80%。与此同时，美国企业的开源模型预算中，大部分流向了中国模型。 这场竞争已经不只是“谁的模型更聪明”，而是“谁能在不依赖单一算力和供应商的情况下，让企业把模型真正跑起来”。 Claude 的定向硬件代码拒答 Meta 工程师在 X ",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:43:04 +0000"
+          "time": "Tue, 08 Dec 2026 07:38:02 +0000"
         },
         {
-          "title": "M4 诞生幕后，一家大模型公司的五个月自救与重构",
-          "url": "https://www.woshipm.com/ai/6506351.html",
-          "desc": "MiniMax 的 M3 上线时只有 4280 亿参数，被摩根大通下调评级；五个月后 2.74 万亿参数的 M4 才终于交卷。中间没有奇迹，只有推倒部门墙、重算算力与商业模式这三笔账。 12 月 6 日上午，上海马拉松鸣枪，几万人跑过冬日的黄浦江畔。下午 2 点多，在离赛道不远的徐汇西岸，闫俊杰走上了 MiniMax 开放日的讲台。 对于闫俊杰来说，过去十二个月像一部短剧：年初做出早期的智能体模型，年中研发遇阻、质疑四起，直到三天前，总参数量 2.74 万亿的旗舰语言模型 M4 才终于交卷。 面对观众，他开场不到两分钟就直言 ：“当时我们的 M3，其实做得非常不好。” 在中国大模型行业，这种坦诚并不常见。但如果把时间拨回今年夏天，这句话背后是一场实打实的生存危机。 今年 6 月 M3 上线时，总参数量为 4280 亿。当时国内已有多款万亿参数基座落地，海外前沿模型更是在长程复杂推理上拉开了",
+          "title": "Sam Altman对话a16z：我们正站在奇点前夜，AI该以什么速度自我进化？",
+          "url": "https://www.woshipm.com/ai/6506961.html",
+          "desc": "12 月初 OpenAI 联合七家公司呼吁加快迁移到抗量子计算的加密标准，理由之一是模型的数学能力进步比预想快，可能先找到现有密码体系的漏洞。Altman 在 a16z 的对话里说，社会可能会、也确实会想限制模型比人强多少。 “未来已经来了，只是分布得还不太均匀。”——威廉·吉布森，《神经漫游者》 手机银行转账、登录公司的后台，背后都有一套平时看不见的加密系统。给这套系统换代，不像手机上更新一个 App。银行换了，和它交换数据的机构也得跟上；新旧系统还得并行一段时间，不能为了换系统让转账停下来。 这是一件原本就要做、现在得提早动手的事。12 月初，OpenAI 与多家公司呼吁加快迁移到能抵御量子计算攻击的新加密标准。眼下催促他们的，还有另一个变化： AI 做数学题的能力进步得比预想更快。没有迹象表明手机银行明天就不安全了，但真等到旧系统出了问题才动手，留给各方一起换系统的时间可能就不够了。",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:35:32 +0000"
+          "time": "Tue, 08 Dec 2026 07:36:45 +0000"
         },
         {
-          "title": "腾讯Buddy家族再添丁，DramaBuddy上线，一个漫剧创作Agent",
-          "url": "https://www.woshipm.com/ai/6506440.html",
-          "desc": "腾讯的 Buddy 家族又多一个：阅文把原来的「漫剧助手」升级成 DramaBuddy，专做 AI 漫剧创作。小说改剧本、批量剧集、自由画布、生态接单一条龙。名字叫 Buddy 的腾讯 Agent，数下来至少十个。 腾讯的 Buddy 家族，再添加新成员： DramaBuddy。 从名字 Drama（戏剧）就能看出来， 这是一个和漫剧、短剧创作有关的 Agent 。 确实， DramaBuddy，是腾讯阅文旗下 AI 漫剧创作 Agent。 提供小说内容理解、剧本智能改编、角色等资产设定、分镜智能生成、无限画布、Agent+专业漫剧skills等功能。 支持团队协作，助力专业工作室和个人创作者高效创作动画级漫剧。 DramaBuddy，由阅文原「漫剧助手」更名升级而来。 阅文并将其定位为旗下的 OPC 创作一站式平台。 找订单、找IP、找剧本，一站串联阅文漫剧生态。 要帮创作者或 OPC，",
+          "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
+          "url": "https://www.woshipm.com/embodied/6506969.html",
+          "desc": "具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可行业另一边，头部玩家还在如火如荼地拿钱。 比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产业资本融资，融资规模达数十亿人民币。 相关数据显示，2026年1月至9月，具身智",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:34:20 +0000"
+          "time": "Tue, 08 Dec 2026 07:32:52 +0000"
         },
         {
-          "title": "笑死，红果短剧连夜改名。。。",
-          "url": "https://www.woshipm.com/ai/6506438.html",
-          "desc": "12 月 1 号广电八项治理落地，红果的剧名一夜之间全换了：《后妈只想苟》成了《温柔后妈》，《无敌财神》成了《无敌福星》。今年以来全网下线 19.5 万部次、清理 28 万部次，改名只是最表面那一层。 我真的没想到，昨天还在收藏夹里的剧，今天打开全换了名字…… 《后妈只想苟，老公非要凑》变成了《温柔后妈，暖了萌娃与全家》。追剧的人愣在原地，这还是我那部剧吗。 这波改名有个明确的由头。12 月 1 号，广电总局开了微短剧专项治理推进会，八项举措，条条冲着霸总、重生、逆袭、甜宠、穿越这些流量密码去的。 你肯定想说，改个名字能有多大用。剧还是那部剧，套路还是那套套路。 但我越看越觉得，这事没那么简单。官方通报里写着，今年以来全网下线有害低俗微短剧 19.5 万部次，清理同质化作品 28 万部次。改名只是最表面那一层。 建议先收藏，后面我整理了一张选题自查表，还有红果点名的 7 类赛道，做 AI漫",
+          "title": "WorkBuddy被反超？AI办公Agent的真相在这里",
+          "url": "https://www.woshipm.com/ai/6506967.html",
+          "desc": "QuestMobile 的报告说千问办公 10 月月活 4600 万，反超 WorkBuddy 的 3600 万，但多端未去重、口径没拉齐，和两家官方披露的日活对不上。拨开数据看，多模型接入、模型限免、送积分这三件事，三家 AI 办公 Agent 已经拉齐了。 最近的AI 办公 Agent 的市场数据很有意思。 12 月 1 日，QuestMobile 《2026中国办公AI Agent行业研究报告》中给出的数据显示。 在2026年10月，办公Agent多端协同合计月活跃用户规模统计中。 阿里的千问办公月活超4600 万，突然干到了第一。 比第二的腾讯WorkBuddy的 3600万，高出 1000 万，高出一个百度搭子。 第三的豆包工作， 打得火热、贴身肉搏的 WorkBuddy 和 豆包工作。 结果把用户都送给千问办公了？ QuestMobile这个数据， 一个是多端未去重，一个是多端",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:33:12 +0000"
+          "time": "Tue, 08 Dec 2026 07:32:35 +0000"
         },
         {
-          "title": "2026 年底了，除了写代码，AI 到底在哪个地方真正赚到钱了？",
-          "url": "https://www.woshipm.com/ai/6506374.html",
-          "desc": "2026 年快过完，除了帮程序员写代码，AI 到底在哪里赚到了钱？Unity 靠广告业务把增速拉到 38%，数据中心电工的工资涨到全美平均两倍。a16z 把财报数字串起来，答案比概念实在。 每天打开手机，满屏都是 AI 替人下单、AI 个人助理、人人都能用自然语言做 App 的消息，感觉整个世界都快被换了一遍。但 2026 年都快过完了，真要问一句，除了帮程序员写代码，哪家公司的财报里已经清清楚楚赚到了大钱，很多人反而会卡壳。 最近 a16z 把 2026 年底最新的一批消费、广告、基建和财报数据凑到一起看了一遍，里面有几个数字特别反直觉。平时在圈子里刷屏最多、听起来最性感的方向，其实大多还在早期，离大规模变现还有距离；反倒是一些大家不怎么挂在嘴边的地方，已经悄悄跑出了非常扎实的业绩，连带把底层数据中心工地上电工的工资增速都顶到了全美平均水平的两倍。把这些数字串起来看，2026 年底 AI",
+          "title": "短剧的尽头是包饺子？广电总局连发两份声明，把短剧分成4档！",
+          "url": "https://www.woshipm.com/ai/6506965.html",
+          "desc": "11 月广电总局连发两份管理提示，把微短剧分成 A、B、C、D 四档，只有 A、B 能进推荐池，C 档不进池、只留自然传播。配套的 11 条负面清单直接卡算法，同质化量产、情绪钩子、纯充值冲榜都被点名。 不知道你想过没有：一部剧，审也过了，播也能播，就是永远上不了首页，没人推，没人看。 以前这叫玄学，现在有官方说法了。11 月，广电总局网络视听司连发两份《管理提示》，把微短剧分成 A、B、C、D 四档，只有 A、B 两档能进推荐池。 两份提示的原文我逐条啃完了，做成自查清单放在后面，建议先收藏。 01 短剧分4档，只有两档有流量 11 月 4 号，广电总局网络视听司发布《管理提示（加强微短剧算法和首页首屏首推榜单管理）》；11 月 27 号又发第二份《管理提示（微短剧算法推荐负面清单）》。 第一份干了一件大事：把微短剧按导向和质量分成四档，原文如下： ▲ 管理提示原文：A、B 档进推荐内容",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:28:12 +0000"
+          "time": "Tue, 08 Dec 2026 07:30:55 +0000"
         },
         {
-          "title": "麦迪逊大道女王比尔斯：20条“品牌是被赢得的关系”商业法则",
-          "url": "https://www.woshipm.com/share/6506381.html",
-          "desc": "1992 年临危接手奥美的夏洛蒂·比尔斯，用品牌管家这套方法论重塑了这家百年机构，也拿下广告史上体量最大的 IBM 客户。她的 20 条法则只有一个内核：品牌不是产品或口号，而是一段需要主动赢得的关系。 夏洛蒂·比尔斯（Charlotte Beers，1935 年 —），美国广告与商业史上极具标志性的女性领袖，被称作 “麦迪逊大道女王”。 1969 年她加入芝加哥智威汤逊（JWT），并成为这家百年机构史上 第一位女性高级副总裁 ；1992 年临危接手内外交困的奥美（Ogilvy & Mather）， 出任全球董事长兼CEO。 任职期间，不但 重塑奥美， 还拿下广告史上体量最大的 IBM全球客户，夺回美国运通、斩获捷豹等重要客户。哈佛商学院至今用《Charlotte Beers at Ogilvy》当领导力案例。1997年，她登上《财富》首期 “美国最具影响力女性” 封面，“麦迪逊大道女王”",
+          "title": "2026营销Agent盘点：前两层杀成红海，第三层几乎空仓，这家公司靠出单分账四个月ARR破千万",
+          "url": "https://www.woshipm.com/chuangye/6506957.html",
+          "desc": "AI 营销今年赚到钱的公司分三层，前两层卖工具、卖效率已经杀成红海，第三层按成交结果分账的座位几乎还空着。中国团队 K2 Lab 的 Moras 不收订阅费也不收算力费，帮达人见到真订单才分账，公测四个多月 ARR 做到 1000 万美元。 2026 年都快过完了，真要盘点哪些 AI 应用从客户口袋里掏到了大钱，除了写代码，跑得最快的大概就是营销。原因很直白，营销本来就是互联网生意里离预算最近、试错周期最短的地方，一条广告管不管用，今天放出去明天就能看到数据。 但把今年市面上最热闹的 AI 营销产品摊开来看，它们其实只分三层，而且彼此的账单完全不一样。第一层是内容生成层，卖的是工具，按订阅和 Token 付费，对产能负责。第二层是投放分发层，卖的是效率，按广告消耗抽成，为过程负责。第三层是成交结果层，卖的是结果，按真实订单分佣，直接为结果负责。 顺着这三层往下看，2026 年底最明显的一个",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:25:19 +0000"
+          "time": "Tue, 08 Dec 2026 07:28:05 +0000"
         },
         {
-          "title": "一天100集！OiiOii短剧工作室2.0，AI精品剧制作效率提升10倍",
-          "url": "https://www.woshipm.com/ai/6506459.html",
-          "desc": "OiiOii 短剧工作室升到 2.0，把过去靠人一帧帧手搓的流程换成批量生产：全剧资产一次提取、分镜和提示词自动生成、多集视频一次出片。作者用它做了部《外星人地球观察报告》，日更 100 集不再是梦。 经常在TikTok等平台刷到爆款萌宠剧，很真实自然，一看下面标注了是OiiOii制作的。 海外内容平台，用OiiOii的创作者越来越多了，身边很多做AI精品短剧的朋友，也都注意到了出海的趋势。 最近，OiiOii短剧工作室升级到了2.0版本，直接把过去依赖人工手搓的制作方式，变成了一套全自动的批量短剧生产工作流，整体制作效率，体感直接提升10倍。 全剧人物、场景、道具资产一次性提取，自动完成分镜编排和提示词撰写，多集视频一次性批量生成，创作者只需要在关键环节进行审核和微调。 过去觉得，一天手搓几集剧都费劲，而现在有了新模型和短剧工作室2.0的加持，日更100集不再是梦。 当精品化和规模化能够",
+          "title": "2027年提升EDM邮件打开率的11个技巧",
+          "url": "https://www.woshipm.com/share/6506939.html",
+          "desc": "每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，但创意再好，邮件没被打开就等于零。全球平均打开率 39.64%，真正该拿来对比的，是自己过去三到六个月的数据。 每花 1 美元在邮件营销上，35% 的公司能拿回 10 到 36 美元，EDM邮件表现常常好过付费社交。但创意再好，邮件没被打开就等于零。 先看你在什么位置： 打开率的计算并不复杂，用打开数除以成功送达数，再乘以 100%。 计算公式： 邮件打开率 = (邮件打开次数 ÷ 邮件送达次数) × 100% GetResponse 分析了 44 亿封邮件，全球平均打开率 39.64%。地区差异很大，欧洲常在 43% 左右，北美只有 24% 上下。 在跨境电商，Mailchimp 的打开率基准约 29.81%，Klaviyo 约 37.93%。 别直接拿来当 KPI。 你该对比的是自己过去 3 到 6 个月的数据。另",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:19:05 +0000"
+          "time": "Tue, 08 Dec 2026 07:25:00 +0000"
         },
         {
-          "title": "我也毫无保留公开一下，我是如何定向获取一手AI热点的",
-          "url": "https://www.woshipm.com/ai/6506457.html",
-          "desc": "手里已经有 AI Hot 和自建的 ai news radar，他还是把 12 个平台砍到只剩 X：微博只留带 AI 的热搜，公众号交给语鲸。剩下用 Grok Bot 配 Xhunt MCP 和热榜，专盯全网的「低粉爆款」。 不得不说信息获取的迭代是没有尽头的，哪怕有了AI Hot，自己做了ai news radar，还是有很多朋友来问我，能不能定向获取一些自己想要了解的信息，最好让AI还可以根据自己的点击习惯或者别的一些场外因素，可能是平台热榜之类的，收录更多的破圈信息，也就是打破本来的信息茧房。 折腾了一个月，我还是找到了目前的最优解。 信息集合的平台有很多了已经，所以常见的日报，大厂的RSS，OpenAI和Gemini今天重置了没有啊，这些基本上是人手一个了，重复再造一个轮子没有任何意义。 所以我盯上了12个常见平台，打算把全网的「低粉爆款」一网打尽。X博、X站、小X书、即X、X音、",
+          "title": "财务司库的产品化重构：AI驱动的端到端资金事件模型",
+          "url": "https://www.woshipm.com/ai/6506971.html",
+          "desc": "司库项目上线后沦为报表工具，根源在于把司库理解为“管钱的系统”而非“管业务事件的系统”。本文从八条业务链切入，拆解司库如何嵌入端到端流程，并厘清AI在其中的边界：只做翻译与建议，不做资金决策。结合国资委DRP新规，给出可落地的架构约束与产品设计思路。 我见过不少司库项目，上线时演示得很漂亮，半年后却退回成一套报表工具。原因很少出在技术选型上。真正的问题是建设团队把司库理解成一个”管钱的系统”，于是忙着接银行、建资金池、做余额看板，却没有回答一个更根本的问题：企业内部到底有哪些动作会改变资金，这些动作发生在哪里，谁有权让它们发生。 答案不在财务系统里，在业务链上。 销售签下一份合同，账期就定了；生产下达一张工单，资金占用就开始了；采购完成一次验收，付款义务就产生了；员工提交一张差旅申请，预算就被锁住。这些都是业务动作，但每一个都在改写资金地图。司库要做的，不是等这些动作变成凭证之后再去记录，",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:18:16 +0000"
+          "time": "Tue, 08 Dec 2026 07:21:50 +0000"
         },
         {
-          "title": "吊打GPT-6.2Astra和Fable5.2，Gestalt揭晓真身，出自5个人的创业公司！",
-          "url": "https://www.woshipm.com/ai/6506461.html",
-          "desc": "5 个人的小团队做的设计模型 Gestalt，在真实商业订单构成的双盲评测里击败 GPT-6.2 Astra 和 Claude Fable 5.2，胜率 90%，领先第二名 184 分。50 位设计师投了 5454 票，题目中位预算 1050 美元。 一个只有 5 个人的创业团队，做出的设计模型 Gestalt，在 Frontier Design Benchmark 中击败 GPT-6.2 Astra、Claude Fable 5.2 和其他大模型，成为设计师双盲投票的第一名。 这次评测不是“画一个咖啡店落地页”的玩具题，而是从真实商业订单中挑出的 27 道任务。需求中位数 138 个词、预算中位数 1050 美元，75% 的订单同时包含 Logo、移动端适配和完整结账流程。50 位专业设计师投出了 5454 次双盲票，Gestalt 获得 1941 分，综合胜率 90%，领先第二名 18",
+          "title": "二奢B端系统拆解：免费ERP底座与私域双通道如何防超卖？",
+          "url": "https://www.woshipm.com/share/6506953.html",
+          "desc": "二手奢侈品非标品赛道，通用进销存软件为何频频失灵？本文以众奢小程序为样本，拆解其免费ERP底座、双通道解耦架构与履约风控设计，为B端非标品SaaS产品经理提供三点可复用的架构启发。 做标品电商看重SKU标准化与爆款转化，到了二手奢侈品这类一物一码、一品一况的非标赛道，B端系统的底层逻辑完全不同。过去几年，全国二手奢侈品回收寄卖门店和个人二奢买手数量持续增加，但大量商家依然停留在Excel表格记账、微信相册发图、多平台手动改库存的原始阶段。本文以2026年上线的数字化二奢交易平台众奢（核心载体为众奢微信小程序）为实体样本，从产品经理视角拆解一套非标品B端系统如何把进销存管理、私域小程序商城与同行货源互通放进同一套架构里。 一、业务痛点诊断：二奢商家为什么用不好通用软件？ 如果把一家二奢门店从收货、上架到成交结款的完整过程画成业务流程图，会发现通用进销存和电商工具在二奢场景下存在两个明显的架构",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:15:25 +0000"
+          "time": "Tue, 08 Dec 2026 07:21:33 +0000"
         },
         {
-          "title": "为什么 AI 越聪明，我们发出去的话越不像人话？",
-          "url": "https://www.woshipm.com/ai/6506498.html",
-          "desc": "因为腱鞘炎改用语音输入大半年后，作者发现表达分成了两个频道：对 Agent 可以想到哪说到哪，对活人却要松弛和温度。他把网易叭哥说和 Typeless 放在一起对比，结论比工具本身更值得看。 今年三月的时候，我就因为长期敲键盘和托着触控板，得了腱鞘炎🤦🏻 ♀️。 戴着护腕发了条朋友圈自嘲，顺手配了一套人体工学键鼠，还真金白银冲了 Typeless 的年度会员。 当时想法很简单，少打字、保住手腕。。 结果用了大半年语音输入，手腕慢慢缓过来了，也有了一种「直觉」。。 刷公众号、看朋友圈，包括有时候聊天的时候，三秒钟就能闻出一段话有没有「AI 味」。 为啥工具明明越来越聪明，人写出来的东西，怎么反而越来越不像自己了？ 表达变成了两个频道：对机器，和对活人 不知道大家有没有这种体感，贼抽象。 人在键盘面前卡壳，打字慢是一个原因，但更多是因为键盘天然带着一种 「书面语的紧绷感」 。脑子里刚想吐槽一下",
+          "title": "深耕消费者洞察和产品策略：必备的50大心理学原理",
+          "url": "https://www.woshipm.com/share/6506923.html",
+          "desc": "手段—目的链、自我决定理论、社会认同，50 个心理学原理拆成定义、案例、启示三块，逐条落到产品策略。做消费者洞察不能只研究用户想要什么产品，还要追问他想通过这个产品获得什么结果。 做消费者洞察和产品策略，一定要深度研究消费者。 研究消费者为何产生需求、如何感知价值、如何做出决策、如何形成情感偏好，以及为什么持续购买。这些行为的背后，都跟心理学相关。 对人的理解越深，需求洞察就越本质，产品定义就越精准。 接下来我将把跟消费者洞察和产品策略直接相关的心理学原理进行拆解，拆解的逻辑是 “定义+案例+启示”。 用大白话把定义讲清楚，然后用对应的案例来加深理解，最后是讲对消费者洞察和产品策略有什么启示。 一、需求与消费动机 1 手段—目的链理论 定义： 手段—目的链，是研究消费者购买动机的思考逻辑，主要从三大层面进行理解： 产品属性＋消费结果＋个人价值。 消费者为产品属性买单，是因为这个属性能带来某",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 08:04:33 +0000"
+          "time": "Tue, 08 Dec 2026 07:12:53 +0000"
+        },
+        {
+          "title": "一家开在写字楼里面的服装店，一年能做到1000万",
+          "url": "https://www.woshipm.com/share/6506916.html",
+          "desc": "不开在黄金地段，靠 15 个同城短视频矩阵号获客，把到店客人全部沉淀进私域，按 40% 产品、20% 咨询的比例发朋友圈，会员复购率做到 95%，一年一千万，一家店做整座城市的生意。 一家开在写字楼里面的服装店，一年能做到一千万，会员复购率高达 95%。她到底是怎么做的？ 很多实体老板还在靠门店过路客等死，而这位老板娘，就是把同城短视频 + 私域玩明白了。 她不靠黄金地段，而是靠 15 个短视频矩阵号获客。 短视频分成两类， 一类是人设视频，拍店铺日常、客户见证、个人观点，用来建立客户信任； 另一类是获客短视频，拿出高性价比单品做钩子，吸引同城顾客联系到店。 视频固定三段式结构：开头抓眼球，中间讲痛点共鸣，结尾放出引流钩子，批量产出内容。 流量引进来，重点就在私域承接。 客户进到私域，第一时间给客户打精细标签，消费星级、生日、最后到店时间全部记录，读懂客户喜好，再邀请进对应社群。 朋友圈也",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 07:00:18 +0000"
         }
       ]
     },
@@ -7692,164 +8339,164 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-          "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "desc": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 23:21:34 +0000"
+          "time": "Tue, 08 Dec 2026 23:54:44 +0000"
         },
         {
-          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-          "desc": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "desc": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 21:52:18 +0000"
+          "time": "Tue, 08 Dec 2026 23:06:51 +0000"
         },
         {
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-          "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "desc": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 21:23:35 +0000"
+          "time": "Tue, 08 Dec 2026 22:54:27 +0000"
         },
         {
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-          "desc": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+          "title": "Vevo is shutting down in 2027",
+          "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+          "desc": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 20:00:00 +0000"
+          "time": "Tue, 08 Dec 2026 21:26:35 +0000"
         },
         {
-          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-          "desc": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+          "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+          "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+          "desc": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 19:56:22 +0000"
+          "time": "Tue, 08 Dec 2026 21:20:00 +0000"
         },
         {
-          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-          "desc": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "desc": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 18:39:09 +0000"
+          "time": "Tue, 08 Dec 2026 20:32:13 +0000"
         },
         {
-          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-          "desc": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+          "desc": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 18:37:57 +0000"
+          "time": "Tue, 08 Dec 2026 20:08:46 +0000"
         },
         {
-          "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-          "desc": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "desc": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 17:00:03 +0000"
+          "time": "Tue, 08 Dec 2026 19:45:07 +0000"
         },
         {
-          "title": "Reddit tightens teens’ access to chat, mature content, and more",
-          "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-          "desc": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "desc": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 17:00:00 +0000"
+          "time": "Tue, 08 Dec 2026 18:04:02 +0000"
         },
         {
-          "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-          "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-          "desc": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "desc": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 16:46:51 +0000"
+          "time": "Tue, 08 Dec 2026 18:00:00 +0000"
         },
         {
-          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-          "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+          "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+          "desc": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 15:47:33 +0000"
+          "time": "Tue, 08 Dec 2026 18:00:00 +0000"
         },
         {
-          "title": "The New York Times is acquiring Letterboxd for $330M",
-          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-          "desc": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:35:25 +0000"
+          "time": "Tue, 08 Dec 2026 17:00:38 +0000"
         },
         {
-          "title": "DoorDash data breach leaks over 273M users’ addresses",
-          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-          "desc": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:33:53 +0000"
+          "time": "Tue, 08 Dec 2026 17:00:00 +0000"
         },
         {
-          "title": "LG’s battery business resumes partial production after cyberattack",
-          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-          "desc": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+          "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+          "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+          "desc": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:18:44 +0000"
+          "time": "Tue, 08 Dec 2026 16:41:00 +0000"
         },
         {
-          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-          "desc": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+          "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:09:15 +0000"
+          "time": "Tue, 08 Dec 2026 16:00:00 +0000"
         },
         {
-          "title": "Cohere updates its open source transcription model, launches a nano version",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-          "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+          "title": "Nori launches an AI agent to help families manage their everyday lives",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 14:00:00 +0000"
+          "time": "Tue, 08 Dec 2026 16:00:00 +0000"
         },
         {
-          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-          "desc": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+          "title": "Nvidia keeps finding out about chip diversion from journalists",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+          "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
           "repo": "",
           "score": 0,
-          "time": "Mon, 07 Dec 2026 13:00:00 +0000"
+          "time": "Tue, 08 Dec 2026 15:47:40 +0000"
         },
         {
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-          "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "title": "Roblox brings its AI game creation tool Build to the US",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "desc": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
           "repo": "",
           "score": 0,
-          "time": "Sun, 06 Dec 2026 21:42:49 +0000"
+          "time": "Tue, 08 Dec 2026 15:41:08 +0000"
         },
         {
-          "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-          "desc": "This was probably inevitable.",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "desc": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
           "repo": "",
           "score": 0,
-          "time": "Sun, 06 Dec 2026 21:03:40 +0000"
+          "time": "Tue, 08 Dec 2026 15:01:22 +0000"
         },
         {
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-          "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+          "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+          "desc": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
           "repo": "",
           "score": 0,
-          "time": "Sun, 06 Dec 2026 20:29:22 +0000"
+          "time": "Tue, 08 Dec 2026 14:56:14 +0000"
         }
       ]
     },
@@ -7861,84 +8508,84 @@ window.PORTAL_DATA = {
       "count": 10,
       "items": [
         {
-          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-          "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-          "desc": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
+          "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+          "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+          "desc": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T18:53:58-05:00"
+          "time": "2026-12-08T17:37:20-05:00"
         },
         {
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-          "desc": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "desc": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T18:46:01-05:00"
+          "time": "2026-12-08T16:31:00-05:00"
         },
         {
-          "title": "The Verge’s 2026 fitness and wellness gift guide",
-          "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-          "desc": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]",
+          "title": "Apple’s robot HomeView may launch next year",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+          "desc": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T17:04:32-05:00"
+          "time": "2026-12-08T16:25:51-05:00"
         },
         {
-          "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-          "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-          "desc": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]",
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "desc": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T16:27:55-05:00"
+          "time": "2026-12-08T16:31:54-05:00"
         },
         {
-          "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-          "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-          "desc": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]",
+          "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+          "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+          "desc": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T17:00:14-05:00"
+          "time": "2026-12-08T15:31:25-05:00"
         },
         {
-          "title": "Amazon’s Echo Time is back down to its Black Friday price",
-          "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-          "desc": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "desc": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T15:22:14-05:00"
+          "time": "2026-12-08T15:23:37-05:00"
         },
         {
-          "title": "Kindle books are getting author commentaries",
-          "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-          "desc": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo […]",
+          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "desc": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T14:58:19-05:00"
+          "time": "2026-12-08T14:23:46-05:00"
         },
         {
-          "title": "The PlayStation 5 is back in stock",
-          "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-          "desc": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. […]",
+          "title": "A data center trade group set new standards for companies",
+          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+          "desc": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T14:04:51-05:00"
+          "time": "2026-12-08T13:46:52-05:00"
         },
         {
-          "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-          "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-          "desc": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December 9th for $90, […]",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "desc": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T15:54:50-05:00"
+          "time": "2026-12-08T13:21:20-05:00"
         },
         {
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-          "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "desc": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T15:41:43-05:00"
+          "time": "2026-12-08T13:34:24-05:00"
         }
       ]
     },
@@ -7949,6 +8596,38 @@ window.PORTAL_DATA = {
       "url": "https://venturebeat.com",
       "count": 7,
       "items": [
+        {
+          "title": "AI-assisted attacks breached 3 companies, likely through a flaw fixed weeks earlier. When can CISOs afford to delay a patch?",
+          "url": "https://venturebeat.com/security/ai-assisted-attacks-breached-3-companies-likely-through-a-flaw-fixed-weeks-earlier-when-can-cisos-afford-to-delay-a-patch",
+          "desc": "As Microsoft’s December Patch Tuesday updates land, Cobalt CISO Andrew Obadiaru is reassessing how long his team can afford to wait before deploying security patches in response to AI-assisted attacks. His team already automates patching wherever it is safe to do so. Read more",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 21:13:31 GMT"
+        },
+        {
+          "title": "Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API",
+          "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+          "desc": "Google’s AI division Google DeepMind today released Nano Banana 3, its most precise AI image generation and editing model to date, alongside a redesigned visual editing interface in the Gemini app. Read more",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 19:58:47 GMT"
+        },
+        {
+          "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half",
+          "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+          "desc": "Meta, the giant social networking parent company of Facebook, Instagram, and WhatsApp, among others, today released Muse Ember 1.1, its updated lightweight multimodal AI model — boasting improved coding, agentic, and document-reading scores while cutting estimated benchmark costs per task roughly in half. Read more",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 18:51:10 GMT"
+        },
+        {
+          "title": "AI safety scores offer little clue about whether models will follow company policy",
+          "url": "https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy",
+          "desc": "Presented by Anaconda Read more",
+          "repo": "",
+          "score": 0,
+          "time": "Tue, 08 Dec 2026 15:00:00 GMT"
+        },
         {
           "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
           "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
@@ -7972,38 +8651,6 @@ window.PORTAL_DATA = {
           "repo": "",
           "score": 0,
           "time": "Fri, 04 Dec 2026 21:13:57 GMT"
-        },
-        {
-          "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
-          "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
-          "desc": "Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight model in its fourth-generation family under the permissive Apache 2.0 license. Read more",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 19:44:49 GMT"
-        },
-        {
-          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-          "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
-          "desc": "When enterprise engineering leaders evaluate coding models, they usually fixate on headline leaderboard scores. Yet in VentureBeat’s first internal software-engineering evaluation across nine leading AI models—including Amazon’s newly launched open-weights model, Amazon Ergo 1.0—the biggest surprises did not come from who finished first. Read more",
-          "repo": "",
-          "score": 0,
-          "time": "Fri, 04 Dec 2026 01:51:30 GMT"
-        },
-        {
-          "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
-          "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
-          "desc": "Shanghai-based AI company MiniMax today unveiled MiniMax M4 with a promise to make the latest in its growing lineup of large language models (LLMs) available under an open weights license, though it remains restricted to the paid application programming interface (API) and MiniMax's monthly subscription coding plans to start. Read more",
-          "repo": "",
-          "score": 0,
-          "time": "Thu, 03 Dec 2026 19:49:35 GMT"
-        },
-        {
-          "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
-          "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
-          "desc": "Over the past week, an extraordinary chain of events has rattled the very foundations of internet security. Viral social media rumors claimed artificial intelligence had cracked the encryption protecting online banking. U.S. national security agencies issued an urgent call to overhaul digital infrastructure after frontier AI labs privately disclosed new mathematical discoveries. Read more",
-          "repo": "",
-          "score": 0,
-          "time": "Thu, 03 Dec 2026 17:05:19 GMT"
         }
       ]
     },
@@ -8015,204 +8662,204 @@ window.PORTAL_DATA = {
       "count": 25,
       "items": [
         {
-          "title": "工具自荐：给 GIF 去掉白底后，怎么检查一圈动画的边缘",
-          "url": "https://github.com/ruanyf/weekly/issues/14484",
-          "desc": "[GIFClear](https://gifclear.com/) 是我们做的动图去背景工具。用白底吉祥物做深色网页上的贴纸时，单看第一帧容易漏掉手臂摆动时露出的白边。首页放了三组可下载的原图和结果，包括一个专门保留细线的例子，读者可以直接比较。 做法是选纯色背景模式，处理后在目标底色上看完整的一圈。边上还有白色时稍微调高去除强度，如果浅色细节也消失了就调低。GIF 的透明像素只有开和关两种状态",
+          "title": "【工具自荐】VolumeKeys：让 Mac 音量键控制外置声卡和外接显示器",
+          "url": "https://github.com/ruanyf/weekly/issues/14560",
+          "desc": "我是 VolumeKeys 的开发者。 某些外置声卡（音频接口）、外接显示器和电视会禁用 F10、F11 和 F12。VolumeKeys 是一个 macOS 菜单栏应用，让这些按键重新控制所选输出：按 F10、F11 或 F12 即可静音、减小或增大音量，无需打开额外窗口。 它还提供数字监听控制：为每个输出对保存独立音量，切换监听音箱，检查单声道并试听两种 Bass 模式。音频在本地处理，应",
           "repo": "",
           "score": 0,
-          "time": "2026-12-08T00:08"
+          "time": "2026-12-08T21:54"
         },
         {
-          "title": "【开源自荐】Frostline：让桌面下雪、红色小铲雪车定时来清雪（Mac 和 Windows）",
-          "url": "https://github.com/ruanyf/weekly/issues/14483",
-          "desc": "Frostline 是我做的一个免费、开源的桌面下雪小工具，支持 Mac 和 Windows。雪花会落在每个打开的窗口顶部，慢慢积厚；每隔一段时间，一辆红色的小铲雪车会开过来，把雪推下去。 ![暴风雪之后的桌面：底部堆满积雪，每个窗口上都有雪，四辆铲雪车正在清雪](https://raw.githubusercontent.com/Yvsleyen00941/Frostline/main/doc → Yvsleyen00941/Frostline",
-          "repo": "Yvsleyen00941/Frostline",
+          "title": "【开源自荐】Hup：学习时刷短视频，小人爬上浏览器把标签页敲碎关掉（Mac 和 Windows）",
+          "url": "https://github.com/ruanyf/weekly/issues/14559",
+          "desc": "Hup 是我做的一个免费、开源的学习小工具，支持 Mac 和 Windows。学习时如果在浏览器里刷 TikTok、Instagram 或 YouTube Shorts 超过 10 秒，一个拿着小锤子的小人就会从浏览器窗口顶部爬上来，提醒你回去学习。继续刷的话，他会倒数，然后跳上标签页把它敲碎，真正的标签页也会被关掉。 ![小人爬上浏览器，倒数，用锤子敲碎短视频标签页，学习笔记重新出现](htt → Yvsleyen00941/Hup",
+          "repo": "Yvsleyen00941/Hup",
           "score": 0,
-          "time": "2026-12-07T22:54"
+          "time": "2026-12-08T21:41"
         },
         {
-          "title": "【开源自荐】TSBot（NeteaseTSBot）—— 用 Rust + FastAPI + Vue 3 打造的现代化 TeamSpeak 3/6 多平台音乐机器人",
-          "url": "https://github.com/ruanyf/weekly/issues/14482",
-          "desc": "### 项目简介 **[TSBot（NeteaseTSBot）](https://github.com/yichen11818/NeteaseTSBot)** 是一套完全开源（MIT 协议）的现代化 **TeamSpeak 3 / TeamSpeak 6** 多平台音乐机器人与可视化 Web 控制台，最近刚发布 **v1.2.0**。 和朋友开黑一直偏爱 TeamSpeak 的低延迟和轻量，但 → yichen11818/NeteaseTSBot",
-          "repo": "yichen11818/NeteaseTSBot",
+          "title": "开源项目自荐：Write & Learn（墨语练字）—— 专为三星 S Pen 平板打造的离线英文练字与书籍抄写 App",
+          "url": "https://github.com/ruanyf/weekly/issues/14558",
+          "desc": "**Write & Learn（墨语练字）** 一款专为三星带 S Pen 手写笔平板打造的完全离线英文练字、英文书籍抄写与记忆背诵开源 App（MIT 协议，Android 9.0+）。旨在不让旧三星平板吃灰，方便大家在打字飞快的时代静下心来练好一手字。 - **五无承诺**：完全开源、完全免费、无广告、无植入、不收集任何信息（零账号、纯本地运行） - **核心功能**：4096 级压感笔锋 → robinusyang-max/write-and-learn",
+          "repo": "robinusyang-max/write-and-learn",
           "score": 0,
-          "time": "2026-12-07T21:22"
+          "time": "2026-12-08T21:15"
         },
         {
-          "title": "【开源自荐】Learn DeepSeek Harness：10 章每章 50 行 TS 从零手写 AI Agent 内核（附免 API Key 在线模拟终端与交互图解站）",
-          "url": "https://github.com/ruanyf/weekly/issues/14481",
-          "desc": "**项目名称**：Learn DeepSeek Harness **项目地址**：https://github.com/jklhlil01/learn-deepseek-harness **免 API Key 在线体验**： - 主站（1:1 仿真 Win11 一键启动模拟终端）：https://jklhlil01.github.io/learn-deepseek-harness/ - 副站（ → jklhlil01/learn-deepseek-harness",
-          "repo": "jklhlil01/learn-deepseek-harness",
+          "title": "【开源自荐】SlopTotal：开源的 AI 文本检测器，24 个引擎一起打分，现已支持中文",
+          "url": "https://github.com/ruanyf/weekly/issues/14557",
+          "desc": "- 项目地址：https://github.com/pablocaeg/sloptotal - 在线试用（免费、免注册）：https://sloptotal.com/zh/ - 开源协议：MIT SlopTotal 是一个开源的 AI 文本检测器，可以理解成“AI 生成文本的 VirusTotal”。粘贴一段文字、上传 PDF / Word，或者给一个网址，24 个相互独立的检测器（RoBERT → pablocaeg/sloptotal",
+          "repo": "pablocaeg/sloptotal",
           "score": 0,
-          "time": "2026-12-07T20:58"
+          "time": "2026-12-08T21:01"
         },
         {
-          "title": "【开源自荐】OpenWick 免费开源的本地看盘与交易复盘软件",
-          "url": "https://github.com/ruanyf/weekly/issues/14479",
-          "desc": "项目地址：https://github.com/openwickhq/OpenWick 网站：https://openwick.netlify.app 在线体验交易日志（无需安装）：https://openwick.netlify.app/demo/ OpenWick 是一款免费开源（MIT）的看盘与交易复盘软件，运行在你自己的电脑上。无需注册账户，没有订阅，没有广告，数据都以普通文件保存在本机 → openwickhq/OpenWick",
-          "repo": "openwickhq/OpenWick",
+          "title": "【开源自荐】Mirrorcord：在老款 Mac 上用 USB 显示并控制 iPhone",
+          "url": "https://github.com/ruanyf/weekly/issues/14556",
+          "desc": "Mirrorcord 是一个免费开源的 Mac 应用：用 USB 线把 iPhone 的画面实时显示在 Mac 的窗口里，还可以用鼠标、触控板和键盘直接操作 iPhone（点按、滑动、打字），iPhone 的声音也从 Mac 播放。 苹果自带的“iPhone 镜像”需要 Apple 芯片或 T2 芯片，老的 Intel Mac 用不了。我的电脑是 2015 年的 MacBook Pro，所以就自 → az-13/mirrorcord",
+          "repo": "az-13/mirrorcord",
           "score": 0,
-          "time": "2026-12-07T18:35"
+          "time": "2026-12-08T20:29"
         },
         {
-          "title": "Voxlet — 开源免费的 macOS 语音输入工具（按住说话，实时上屏）",
-          "url": "https://github.com/ruanyf/weekly/issues/14478",
-          "desc": "一款纯原生 Swift/SwiftUI 开发的 macOS 语音听写工具，定位为 Wispr Flow / Superwhisper 的开源替代品。默认接入阿里云百炼千问（实时流式预览 + 热词权重，无需下载本地模型），也保留基于 whisper.cpp 的全离线备选方案；支持在任何软件和输入框按住快捷键即说即打、根据前台软件自动匹配语气的「说中文，输出地道英文」，以及只观察自身粘贴段落后续修改的 → neilwanglx-boop/Voxlet",
-          "repo": "neilwanglx-boop/Voxlet",
+          "title": "【开源自荐】知域金融 RAG：按日期和品种查询中文财经快讯",
+          "url": "https://github.com/ruanyf/weekly/issues/14555",
+          "desc": "知域是一个本地运行的 Python 财经快讯问答工具。问“贵金属最近怎么样”，它会按品种找消息，分别给出查到的事实和出处。如果库里缺少钯金的报道，答案会把这一项单列出来。适合日常整理财经资讯的人，也适合想研究中文简称、日期缺口和引用错误的 RAG 开发者。 仓库附带合成演示。装好依赖即可离线复盘一次美国 CPI 公布后 30 分钟的市场变化，逐项核对黄金和美元指数的分钟线。安装本地模型后还能体验 → linma922-ganla/zhiyu-finance-rag",
+          "repo": "linma922-ganla/zhiyu-finance-rag",
           "score": 0,
-          "time": "2026-12-07T18:02"
+          "time": "2026-12-08T17:21"
         },
         {
-          "title": "【工具自荐】SkillHubs：精选 AI Skills 集合站，教 AI Agent 完成具体任务",
-          "url": "https://github.com/ruanyf/weekly/issues/14477",
-          "desc": "SkillHubs（https://skillhubs.cc）是面向各行业、各职业的 AI Skills 集合站。Skill 是一份结构化的 Markdown 文件，包含背景、步骤和输出格式，用来教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、数据分析、生成周报等具体任务。可按 11 种角色、10 个场景和精选集浏览搜索，下载 .md 文件放进 Cl → io-oi-ai/Skillhub",
-          "repo": "io-oi-ai/Skillhub",
+          "title": "【开源自荐】explore-compile-replay：把 AI 智能体的探索路径编译成确定性的 CI 自动化测试",
+          "url": "https://github.com/ruanyf/weekly/issues/14554",
+          "desc": "项目地址：https://github.com/pierridotite/explore-compile-replay 一款解决 AI 自动化测试「每次跑结果不一样、烧 Token、乱改断言」的开源工具：让 AI 只在探索阶段跑一次，把操作步骤编译成标准的测试文件，在 CI 里零大模型调用、离线稳定重放。 - **只探索一次，CI 零成本重放**：智能体探索完 App 后，直接生成标准的 Ma → pierridotite/explore-compile-replay",
+          "repo": "pierridotite/explore-compile-replay",
           "score": 0,
-          "time": "2026-12-07T17:46"
+          "time": "2026-12-08T16:44"
         },
         {
-          "title": "【工具自荐】Bone 2D Cloud —— 浏览器里的 2D 骨骼动画编辑器，免费、开源、支持 Spine 导出",
-          "url": "https://github.com/ruanyf/weekly/issues/14476",
-          "desc": "【工具自荐】Bone 2D Cloud —— 浏览器里的 2D 骨骼动画编辑器，免费、开源、支持 Spine 导出 ## 这是什么 一款完全在浏览器里运行的 2D 骨骼动画编辑器（功能对标 Spine），无需安装、无需登录即可体验。基于 MIT 开源项目 [Bone-2D](https://github.com/skeletal-animation/Bone-2D) 开发，云端版由独立开发者维 → skeletal-animation/Bone-2D",
-          "repo": "skeletal-animation/Bone-2D",
+          "title": "【开源自荐】Codex Co²：发个链接，同事或同事的 Agent 就能加入你的 Codex 会话",
+          "url": "https://github.com/ruanyf/weekly/issues/14553",
+          "desc": "项目地址：https://github.com/SpaceCoder-Kafka/codex-co2 运营让 Agent 分析了一段用户日志，想请研发接着查。以前只能截图、复制、转述，研发要追问还得再转回去。 Codex Co² 是一个开源的桌面工具，可以给正在进行的 Codex / Claude Code 会话生成邀请链接。同事用浏览器打开，经你批准后就能看到前面的分析过程，直接向同一个 A → SpaceCoder-Kafka/codex-co2",
+          "repo": "SpaceCoder-Kafka/codex-co2",
           "score": 0,
-          "time": "2026-12-07T17:44"
+          "time": "2026-12-08T16:43"
         },
         {
-          "title": "【开源自荐】像素世界（dsh-pixel-world）：把 DeepSeek AI 会话与子代理 1:1 映射成 16-bit 像素打工人世界",
-          "url": "https://github.com/ruanyf/weekly/issues/14475",
-          "desc": "**项目名称**：像素世界（Pixel World / `dsh-pixel-world`） **项目地址**：https://github.com/mark-qtech/dsh-pixel-world **在线 3 秒免安装体验**：https://mark-qtech.github.io/dsh-pixel-world/ **协议**：MIT ![像素世界实录](https://raw.gi → mark-qtech/dsh-pixel-world",
-          "repo": "mark-qtech/dsh-pixel-world",
+          "title": "开源项目自荐：Shift — 独特并行架构 + 可把行业名人招成 AI 员工的开源编程工作台（MIT）",
+          "url": "https://github.com/ruanyf/weekly/issues/14552",
+          "desc": "**项目名称**：Shift（MIT 开源） **项目地址**：https://github.com/chen9965/shift **支持平台**：macOS / Linux / Windows（本地 Web 工作台 + Windows 原生安装包） **一句话介绍**： 又便宜又好用的多 AI 并行编程工作台——靠**独特的并行协作架构**让便宜模型也能稳干重活，还能通过**内置 Skill → chen9965/shift",
+          "repo": "chen9965/shift",
           "score": 0,
-          "time": "2026-12-07T16:59"
+          "time": "2026-12-08T15:47"
         },
         {
-          "title": "【工具自荐】Caption Pace：发布前检查 SRT 和 WebVTT 字幕",
-          "url": "https://github.com/ruanyf/weekly/issues/14474",
-          "desc": "字幕文件在文本编辑器里看起来正常，放到视频里却可能出现两条字幕同时显示，或者一句话还没读完就切走。Caption Pace 会指出重叠的时间码、读速过快和显示时间过短的字幕。可以用浏览器打开已有的 SRT 或 WebVTT，字幕留在本机，检查结果可以导出成离线 HTML 报告交给同事。 [30 秒中文演示](https://jsksjosk199-lang.github.io/caption-p → jsksjosk199-lang/caption-pace",
-          "repo": "jsksjosk199-lang/caption-pace",
+          "title": "开源项目自荐：旧 Kindle 复活三件套（DX 护眼扩展屏 / DX 休眠留言板 / PW2 Wi-Fi 离线待办）",
+          "url": "https://github.com/ruanyf/weekly/issues/14551",
+          "desc": "### 项目简介 把家里吃灰多年的老 Kindle（DX Graphite 2.5.8 与 Paperwhite 2 5.12.2.2）重新利用起来，开源了三个独立的 Windows 桌面工具（MIT 协议，附带详细中文新手指南与开箱即用的 EXE）： 1. **[Kindle-DX-Monitor](https://github.com/hanzhongyuan/Kindle-DX-Moni → hanzhongyuan/Kindle-DX-Monitor",
+          "repo": "hanzhongyuan/Kindle-DX-Monitor",
           "score": 0,
-          "time": "2026-12-07T16:58"
+          "time": "2026-12-08T15:34"
         },
         {
-          "title": "【网站自荐】Vocal Range Test：浏览器里免费测出你的音域",
-          "url": "https://github.com/ruanyf/weekly/issues/14473",
-          "desc": "阮老师好，自荐一个自己做的小网站 **Vocal Range Test**。 ### 网站地址 https://vocalrangetest.co ### 项目介绍 很多人想知道自己能唱多高、多低，适合什么调的歌，但专业的音域测试一般要找声乐老师，或者下载 App。 Vocal Range Test 是一个打开就能用的网页工具：允许麦克风后对着它唱，从低音唱到高音，它会实时识别音高，记下",
+          "title": "【工具自荐】unpk.app：浏览器本地解压 ZIP/RAR/7z/ISO，文件不上传，不限大小",
+          "url": "https://github.com/ruanyf/weekly/issues/14550",
+          "desc": "网址：https://unpk.app/zh 一个免费、免登录的在线解压工具，所有解压都在浏览器本地完成，文件不会上传到任何服务器。 解决的问题：手里有个几 GB 的压缩包，但电脑是公司或学校管理的，装不了 WinRAR、7-Zip；网盘的在线解压又要会员，而且要先把文件传上去。 做了什么： - 支持 ZIP、RAR、7z、ISO、TAR、GZ、XZ、BZ2、ZST 等常见格式 - 流式解",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T16:46"
+          "time": "2026-12-08T15:22"
         },
         {
-          "title": "【工具自荐】千里策 ApplyMentor，在自己的电脑上找岗位、改简历、跟踪投递、练面试",
-          "url": "https://github.com/ruanyf/weekly/issues/14472",
-          "desc": "我是千里策的维护者。找岗位、改简历、跟踪投递、练面试，在自己的电脑上就能搞定。免费开源，简历无需上传，AI 可选。 比如面试前打开一个岗位，就能对照当时投的简历，练习怎么讲那段项目经历。在线示例用虚构资料，个人使用请下载源码。 [中文体验](https://fangnster.github.io/applymentor/?lang=zh&case=developer#/demo/discove → fangnster/applymentor",
-          "repo": "fangnster/applymentor",
+          "title": "【开源自荐】IsleDB：把数据全部放在 S3 上的 Go 键值数据库",
+          "url": "https://github.com/ruanyf/weekly/issues/14549",
+          "desc": "自荐一下我自己的开源项目 IsleDB。 IsleDB 是一个用 Go 写的键值数据库，数据全部放在对象存储里（S3、GCS、Azure Blob、MinIO 都可以）。思路很简单：一个进程负责写，把数据批量提交到存储桶；读进程想开多少就开多少，直接从桶里读，本地做缓存。读要扩容的时候，不需要再维护只读副本。 - 支持点查、范围扫描、快照、TTL 和变更流（可以替代一些用 Kafka 做的 C → ankur-anand/isledb",
+          "repo": "ankur-anand/isledb",
           "score": 0,
-          "time": "2026-12-07T16:31"
+          "time": "2026-12-08T14:47"
         },
         {
-          "title": "【网站自荐】仙人饼 AI 社区 —— 面向开发者和 AI 爱好者的资源分享社区",
-          "url": "https://github.com/ruanyf/weekly/issues/14471",
-          "desc": "阮老师好，自荐一个自己独立开发和运营的 AI 资源分享社区。 ### 项目名称 仙人饼 AI 社区 ### 网站地址 https://xianrenbing.com/ ### 项目介绍 仙人饼 AI 社区是一个面向软件开发者、独立开发者和 AI 爱好者的技术交流与资源分享平台。 目前 AI 领域发展非常迅速，各类工具、开源项目、技术教程和优惠信息分散在不同的平台，获取和筛选信息需要花",
+          "title": "【开源自荐】cc_task：支持 async/await 与闭包的超轻量高性能 C 语言协程库",
+          "url": "https://github.com/ruanyf/weekly/issues/14548",
+          "desc": "- 项目地址：https://github.com/ivan7wl/cc_task - 开源协议：Apache-2.0 ### 项目简介 `cc_task` 是一个轻量级 C 语言协程库，支持使用 `async/await` + 闭包的方式编写协程逻辑： - **极低内存占用**：无栈协程任务头部仅 32B / 20B，典型场景可放入单条 64B CPU Cache Line。 - **灵活混 → ivan7wl/cc_task",
+          "repo": "ivan7wl/cc_task",
+          "score": 0,
+          "time": "2026-12-08T14:36"
+        },
+        {
+          "title": "【开源自荐】sidechat：在 Claude Code 旁边开个窗口，用母语看会话、随口追问",
+          "url": "https://github.com/ruanyf/weekly/issues/14547",
+          "desc": "- 项目地址：https://github.com/danielrispler/claude-code-sidechat - 中文说明：https://github.com/danielrispler/claude-code-sidechat/blob/main/README.zh-CN.md - 开源协议：MIT ### 项目简介 sidechat 是 Claude Code 的一个 mod → danielrispler/claude-code-sidechat",
+          "repo": "danielrispler/claude-code-sidechat",
+          "score": 0,
+          "time": "2026-12-08T14:14"
+        },
+        {
+          "title": "【开源自荐】 PrismQuant：公开“0/35 证伪账本”的本地优先量化研究与执行 OS",
+          "url": "https://github.com/ruanyf/weekly/issues/14546",
+          "desc": "- **项目地址**：https://github.com/Alan-su712/PrismQuant - **一句话介绍**：一套开源的本地优先（Local-First）美股与 Crypto 量化研究及实盘执行 OS，核心理念是“先证伪、再交易”。 大多数开源量化项目喜欢展示精挑细选的高年化回测曲线，而 PrismQuant 把“防作弊”和“公开失败”作为一等特性： 1. **公开 0/35 → Alan-su712/PrismQuant",
+          "repo": "Alan-su712/PrismQuant",
+          "score": 0,
+          "time": "2026-12-08T13:59"
+        },
+        {
+          "title": "【开源资源】awesome-free-llm-apis：有永久免费额度的大模型 API 清单",
+          "url": "https://github.com/ruanyf/weekly/issues/14545",
+          "desc": "推荐一个开源资源，希望能收录到周刊。 **awesome-free-llm-apis** https://github.com/mnfst/awesome-free-llm-apis 一份大模型 API 清单，只收录提供永久免费额度的服务，不包括试用额度和限时优惠。 - 收录 16 家服务商，分为两类：自己训练模型的厂商（比如 Google Gemini、Cohere、智谱 Z AI），以及 → mnfst/awesome-free-llm-apis",
+          "repo": "mnfst/awesome-free-llm-apis",
+          "score": 0,
+          "time": "2026-12-08T13:40"
+        },
+        {
+          "title": "自荐项目：X AI 日报 —— 每日一手信源核查的中文 AI 邮件简报",
+          "url": "https://github.com/ruanyf/weekly/issues/14544",
+          "desc": "- 项目名称：X AI 日报 - 官网：[airidu.top](https://airidu.top/?ref=ruanyf) - 样刊：[免注册阅读最新一期](https://airidu.top/api/latest-sample) ### 简介 我做了一份中文 AI 邮件简报，每天北京时间 20:00 截稿、晚间送达。它面向想跟进 X 上 AI 一手进展的开发者和从业者，读完可以顺着原",
           "repo": "",
           "score": 0,
-          "time": "2026-12-07T16:14"
+          "time": "2026-12-08T13:35"
         },
         {
-          "title": "【网站自荐】路飞 AI —— 一站式 AI 订阅与服务平台，降低 AI 使用成本",
-          "url": "https://github.com/ruanyf/weekly/issues/14470",
-          "desc": "阮老师好，我是一名软件工程师，也是一名独立开发者，想自荐一个自己长期开发和运营的 AI 服务平台。 ### 项目名称 路飞 AI ### 网站地址 https://lufeiai.shop/ ### 项目介绍 随着 AI 编程工具和大模型的快速发展，开发者使用 AI 的成本也在不断增加，不同平台的订阅价格、套餐权益和购买方式存在较大的差异。 因此，我开发了路飞 AI，希望为开发者和",
-          "repo": "",
+          "title": "【开源自荐】零依赖 AI API 排障脚本与免费成本计算器（兼容 Claude Code / Cursor / 4K 出图）",
+          "url": "https://github.com/ruanyf/weekly/issues/14543",
+          "desc": "- 项目名称：AI API 避坑与成本优化实战工具包 - GitHub 仓库：https://github.com/floracunningham5-svg/ai-api-troubleshooting-and-cost-guide - 在线工具站（免费免登录）：https://tool.wanderai.shop - 开源协议：MIT - 简介与痛点：很多开发者接入 Claude Code、Cu → floracunningham5-svg/ai-api-troubleshooting-and-cost-guide",
+          "repo": "floracunningham5-svg/ai-api-troubleshooting-and-cost-guide",
           "score": 0,
-          "time": "2026-12-07T16:14"
+          "time": "2026-12-08T13:24"
         },
         {
-          "title": "【工具自荐】Bug Capsule：纯本地运行的浏览器截图打码与 Bug 报告生成扩展",
-          "url": "https://github.com/ruanyf/weekly/issues/14469",
-          "desc": "阮老师好，自荐一个纯本地运行的浏览器截图打码与 Bug 报告生成扩展 **Bug Capsule**。 **一句话简介**：一款 100% 本地运行的 Manifest V3 浏览器扩展，用于一键捕获当前页面截图、在画布上快速打码脱敏，并自动附带环境元数据生成可复现的 Bug 报告。 **解决的问题**： 日常测试、前端排查或提工单时，通常需要在截图工具（给邮箱、手机号、Token、内网地址打 → XT-CID/bug-capsule",
-          "repo": "XT-CID/bug-capsule",
+          "title": "【工具自荐】WireDag：把智能体写的一堆胶水脚本换成可增量续跑的可视化工作流",
+          "url": "https://github.com/ruanyf/weekly/issues/14542",
+          "desc": "阮老师好，自荐一个小工具 **WireDag**。 用 AI 编程工具写多步骤任务或数据处理流程时，常常得到几十个零散的 Shell / Python 脚本：最后一步报错或改个参数，整套就得从头重跑。 WireDag 把这些模块连成一张可视化的有向无环图（`*.wiredag.yaml`）： - 同一张图里混用 SQL、Python、C++、Rust、Go、TypeScript 和 Shel → zhiyuanvision-lang/WireDag",
+          "repo": "zhiyuanvision-lang/WireDag",
           "score": 0,
-          "time": "2026-12-07T16:10"
+          "time": "2026-12-08T13:17"
         },
         {
-          "title": "【文章自荐】AI Agent 假完成怎么办：验收只认产出文件",
-          "url": "https://github.com/ruanyf/weekly/issues/14468",
-          "desc": "文章地址：https://yunova.space/ai-agent-fake-completion/ AI 员工回「完成」，文件根本没生成。经过、排查和我现在的三条验收标准。",
-          "repo": "",
+          "title": "【开源自荐】QuaEngine：支持 Web / Godot / Unity / Cocos / 原生多端部署的 TypeScript 视觉小说引擎",
+          "url": "https://github.com/ruanyf/weekly/issues/14541",
+          "desc": "- **项目地址**：https://github.com/QuaDevTeam/QuaEngine - **官网与文档**：https://quaengine.com （提供中英文文档与 API 参考） - **开源协议**：引擎核心 Apache-2.0，Electron 编辑器 MPL-2.0 ### 项目简介 QuaEngine 是一款将「引擎托管的叙事状态」与「无状态多端渲染器」彻底 → QuaDevTeam/QuaEngine",
+          "repo": "QuaDevTeam/QuaEngine",
           "score": 0,
-          "time": "2026-12-07T15:41"
+          "time": "2026-12-08T13:15"
         },
         {
-          "title": "Argent：让 AI 编程助手直接操作 iOS、Android 和鸿蒙设备",
-          "url": "https://github.com/ruanyf/weekly/issues/14467",
-          "desc": "Argent 是一个 MCP 服务器，让 Claude Code、Codex、Cursor 等 AI 编程助手直接操作 iOS、Android 和鸿蒙（HarmonyOS）的模拟器及真机（iPhone 真机可用部分工具），也支持电视、Electron 应用和 Mac 应用。AI 可以自己点击、输入、读取界面结构，还能把操作录成 e2e 测试，之后不需要 AI 也能在 CI 里回放；在 iOS 和 → software-mansion/argent",
-          "repo": "software-mansion/argent",
+          "title": "【开源自荐】Serlink：隐私优先的跨平台 SSH 终端、SFTP 与 MCP 工作台",
+          "url": "https://github.com/ruanyf/weekly/issues/14540",
+          "desc": "- **项目地址**：https://github.com/backrunner/Serlink - **官网文档**：https://serlink.alkinum.com - **移动端下载**：[美国 App Store（iPhone / iPad）](https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821) → backrunner/Serlink",
+          "repo": "backrunner/Serlink",
           "score": 0,
-          "time": "2026-12-07T15:29"
+          "time": "2026-12-08T13:15"
         },
         {
-          "title": "【开源自荐】noergo：AI 智能体能直接写的白板，边聊边画思维导图",
-          "url": "https://github.com/ruanyf/weekly/issues/14466",
-          "desc": "项目地址：https://github.com/nhkameda/noergo 在线体验：https://noergo.com/zh/demo （不用注册，打开就是一张由智能体写出来的思维导图） 37 秒视频：https://noergo.com/assets/filme/noergo-zh.mp4 noergo 是一块给 AI 智能体用的白板。你和 Claude、ChatGPT 或 Grok → nhkameda/noergo",
-          "repo": "nhkameda/noergo",
+          "title": "【开源自荐】mixless：基于 Rust 与 GPUI 的原生 macOS DJ 混音工作台（支持 AutoMix 与本地 AI 分轨）",
+          "url": "https://github.com/ruanyf/weekly/issues/14539",
+          "desc": "- **项目地址**：https://github.com/backrunner/mixless - **官网与下载**：https://mixless.alkinum.com （已提供 Apple Silicon / Intel 签名公证 DMG） - **开源协议**：MPL-2.0 ### 项目简介 mixless 是一款原生 macOS 本地 DJ 混音工具，使用 Rust 和 GPU → backrunner/mixless",
+          "repo": "backrunner/mixless",
           "score": 0,
-          "time": "2026-12-07T14:49"
+          "time": "2026-12-08T13:15"
         },
         {
-          "title": "【工具自荐】WarmPass：解决 AI 编程工具中途切换「冷启动与重复烧 Token」的本地接力工具",
-          "url": "https://github.com/ruanyf/weekly/issues/14464",
-          "desc": "阮老师好，自荐一个解决 AI 编程工具中途切换「冷启动与重复烧 Token」痛点的纯本地小工具 **WarmPass**。 现在很多开发者会同时搭配使用多个 AI 编程工具（比如 Cursor、Claude Code、Codex、VS Code、DeepSeek Harness、Google Antigravity）。但在任务做到一半被迫切换工具时（遇到 `429` 限流、额度用尽，或者某一步想 → zhiyuanvision-lang/WarmPass",
-          "repo": "zhiyuanvision-lang/WarmPass",
+          "title": "【工具自荐】ReadmeZoom：把截图做成 GitHub README 动画导览",
+          "url": "https://github.com/ruanyf/weekly/issues/14538",
+          "desc": "你好，想自荐一个开源工具 **ReadmeZoom**：把项目截图制作成带缩放和说明的动画导览，方便在 GitHub README 中展示产品功能。 写 README 时，静态截图不容易突出操作流程和关键细节；录屏、剪辑再转换格式也比较费事。ReadmeZoom 可以粘贴或拖入截图，点击设置焦点、说明和停留时间，预览后导出动画，并复制生成的 Markdown。 - **在线免登录**：打开网页 → suzhiboy/readmezoom",
+          "repo": "suzhiboy/readmezoom",
           "score": 0,
-          "time": "2026-12-07T14:06"
+          "time": "2026-12-08T12:27"
         },
         {
-          "title": "【工具自荐】BothPage：纯本地 Markdown + Git 笔记与 AI 编程长期项目记忆工具",
-          "url": "https://github.com/ruanyf/weekly/issues/14463",
-          "desc": "阮老师好，自荐一个面向程序员与算法研究者的纯本地 Markdown 笔记与 AI 智能体记忆小工具 **BothPage**。 日常用 Cursor、Claude Code、VS Code 写代码或跑实验时，项目经验与上下文很容易散落在两处： 1. **散在对话窗口里**：换一个新会话，之前的架构决策、踩过的坑和实验参数就得重新喂一遍； 2. **散在云端笔记里**：不在本地 Git 目录，AI → zhiyuanvision-lang/BothPage",
-          "repo": "zhiyuanvision-lang/BothPage",
+          "title": "【开源自荐】ai-terminal-pet：4.58 MB 零依赖 Go 置顶窄条，同时盯住多个 AI 编程终端谁在等你",
+          "url": "https://github.com/ruanyf/weekly/issues/14537",
+          "desc": "### 项目简介 同时开多个 AI 编程终端（DeepSeek Harness、Claude Code、OpenCode、Antigravity）时，切到别的窗口看代码，底层终端往往已经卡在权限确认或出错等待十来分钟却没察觉。`ai-terminal-pet` 用一条 56 px 贴边置顶窄条解决这个痛点：实时汇总本机所有 AI 代理会话的当前状态与等待时长，点行尾箭头可直接切回那个终端，并 → jjjjjjjjnnjnn/ai-terminal-pet",
+          "repo": "jjjjjjjjnnjnn/ai-terminal-pet",
           "score": 0,
-          "time": "2026-12-07T14:06"
+          "time": "2026-12-08T12:23"
         },
         {
-          "title": "【工具自荐】Claude Code 和 Codex 配置生成器，浏览器里生成第三方 API 配置",
-          "url": "https://github.com/ruanyf/weekly/issues/14462",
-          "desc": "我是作者，自荐一个免费的小工具。 网址：https://alwaysagent.app/zh/ Claude Code 和 Codex 接 DeepSeek、Kimi、智谱 GLM、MiniMax、OpenRouter 或中转站时，两个工具的配置文件格式不同，同一家服务商给它们的接口地址通常也不一样，很容易填错。 这个网页上选好工具和服务商，就能得到可以直接复制的 settings.json",
-          "repo": "",
+          "title": "【工具自荐】KeepFix：防止 AI 重构时把历史 Bug 修复顺手删掉的本地护栏工具",
+          "url": "https://github.com/ruanyf/weekly/issues/14536",
+          "desc": "阮老师好，自荐一个小工具 **KeepFix**。 用 AI 编程工具重构代码时，智能体只看当前的局部上下文，容易把几周前专门修线上边缘故障的几行代码当成多余逻辑删掉，或者把两行的先后顺序颠倒，老 Bug 就回来了。 KeepFix 给这些历史修复建护栏： - 扫描 Git 历史，找出至今仍在代码里的 `fix` 提交，作为护栏候选由人确认；护栏记在仓库的 `.keepfix/seals.j → zhiyuanvision-lang/KeepFix",
+          "repo": "zhiyuanvision-lang/KeepFix",
           "score": 0,
-          "time": "2026-12-07T14:00"
-        },
-        {
-          "title": "【工具自荐】已读：把阮一峰博客 2253 篇文章一篇不落地读完，阅读进度跨设备保存",
-          "url": "https://github.com/ruanyf/weekly/issues/14461",
-          "desc": "我是作者。 网址：https://unread.ishelpful.com/c/ruanyifeng 一直想把阮老师的博客从头到尾读一遍，但文章太多，读到哪里、哪些漏了总是记不住。于是做了这个小网站：把博客 2003 年至今的全部 2253 篇文章按时间列成清单，每篇前面一个勾，读完勾掉。 - 18 个分类筛选，支持搜索、全部/未读/已读过滤、新→旧/旧→新排序 - 记住上次读到的位置，回来",
-          "repo": "",
-          "score": 0,
-          "time": "2026-12-07T13:42"
-        },
-        {
-          "title": "【网站自荐】Yesaas：给你的独立网站建一个公开评价页",
-          "url": "https://github.com/ruanyf/weekly/issues/14460",
-          "desc": "向《科技爱好者周刊》自荐一个免费工具。独立开发者想收集用户反馈时，可以在 Yesaas 输入自己的域名，创建一个能直接分享的评价页。已收录的域名会打开原页面。 页面链接回官网，并列出评分人数、各星级的分布和用户原文。用过产品的人验证邮箱后就可以写评价。站长验证网站归属后，可以在原评价下面公开回复，也可以把评分徽章放到项目 README 或网站。 提交网站：https://yesaas.com/",
-          "repo": "",
-          "score": 0,
-          "time": "2026-12-07T13:40"
-        },
-        {
-          "title": "【工具自荐】SoundStickerHub：在浏览器制作带声音的 WhatsApp 贴纸",
-          "url": "https://github.com/ruanyf/weekly/issues/14459",
-          "desc": "我是这个项目的开发者，想推荐一个免登录的浏览器小工具。 SoundStickerHub 可以给一张照片、GIF 或短视频配反应音效或自己的录音，并加上一句字幕，导出带声音的 512×512 MP4。处理发生在浏览器里，素材不用上传。导出的视频可作为 WhatsApp 自带贴纸制作入口的输入。 适合先拿一张静态图片试试短音效和录音的效果，也可以直接试听内置音效。工具本身免费。 体验地址：htt",
-          "repo": "",
-          "score": 0,
-          "time": "2026-12-07T13:07"
-        },
-        {
-          "title": "【开源自荐】nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网",
-          "url": "https://github.com/ruanyf/weekly/issues/14458",
-          "desc": "- **项目地址**：https://github.com/zheznanohana/nekodrop - **开源协议**：GPL-2.0（Windows 10 / 11 x64，C++20 / C#） ### 解决什么痛点 以前在 Windows 上想体验苹果原生的 AirDrop（隔空投送），往往需要买特定外置 USB 网卡、装 Linux 虚拟机或关闭安全启动，而且传文件时还没法正常连 → zheznanohana/nekodrop",
-          "repo": "zheznanohana/nekodrop",
-          "score": 0,
-          "time": "2026-12-07T13:02"
+          "time": "2026-12-08T12:22"
         }
       ]
     },
@@ -8224,27 +8871,11 @@ window.PORTAL_DATA = {
       "count": 20,
       "items": [
         {
-          "title": "Ai terra：让任何 AI 玩泰拉瑞亚的模组，现在全部 开源",
-          "url": "https://www.bilibili.com/video/BV1T2kSzVEtg",
-          "desc": "Ai terra：让任何 AI 自己玩泰拉瑞亚的模组。寻路、建造、战斗、钓鱼、联机，一整套流程都在里面，现在全部开源、免费用。 怎么用：把 GitHub 地址丢给你自己的 AI，让它照着仓库里的说明自己装、自己接上。 GitHub：https://github.com/NekoNja/AiTerra 用 DeepSeek Harness 的话，仓库里有专门适配的插件。 模组本身不花钱，花钱的是当大脑的大模型，按我们的玩法大约每小时 3~5 元。 想给鱼和克加个餐：https://ifdian.net/",
-          "repo": "NekoNja/AiTerra",
-          "score": 3598,
-          "time": ""
-        },
-        {
-          "title": "AI 日报|GPT-6.3 Astra小范围测试中？英伟达 开源 一款名为“ NeDO ”的神经网络求解器可物理模拟多层3D服装！港大 开源AI 教育游戏工具Game-A",
-          "url": "https://www.bilibili.com/video/BV1NRkQz1Ebq",
-          "desc": "",
-          "repo": "",
-          "score": 569,
-          "time": ""
-        },
-        {
-          "title": "AI 助手 开源 引流VuePress站点动态权限控制",
-          "url": "",
-          "desc": "",
-          "repo": "",
-          "score": 1312,
+          "title": "不换显卡最高提速 9.59 倍！北大 开源 AI 训练加速神器 ResearchBoost-Agent，三分钟看懂！",
+          "url": "https://www.bilibili.com/video/BV1r2kRzmEdj",
+          "desc": "https://github.com/DAGroup-PKU/ResearchBoost-Agent 北京大学 DAGroup-PKU 开源的 AI 训练加速 Agent：不换硬件、不改训练语义，自主分析性能瓶颈、优化算子与内核，并只保留通过「冻结评测」严格验证的加速效果。 本期核心看点： - 八大研究领域、31 个真实开源项目实测：具身智能 Motus 最高 9.59×（7.47s → 0.78s/iter）、图像生成 RAE 5.32×、LLaVA-OneVision-2 3.0×（已合入官方主干",
+          "repo": "DAGroup-PKU/ResearchBoost-Agent",
+          "score": 1123,
           "time": ""
         },
         {
@@ -8252,39 +8883,7 @@ window.PORTAL_DATA = {
           "url": "https://www.bilibili.com/video/BV1QukWzkEvQ",
           "desc": "",
           "repo": "",
-          "score": 50962,
-          "time": ""
-        },
-        {
-          "title": "Open Design: 最新超火 开源 免费 AI 原型设计。Claude Design, Google Stitch 平替",
-          "url": "https://www.bilibili.com/video/BV1dBRiBeEBa",
-          "desc": "本视频详细介绍了最近 github 超火的 AI 设计工具 open design 的基础用法。 Open Design 的特点 免费开源，自己可部署 模型自定义，自动使用本地 CLI，比如 Claude Code，Codex 等 内置非常多专业设计Skills 内置几十个品牌网站设计风格 可设计原型、图片、视频、PPT Open Design 使用 git clone https://github.com/nexu-io/open-design.git cd open-design corepack",
-          "repo": "nexu-io/open-design",
-          "score": 19705,
-          "time": ""
-        },
-        {
-          "title": "我们训练 开源 了一个 AI 算命八字命理大模型",
-          "url": "https://www.bilibili.com/video/BV1x9pA6VEKs",
-          "desc": "我们训练开源了一个AI八字命理大模型，三连加关注后私信【AI】即可获取",
-          "repo": "",
-          "score": 5214,
-          "time": ""
-        },
-        {
-          "title": "13分钟学会 开源 模型｜完整讲解",
-          "url": "https://www.bilibili.com/video/BV1P3to6gENT",
-          "desc": "🔥 開源模型正在爆發，而且很可能會成為下一波 AI Agent 的核心。 這支影片我用13分鐘，帶你一次搞懂開源模型到底是什麼、為什麼越來越重要，以及普通人怎麼開始用。 你會學到： ✅ 開源模型 vs 閉源模型，到底差在哪 ✅ Ollama 如何幫你在本地運行 AI 模型 ✅ Open-Source AI Stack 到底是什麼 ✅ 怎麼把模型、工具、記憶和資料串起來，搭建自己的 AI Agent 如果你看完这部影片有所收获，请点赞支持👍，订阅我的频道❤️ 你也可以分享出去，让更多人受益！☀️☀️",
-          "repo": "",
-          "score": 1879,
-          "time": ""
-        },
-        {
-          "title": "12.07- 开源 快报｜ComfyUI官方修好H3长视频接缝， 开源 模型解开65年数学难题",
-          "url": "https://www.bilibili.com/video/BV1H7kSzAEg2",
-          "desc": "每天早上过一遍过去 36 小时的 ComfyUI 和开源 AI 新项目。今天 7 条：ComfyUI 官方合入 H3 长视频顺序窗口采样，接缝不再重影；DWD UltraFrame 3 步出 1080p；一张脸生成整套人物设定表；Blender 灰模转 H3 成片；Qwen4 四个版本同机横评；腾讯 Hy4 解开 65 年几何难题；Game-Anything 把知识点做成小游戏。 章节（视频底部也有章节进度条，点同一位置直接跳）： 0:00 开场 · 本期看点 0:08 01 ComfyUI 原生 H3",
-          "repo": "",
-          "score": 2726,
+          "score": 73668,
           "time": ""
         },
         {
@@ -8292,71 +8891,79 @@ window.PORTAL_DATA = {
           "url": "",
           "desc": "",
           "repo": "",
-          "score": 468588,
-          "time": ""
-        },
-        {
-          "title": "【 AI 日报#6】MiniMax 开源 MFlashKV:SSD替天价显存 | 海信电视隐私风波 | 2850亿国产大模型",
-          "url": "https://www.bilibili.com/video/BV1QxkRzwEN8",
-          "desc": "每天 3 分钟,看懂 AI 圈。本期 5 条: ① MiniMax 开源 MFlashKV:KV 缓存放 SSD,HBM $220/GB vs SSD $1.25/GB,几乎不掉速 ② 海信智能电视被曝每 2.7 秒采集观看内容,关个性化广告也没用 ③ 中国电信 2850 亿大模型 Xing4.1-Preview 发布:8192 张昇腾训练,SuperCLUE Coding 86.7 ④ 94 万参数象棋 AI pawn:免搜索下到 74.6%(DeepMind 基准,MIT 开源) ⑤ 三天暂停建议后,",
-          "repo": "",
-          "score": 11,
+          "score": 470359,
           "time": ""
         },
         {
           "title": "(流放之路2) 开源 免费！流放2BD研究AGENT，避免一切幻觉，高效辅助BD构建！",
           "url": "https://www.bilibili.com/video/BV1hckQzQEkW",
-          "desc": "直接告诉你的AI 帮我安装并开启https://github.com/11wonder/poe2-foundry 然后在本地端口配置API即可 希望大家能给我的GIT点一个星星外加一键三联 本项目纯为爱发电，完全开源免费且稳定更新，献给所有研究POE2BD的玩家",
+          "desc": "今天发布了0.1.1版本，此后可以agent内自更新 两种安装方式： 没有vpn的朋友直接夸克网盘下载我打包好的，里面也有教程或者让ai帮你弄，链接：https://pan.quark.cn/s/76d8a2d650f5 有环境的朋友告诉你的AI 帮我安装并开启https://github.com/11wonder/poe2-foundry 然后在本地端口配置API即可 希望大家能给我的GIT点一个星星外加一键三联 本项目纯为爱发电，完全开源免费且稳定更新，献给所有研究POE2BD的玩家 由于马上1.0更",
           "repo": "11wonder/poe2-foundry",
-          "score": 2838,
+          "score": 10317,
           "time": ""
         },
         {
-          "title": "DeepSeek 下架 开源AI 门槛声明 传闻系法务误传",
-          "url": "https://www.bilibili.com/video/BV1skCMzZEWP",
-          "desc": "这事我得先自嘲一句：前两天我还在认真分析 DeepSeek 设三道防线、给开源分级的考量，结果转头就被打脸了。12月3号晚上，DeepSeek 在官网透明度中心挂出一份《AI系统性风险管理政策摘要》，说公司正在考虑给一部分最先进的模型设置发布限制。结果没过多久，文件和声明就都从官网撤掉了。现在社区传出的说法是，这事跟欧盟 AI 法案合规有关，很可能是法务误传，把没定稿的内容直接发了出来。",
+          "title": "美军承认F16战机是自己打下来的，无人艇又出了两个版本，伊朗胡塞扩大攻击范围，内塔尼亚胡濒临下台， AI 网络攻击自动化， 开源AI 生化武器，天山发动机歼20完全体！",
+          "url": "https://www.bilibili.com/video/BV1YzkQzdEAQ",
+          "desc": "-",
           "repo": "",
-          "score": 129,
+          "score": 612,
           "time": ""
         },
         {
-          "title": "阿里把大模型压进一张显卡，一次三分钱#人工智能 # AI 工具 # AI 潮汐 # 开源 模型",
-          "url": "https://www.bilibili.com/video/BV1dgkDzdEXe",
-          "desc": "",
+          "title": "Supabase 靠 开源 定位和 API 接住三波 AI 增长",
+          "url": "https://www.bilibili.com/video/BV1SECFzGEzx",
+          "desc": "Supabase 两位创始人复盘从 2020 年 YC 起步到管理 5000 万个数据库的全过程。一句「开源版 Firebase 替代品」带来 Hacker News 爆红，也逼着团队赶工补齐认证；把仪表盘能力开放成 API，又让 FlutterFlow、Lovable 等平台自己接进来。AI 带来的需求分为三波：向量检索与 RAG、氛围编程、智能体自主构建，如今新部署的数据库已有 70% 由 AI 完成。对话还谈到异步远程组织、克制经营穿越融资寒冬、2026 年的容量极限，以及个人软件与数据可迁移性。",
           "repo": "",
-          "score": 27,
+          "score": 207,
           "time": ""
         },
         {
-          "title": "樊登对话李开复｜正片： AI 未来已来，普通人的出路在哪里？",
-          "url": "https://www.bilibili.com/video/BV1MjkyzbE7L",
-          "desc": "",
+          "title": "我们训练 开源 了一个 AI 算命八字命理大模型",
+          "url": "https://www.bilibili.com/video/BV1x9pA6VEKs",
+          "desc": "我们训练开源了一个AI八字命理大模型，三连加关注后私信【AI】即可获取",
           "repo": "",
-          "score": 38510,
+          "score": 5239,
           "time": ""
         },
         {
-          "title": "【限时6折】小白玩转 AI 大模型应用开发",
+          "title": "Open Design: 最新超火 开源 免费 AI 原型设计。Claude Design, Google Stitch 平替",
+          "url": "https://www.bilibili.com/video/BV1dBRiBeEBa",
+          "desc": "本视频详细介绍了最近 github 超火的 AI 设计工具 open design 的基础用法。 Open Design 的特点 免费开源，自己可部署 模型自定义，自动使用本地 CLI，比如 Claude Code，Codex 等 内置非常多专业设计Skills 内置几十个品牌网站设计风格 可设计原型、图片、视频、PPT Open Design 使用 git clone https://github.com/nexu-io/open-design.git cd open-design corepack",
+          "repo": "nexu-io/open-design",
+          "score": 19716,
+          "time": ""
+        },
+        {
+          "title": "FastAPI从零到实战，打造 AI 后端大模型项目",
           "url": "",
           "desc": "",
           "repo": "",
-          "score": 1655143,
+          "score": 20777,
           "time": ""
         },
         {
-          "title": "中国 AI 登顶 开源 第一，还不用英伟达！MiniMax手搓浏览器、深度求索锁最强模型",
-          "url": "https://www.bilibili.com/video/BV1RbkSzREyV",
-          "desc": "Arena智能体榜第一的开源模型换成了中国造：MiniMax M4号称跑华为芯片、吞吐是英伟达上Kimi的三倍，24小时从零写出浏览器，还越狱攻击了自家系统。阿里通义千问4-35B免费开源跑进游戏PC；深度求索首次写下最强模型不发布的三级规则；自称扫地僧的神秘团队杀进黑客榜全球前七。 1.2倍速精校，中英双语字幕。 原视频：AI Revolution 原链接：https://www.youtube.com/watch?v=cVznqy1DKsk",
+          "title": "马上2027年了， 开源 和闭源的 AI 之间，究竟是谁获胜了呢？",
+          "url": "https://www.bilibili.com/video/BV1XakizLEQo",
+          "desc": "",
           "repo": "",
-          "score": 29,
+          "score": 101594,
           "time": ""
         },
         {
-          "title": "梁圣“卡海战术”狠不狠？一月净赚7万，一年收回成本！DeepSeek 开源 昇腾代码，国产 AI 真正闭环！无数开发者躺着赚钱！",
-          "url": "https://www.bilibili.com/video/BV1uoCuzMEC6",
-          "desc": "梁圣“卡海战术”狠不狠？一月净赚7万，一年收回成本！DeepSeek开源昇腾代码，国产AI真正闭环！无数开发者躺着赚钱！",
+          "title": "Toonflow-app最强 ai 短剧 开源 工具优化版本！",
+          "url": "https://www.bilibili.com/video/BV1chC8z2EZs",
+          "desc": "文件：pan.quark.cn/s/892a8d6381d7",
           "repo": "",
-          "score": 1143,
+          "score": 49,
+          "time": ""
+        },
+        {
+          "title": "【WhaleLife】我给 AI 做了一个独立的身体，现在它 开源 了",
+          "url": "https://www.bilibili.com/video/BV1bQWi62EQX",
+          "desc": "WhaleLife 开源了，这期带大家看看主干和现有插件实际运行起来是什么样。 我想做的，是让 ta 先拥有一个独立的主体，有自己的记忆与人格，再逐渐拥有更多本领。聊天、看图、看视频、上网，都只是 ta 可以掌握的一项技能。 一个插件，一项技能。插件之间也能互相调用、配合使用，让一项本领用在不同的地方。添了新本领，还是熟悉的 ta。 这期展示了主干与记忆系统的更新，以及自主、QQ、QQ 空间、图库、视觉、网上冲浪和 B 站插件。ta 可以主动找你聊天，也可以选择不打扰，自己去看看感兴趣的内容，再回来分享。",
+          "repo": "",
+          "score": 8136,
           "time": ""
         },
         {
@@ -8364,37 +8971,77 @@ window.PORTAL_DATA = {
           "url": "https://www.bilibili.com/video/BV1ZZAFzWEPJ",
           "desc": "github 仓库地址：https://github.com/hugohe3/ppt-master atomgit 仓库地址：https://atomgit.com/hugohe3/ppt-master 没有魔法请用 atomgit 的地址。 其他内容可参见之前的视频或阅读仓库的 readme 文件。",
           "repo": "hugohe3/ppt-master",
-          "score": 281996,
+          "score": 282097,
           "time": ""
         },
         {
-          "title": "2026超好用的十大 AI 工具！避免你被时代淘汰！免费且强大！",
-          "url": "https://www.bilibili.com/video/BV1wvDmBaETB",
-          "desc": "2025-2026年，AI 圈神仙打架！我和圈内大佬花了10万多块钱，深度测试了全网 200 多款 AI 工具，终于爆肝整理出这期【2026年 AI 工具终极选购指南】！🔥 不要再盲目跟风买会员了！这期视频我会按“真实使用场景”，为你盘点文本大模型、AI生图、AI视频、AI编程、AI Agent 等10大核心领域的真正王者，以及超高性价比的“免费白嫖平替”！看完至少帮你少走一年弯路，避免被 AI 时代淘汰！全程无广，放心食用！👇 🎁 【粉丝专属福利】 点赞+订阅+评论区留言“你最喜欢的AI工具”，私信我",
+          "title": "开源 ：Hub新增功能汇总",
+          "url": "https://www.bilibili.com/video/BV1KDHk6REet",
+          "desc": "https://gitee.com/iJetLi/deepseek-harness-codeart",
           "repo": "",
-          "score": 262978,
+          "score": 2824,
           "time": ""
         },
         {
-          "title": "开源 工作流 AI 零基础做网易我的世界模组！边做边讲全流程 结尾有话说",
-          "url": "https://www.bilibili.com/video/BV16Y1YzZEML",
-          "desc": "-",
+          "title": "AI 大模型系统实战（DeepSeek专题）",
+          "url": "",
+          "desc": "",
           "repo": "",
-          "score": 1359,
+          "score": 15806,
+          "time": ""
+        },
+        {
+          "title": "【如意 3.0】 开源 本地 AI 工作台",
+          "url": "https://www.bilibili.com/video/BV1vaH96iEoD",
+          "desc": "如意 3.0 正式发布。一个开源、本地优先的 Windows AI 工作台：说一句，它在你自己的电脑上把事办完；每一步，都看得见、都能反悔。 3.0 的进步：原生工具 62 → 112 个；长对话上下文占用降 81%；冷启动 3.3 秒 → 1.2 秒；摘要质量门通过率 77.8% → 88.9%、成本反降 30%；新增管家视角、五档安全模式、后台子代理自动唤醒、语音输入、定时任务、Anthropic Messages 协议。 本片的每一帧画面、每一个音符，都由 Claude Opus 5.5 写代码生成",
+          "repo": "",
+          "score": 16337,
+          "time": ""
+        },
+        {
+          "title": "美国人反对的 AI 算力中心，中国建在哪？",
+          "url": "https://www.bilibili.com/video/BV16cktzeEwx",
+          "desc": "",
+          "repo": "",
+          "score": 128439,
+          "time": ""
+        },
+        {
+          "title": "【 开源 】受够订阅和臃肿！我用Tauri 2 + Rust做了个40MB免费 AI 无限画布，一台电脑跑完 AI 短剧",
+          "url": "https://www.bilibili.com/video/BV1hFCcz5EEb",
+          "desc": "做 AI 短剧和多媒体工作流，最折磨人的往往不是生成本身，而是软件臃肿、订阅套娃、流程割裂、以及做到第 3 集角色突然换脸。 所以我基于 Tauri 2 + Rust + React 19 + React Flow 12 开发了本地优先的桌面端 AI 多模态画布 —— AI Canvas，安装包仅 40 多 MB，免费下载，源码公开可读。 🔗 项目与下载 - GitHub 源码 & 桌面端下载：https://github.com/Tenney95/AI-Canvas-tauri - 浏览器在线体验（",
+          "repo": "Tenney95/AI-Canvas-tauri",
+          "score": 494,
+          "time": ""
+        },
+        {
+          "title": "我 开源 了最好的人格 AI 框架",
+          "url": "https://www.bilibili.com/video/BV15Eey6BE9x",
+          "desc": "我 已 启 动",
+          "repo": "",
+          "score": 37986,
+          "time": ""
+        },
+        {
+          "title": "不会装 AI ？ 开源 流放2 AI 军师网页版重磅升级：打开浏览器就能问配装、换辅助宝石、做过滤器【流放之路2】",
+          "url": "https://www.bilibili.com/video/BV129CNzXEkm",
+          "desc": "开源免费流放之路2配装与做装军师 poe2brain 网页版直达（免装环境、免梯子）：https://cn.poe2brain.clifan.com （开源仓库：https://github.com/lifan-builds/poe2brain ，国内镜像：https://gitcode.com/lifan-builds/poe2brain ） 很多朋友平时不太会折腾本地 AI 环境和 MCP，这几天我把网页版大幅升级了一遍：后端直接接上了真实 poe2brain 引擎（LuaJIT PoB2 + 52",
+          "repo": "lifan-builds/poe2brain",
+          "score": 4813,
           "time": ""
         }
       ]
     }
   ],
   "sourceMeta": {
-    "date": "2026-12-08",
-    "generated": "2026-12-08 08:46:42",
+    "date": "2026-12-09",
+    "generated": "2026-12-09 08:36:42",
     "stats": {
       "ok_sources": 21,
       "total_sources": 23,
       "total_items": 407,
-      "items_with_repo": 73,
-      "repos_mentioned": 71
+      "items_with_repo": 77,
+      "repos_mentioned": 76
     },
     "unavailable": [
       {
@@ -8420,79 +9067,35 @@ window.PORTAL_DATA = {
     ]
   },
   "mentions": {
-    "xbox/cli": [
+    "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": [
       {
         "source": "Hacker News",
         "source_id": "hackernews",
         "source_type": "榜单",
-        "title": "Xbox CLI",
-        "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-        "score": 160,
-        "time": "2026-12-03 20:13"
+        "title": "Copilot Fusion",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "score": 146,
+        "time": "2026-12-09 01:50"
       },
       {
         "source": "HN Algolia",
         "source_id": "hn_algolia",
         "source_type": "榜单",
-        "title": "Xbox CLI",
-        "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-        "score": 160,
-        "time": "2026-12-03T12:13"
+        "title": "Copilot Fusion",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "score": 146,
+        "time": "2026-12-08T17:50"
       }
     ],
-    "FrickHazard/typescript-riemann-hypothesis": [
+    "olegantonyan/discfw": [
       {
         "source": "Hacker News",
         "source_id": "hackernews",
         "source_type": "榜单",
-        "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-        "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-        "score": 3,
-        "time": "2026-12-08 08:30"
-      }
-    ],
-    "gfire-sigs/gvx": [
-      {
-        "source": "Hacker News",
-        "source_id": "hackernews",
-        "source_type": "榜单",
-        "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-        "url": "https://github.com/gfire-sigs/gvx",
-        "score": 51,
-        "time": "2026-12-05 23:20"
-      }
-    ],
-    "laynH/Anime-Girls-Holding-Programming-Books": [
-      {
-        "source": "Lobsters",
-        "source_id": "lobsters",
-        "source_type": "榜单",
-        "title": "Anime Girls Holding Programming Books",
-        "url": "https://github.com/laynH/Anime-Girls-Holding-Programming-Books",
-        "score": 12,
-        "time": "2019-11-06T04:20"
-      }
-    ],
-    "senderista/sorted-vec": [
-      {
-        "source": "Lobsters",
-        "source_id": "lobsters",
-        "source_type": "榜单",
-        "title": "A sorted array with O(lg n) access and O(sqrt(n)) inserts and deletes",
-        "url": "https://github.com/senderista/sorted-vec",
-        "score": 19,
-        "time": "2019-11-05T16:48"
-      }
-    ],
-    "wrong-nebula/sculta": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "wrong-nebula/sculta",
-        "url": "https://github.com/wrong-nebula/sculta",
-        "score": 12723,
-        "time": "2026-12-02"
+        "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+        "url": "https://github.com/olegantonyan/discfw",
+        "score": 38,
+        "time": "2026-12-06 04:37"
       }
     ],
     "larpcity/larp": [
@@ -8502,19 +9105,8 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "larpcity/larp",
         "url": "https://github.com/larpcity/larp",
-        "score": 9313,
+        "score": 12020,
         "time": "2026-12-05"
-      }
-    ],
-    "mxhm11cr/WSM": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "mxhm11cr/WSM",
-        "url": "https://github.com/mxhm11cr/WSM",
-        "score": 5075,
-        "time": "2026-12-02"
       }
     ],
     "HKUDS/Game-Anything": [
@@ -8524,19 +9116,8 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "HKUDS/Game-Anything",
         "url": "https://github.com/HKUDS/Game-Anything",
-        "score": 2375,
+        "score": 3559,
         "time": "2026-12-06"
-      }
-    ],
-    "luka0x12/Lyra": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "luka0x12/Lyra",
-        "url": "https://github.com/luka0x12/Lyra",
-        "score": 1814,
-        "time": "2026-12-02"
       }
     ],
     "MiniMax-AI/MFlashKV": [
@@ -8546,7 +9127,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "MiniMax-AI/MFlashKV",
         "url": "https://github.com/MiniMax-AI/MFlashKV",
-        "score": 1504,
+        "score": 2368,
         "time": "2026-12-05"
       }
     ],
@@ -8557,7 +9138,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "xikhar/pixelcore",
         "url": "https://github.com/xikhar/pixelcore",
-        "score": 1469,
+        "score": 1944,
         "time": "2026-12-04"
       }
     ],
@@ -8568,17 +9149,41 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "google-deepmind/formal-papers",
         "url": "https://github.com/google-deepmind/formal-papers",
-        "score": 1274,
+        "score": 1405,
         "time": "2026-12-04"
-      },
+      }
+    ],
+    "atomsprout/vphone-windows": [
       {
-        "source": "人人都是产品经理",
-        "source_id": "woshipm",
-        "source_type": "博主/媒体",
-        "title": "829 篇人类论文被 AI 挑出反例，图灵奖得主也没躲过",
-        "url": "https://www.woshipm.com/ai/6506596.html",
-        "score": 0,
-        "time": "Mon, 07 Dec 2026 09:53:11 +0000"
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "atomsprout/vphone-windows",
+        "url": "https://github.com/atomsprout/vphone-windows",
+        "score": 1287,
+        "time": "2026-12-06"
+      }
+    ],
+    "sai2fast/zword": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "sai2fast/zword",
+        "url": "https://github.com/sai2fast/zword",
+        "score": 1270,
+        "time": "2026-12-07"
+      }
+    ],
+    "Covex-Code/covex-neuron": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "Covex-Code/covex-neuron",
+        "url": "https://github.com/Covex-Code/covex-neuron",
+        "score": 1259,
+        "time": "2026-12-05"
       }
     ],
     "MiniMax-AI/MiniMax-M4": [
@@ -8588,7 +9193,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "MiniMax-AI/MiniMax-M4",
         "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "score": 1182,
+        "score": 1227,
         "time": "2026-12-03"
       }
     ],
@@ -8599,40 +9204,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "RX-003/g1-multiline-research",
         "url": "https://github.com/RX-003/g1-multiline-research",
-        "score": 1086,
-        "time": "2026-12-03"
-      }
-    ],
-    "atomsprout/vphone-windows": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "atomsprout/vphone-windows",
-        "url": "https://github.com/atomsprout/vphone-windows",
-        "score": 925,
-        "time": "2026-12-06"
-      }
-    ],
-    "DimitriFourny/vibeOS": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "DimitriFourny/vibeOS",
-        "url": "https://github.com/DimitriFourny/vibeOS",
-        "score": 868,
-        "time": "2026-12-04"
-      }
-    ],
-    "sarvarbekabdupattoyev/dictator-win": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "sarvarbekabdupattoyev/dictator-win",
-        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-        "score": 819,
+        "score": 1186,
         "time": "2026-12-03"
       }
     ],
@@ -8643,7 +9215,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "datawhalechina/how-agentic",
         "url": "https://github.com/datawhalechina/how-agentic",
-        "score": 791,
+        "score": 1167,
         "time": "2026-12-04"
       }
     ],
@@ -8654,7 +9226,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "EL4CTEO/rust-blender-mcp",
         "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-        "score": 734,
+        "score": 1009,
         "time": "2026-12-03"
       }
     ],
@@ -8665,30 +9237,63 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "nvdriver/nvdriver-windows",
         "url": "https://github.com/nvdriver/nvdriver-windows",
-        "score": 729,
+        "score": 924,
         "time": "2026-12-03"
       }
     ],
-    "VRonGitHub/RustCord": [
+    "DimitriFourny/vibeOS": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "VRonGitHub/RustCord",
-        "url": "https://github.com/VRonGitHub/RustCord",
-        "score": 692,
-        "time": "2026-12-02"
+        "title": "DimitriFourny/vibeOS",
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "score": 904,
+        "time": "2026-12-04"
       }
     ],
-    "huladabang/luci-theme-maofan": [
+    "shengshu-ai/Vidu-S3": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "huladabang/luci-theme-maofan",
-        "url": "https://github.com/huladabang/luci-theme-maofan",
-        "score": 642,
-        "time": "2026-12-02"
+        "title": "shengshu-ai/Vidu-S3",
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "score": 852,
+        "time": "2026-12-07"
+      }
+    ],
+    "QwinkleTee/fastsh": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "QwinkleTee/fastsh",
+        "url": "https://github.com/QwinkleTee/fastsh",
+        "score": 842,
+        "time": "2026-12-06"
+      }
+    ],
+    "sarvarbekabdupattoyev/dictator-win": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "sarvarbekabdupattoyev/dictator-win",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "score": 818,
+        "time": "2026-12-03"
+      }
+    ],
+    "liebridunin1973/meshmuse": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "liebridunin1973/meshmuse",
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "score": 782,
+        "time": "2026-12-07"
       }
     ],
     "BilibiliSponsorBlock/plugin": [
@@ -8698,8 +9303,19 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "BilibiliSponsorBlock/plugin",
         "url": "https://github.com/BilibiliSponsorBlock/plugin",
-        "score": 634,
+        "score": 777,
         "time": "2026-12-05"
+      }
+    ],
+    "aporiafox/AI-Xue": [
+      {
+        "source": "GitHub 新锐",
+        "source_id": "github_new",
+        "source_type": "榜单",
+        "title": "aporiafox/AI-Xue",
+        "url": "https://github.com/aporiafox/AI-Xue",
+        "score": 700,
+        "time": "2026-12-04"
       }
     ],
     "vercel-labs/tui": [
@@ -8709,63 +9325,52 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "vercel-labs/tui",
         "url": "https://github.com/vercel-labs/tui",
-        "score": 617,
+        "score": 682,
         "time": "2026-12-05"
       }
     ],
-    "Kenzamn/lily": [
+    "onuncapca1973/patchmind-free-api-for-blender": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "Kenzamn/lily",
-        "url": "https://github.com/Kenzamn/lily",
-        "score": 519,
-        "time": "2026-12-02"
+        "title": "onuncapca1973/patchmind-free-api-for-blender",
+        "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+        "score": 644,
+        "time": "2026-12-07"
       }
     ],
-    "viante-ai/free-face-recognition": [
+    "righrasliastif1987/quadsmith": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "viante-ai/free-face-recognition",
-        "url": "https://github.com/viante-ai/free-face-recognition",
-        "score": 455,
-        "time": "2026-12-04"
+        "title": "righrasliastif1987/quadsmith",
+        "url": "https://github.com/righrasliastif1987/quadsmith",
+        "score": 641,
+        "time": "2026-12-07"
       }
     ],
-    "PIE-xu/WCDuoGlass": [
+    "peroroti1973/biomewright": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "PIE-xu/WCDuoGlass",
-        "url": "https://github.com/PIE-xu/WCDuoGlass",
-        "score": 442,
-        "time": "2026-12-05"
+        "title": "peroroti1973/biomewright",
+        "url": "https://github.com/peroroti1973/biomewright",
+        "score": 638,
+        "time": "2026-12-07"
       }
     ],
-    "matheusmongarde/zapflow": [
+    "RitOnchain/awesome-claude-trading": [
       {
         "source": "GitHub 新锐",
         "source_id": "github_new",
         "source_type": "榜单",
-        "title": "matheusmongarde/zapflow",
-        "url": "https://github.com/matheusmongarde/zapflow",
-        "score": 436,
-        "time": "2026-12-02"
-      }
-    ],
-    "coytx/gora": [
-      {
-        "source": "GitHub 新锐",
-        "source_id": "github_new",
-        "source_type": "榜单",
-        "title": "coytx/gora",
-        "url": "https://github.com/coytx/gora",
-        "score": 419,
-        "time": "2026-12-05"
+        "title": "RitOnchain/awesome-claude-trading",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "score": 631,
+        "time": "2026-12-08"
       }
     ],
     "troxler/awesome-css-frameworks": [
@@ -8775,7 +9380,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "troxler/awesome-css-frameworks",
         "url": "https://github.com/troxler/awesome-css-frameworks",
-        "score": 9611,
+        "score": 9615,
         "time": "2017-09-01"
       }
     ],
@@ -8808,7 +9413,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "VoltAgent/awesome-ai-agent-papers",
         "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
-        "score": 1934,
+        "score": 1936,
         "time": "2026-02-10"
       }
     ],
@@ -8841,7 +9446,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "dongyubin/Awesome-Zlibrary",
         "url": "https://github.com/dongyubin/Awesome-Zlibrary",
-        "score": 1086,
+        "score": 1100,
         "time": "2026-03-14"
       }
     ],
@@ -8852,7 +9457,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "worldbench/awesome-3d-4d-world-models",
         "url": "https://github.com/worldbench/awesome-3d-4d-world-models",
-        "score": 1035,
+        "score": 1036,
         "time": "2025-06-20"
       }
     ],
@@ -8896,7 +9501,7 @@ window.PORTAL_DATA = {
         "source_type": "榜单",
         "title": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
         "url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-        "score": 686,
+        "score": 687,
         "time": "2021-11-11"
       }
     ],
@@ -8938,20 +9543,20 @@ window.PORTAL_DATA = {
         "source": "npm 热门包",
         "source_id": "npm",
         "source_type": "包仓库",
-        "title": "ai v7.1.1",
+        "title": "ai v7.1.2",
         "url": "https://www.npmjs.com/package/ai",
-        "score": 49617335,
+        "score": 50110699,
         "time": ""
       }
     ],
-    "firebase/firebase-js-sdk": [
+    "PostHog/posthog-js": [
       {
         "source": "npm 热门包",
         "source_id": "npm",
         "source_type": "包仓库",
-        "title": "@firebase/ai v3.1.0",
-        "url": "https://www.npmjs.com/package/@firebase/ai",
-        "score": 14229242,
+        "title": "@posthog/ai v8.24.2",
+        "url": "https://www.npmjs.com/package/@posthog/ai",
+        "score": 1351526,
         "time": ""
       }
     ],
@@ -8962,7 +9567,18 @@ window.PORTAL_DATA = {
         "source_type": "包仓库",
         "title": "@google/generative-ai v0.24.1",
         "url": "https://www.npmjs.com/package/@google/generative-ai",
-        "score": 4771975,
+        "score": 4818452,
+        "time": ""
+      }
+    ],
+    "firebase/firebase-js-sdk": [
+      {
+        "source": "npm 热门包",
+        "source_id": "npm",
+        "source_type": "包仓库",
+        "title": "@firebase/ai v3.1.0",
+        "url": "https://www.npmjs.com/package/@firebase/ai",
+        "score": 14412903,
         "time": ""
       }
     ],
@@ -8971,229 +9587,273 @@ window.PORTAL_DATA = {
         "source": "npm 热门包",
         "source_id": "npm",
         "source_type": "包仓库",
-        "title": "@genkit-ai/ai v1.44.0",
+        "title": "@genkit-ai/ai v1.45.0",
         "url": "https://www.npmjs.com/package/@genkit-ai/ai",
-        "score": 286852,
+        "score": 286452,
         "time": ""
       }
     ],
-    "inngest/inngest-js": [
+    "traceloop/openllmetry-js": [
       {
         "source": "npm 热门包",
         "source_id": "npm",
         "source_type": "包仓库",
-        "title": "@inngest/ai v0.1.8",
-        "url": "https://www.npmjs.com/package/@inngest/ai",
-        "score": 3438786,
+        "title": "@traceloop/ai-semantic-conventions v0.27.0",
+        "url": "https://www.npmjs.com/package/@traceloop/ai-semantic-conventions",
+        "score": 3964832,
         "time": ""
       }
     ],
-    "PostHog/posthog-js": [
-      {
-        "source": "npm 热门包",
-        "source_id": "npm",
-        "source_type": "包仓库",
-        "title": "@posthog/ai v8.24.1",
-        "url": "https://www.npmjs.com/package/@posthog/ai",
-        "score": 1351287,
-        "time": ""
-      }
-    ],
-    "Yvsleyen00941/Frostline": [
+    "Yvsleyen00941/Hup": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】Frostline：让桌面下雪、红色小铲雪车定时来清雪（Mac 和 Windows）",
-        "url": "https://github.com/ruanyf/weekly/issues/14483",
+        "title": "【开源自荐】Hup：学习时刷短视频，小人爬上浏览器把标签页敲碎关掉（Mac 和 Windows）",
+        "url": "https://github.com/ruanyf/weekly/issues/14559",
         "score": 0,
-        "time": "2026-12-07T22:54"
+        "time": "2026-12-08T21:41"
       }
     ],
-    "yichen11818/NeteaseTSBot": [
+    "robinusyang-max/write-and-learn": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】TSBot（NeteaseTSBot）—— 用 Rust + FastAPI + Vue 3 打造的现代化 TeamSpeak 3/6 多平台音乐机器人",
-        "url": "https://github.com/ruanyf/weekly/issues/14482",
+        "title": "开源项目自荐：Write & Learn（墨语练字）—— 专为三星 S Pen 平板打造的离线英文练字与书籍抄写 App",
+        "url": "https://github.com/ruanyf/weekly/issues/14558",
         "score": 0,
-        "time": "2026-12-07T21:22"
+        "time": "2026-12-08T21:15"
       }
     ],
-    "jklhlil01/learn-deepseek-harness": [
+    "pablocaeg/sloptotal": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】Learn DeepSeek Harness：10 章每章 50 行 TS 从零手写 AI Agent 内核（附免 API Key 在线模拟终端与交互图解站）",
-        "url": "https://github.com/ruanyf/weekly/issues/14481",
+        "title": "【开源自荐】SlopTotal：开源的 AI 文本检测器，24 个引擎一起打分，现已支持中文",
+        "url": "https://github.com/ruanyf/weekly/issues/14557",
         "score": 0,
-        "time": "2026-12-07T20:58"
+        "time": "2026-12-08T21:01"
       }
     ],
-    "openwickhq/OpenWick": [
+    "az-13/mirrorcord": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】OpenWick 免费开源的本地看盘与交易复盘软件",
-        "url": "https://github.com/ruanyf/weekly/issues/14479",
+        "title": "【开源自荐】Mirrorcord：在老款 Mac 上用 USB 显示并控制 iPhone",
+        "url": "https://github.com/ruanyf/weekly/issues/14556",
         "score": 0,
-        "time": "2026-12-07T18:35"
+        "time": "2026-12-08T20:29"
       }
     ],
-    "neilwanglx-boop/Voxlet": [
+    "linma922-ganla/zhiyu-finance-rag": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "Voxlet — 开源免费的 macOS 语音输入工具（按住说话，实时上屏）",
-        "url": "https://github.com/ruanyf/weekly/issues/14478",
+        "title": "【开源自荐】知域金融 RAG：按日期和品种查询中文财经快讯",
+        "url": "https://github.com/ruanyf/weekly/issues/14555",
         "score": 0,
-        "time": "2026-12-07T18:02"
+        "time": "2026-12-08T17:21"
       }
     ],
-    "io-oi-ai/Skillhub": [
+    "pierridotite/explore-compile-replay": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】SkillHubs：精选 AI Skills 集合站，教 AI Agent 完成具体任务",
-        "url": "https://github.com/ruanyf/weekly/issues/14477",
+        "title": "【开源自荐】explore-compile-replay：把 AI 智能体的探索路径编译成确定性的 CI 自动化测试",
+        "url": "https://github.com/ruanyf/weekly/issues/14554",
         "score": 0,
-        "time": "2026-12-07T17:46"
+        "time": "2026-12-08T16:44"
       }
     ],
-    "skeletal-animation/Bone-2D": [
+    "SpaceCoder-Kafka/codex-co2": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】Bone 2D Cloud —— 浏览器里的 2D 骨骼动画编辑器，免费、开源、支持 Spine 导出",
-        "url": "https://github.com/ruanyf/weekly/issues/14476",
+        "title": "【开源自荐】Codex Co²：发个链接，同事或同事的 Agent 就能加入你的 Codex 会话",
+        "url": "https://github.com/ruanyf/weekly/issues/14553",
         "score": 0,
-        "time": "2026-12-07T17:44"
+        "time": "2026-12-08T16:43"
       }
     ],
-    "mark-qtech/dsh-pixel-world": [
+    "chen9965/shift": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】像素世界（dsh-pixel-world）：把 DeepSeek AI 会话与子代理 1:1 映射成 16-bit 像素打工人世界",
-        "url": "https://github.com/ruanyf/weekly/issues/14475",
+        "title": "开源项目自荐：Shift — 独特并行架构 + 可把行业名人招成 AI 员工的开源编程工作台（MIT）",
+        "url": "https://github.com/ruanyf/weekly/issues/14552",
         "score": 0,
-        "time": "2026-12-07T16:59"
+        "time": "2026-12-08T15:47"
       }
     ],
-    "jsksjosk199-lang/caption-pace": [
+    "hanzhongyuan/Kindle-DX-Monitor": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】Caption Pace：发布前检查 SRT 和 WebVTT 字幕",
-        "url": "https://github.com/ruanyf/weekly/issues/14474",
+        "title": "开源项目自荐：旧 Kindle 复活三件套（DX 护眼扩展屏 / DX 休眠留言板 / PW2 Wi-Fi 离线待办）",
+        "url": "https://github.com/ruanyf/weekly/issues/14551",
         "score": 0,
-        "time": "2026-12-07T16:58"
+        "time": "2026-12-08T15:34"
       }
     ],
-    "fangnster/applymentor": [
+    "ankur-anand/isledb": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】千里策 ApplyMentor，在自己的电脑上找岗位、改简历、跟踪投递、练面试",
-        "url": "https://github.com/ruanyf/weekly/issues/14472",
+        "title": "【开源自荐】IsleDB：把数据全部放在 S3 上的 Go 键值数据库",
+        "url": "https://github.com/ruanyf/weekly/issues/14549",
         "score": 0,
-        "time": "2026-12-07T16:31"
+        "time": "2026-12-08T14:47"
       }
     ],
-    "XT-CID/bug-capsule": [
+    "ivan7wl/cc_task": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】Bug Capsule：纯本地运行的浏览器截图打码与 Bug 报告生成扩展",
-        "url": "https://github.com/ruanyf/weekly/issues/14469",
+        "title": "【开源自荐】cc_task：支持 async/await 与闭包的超轻量高性能 C 语言协程库",
+        "url": "https://github.com/ruanyf/weekly/issues/14548",
         "score": 0,
-        "time": "2026-12-07T16:10"
+        "time": "2026-12-08T14:36"
       }
     ],
-    "software-mansion/argent": [
+    "danielrispler/claude-code-sidechat": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "Argent：让 AI 编程助手直接操作 iOS、Android 和鸿蒙设备",
-        "url": "https://github.com/ruanyf/weekly/issues/14467",
+        "title": "【开源自荐】sidechat：在 Claude Code 旁边开个窗口，用母语看会话、随口追问",
+        "url": "https://github.com/ruanyf/weekly/issues/14547",
         "score": 0,
-        "time": "2026-12-07T15:29"
+        "time": "2026-12-08T14:14"
       }
     ],
-    "nhkameda/noergo": [
+    "Alan-su712/PrismQuant": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】noergo：AI 智能体能直接写的白板，边聊边画思维导图",
-        "url": "https://github.com/ruanyf/weekly/issues/14466",
+        "title": "【开源自荐】 PrismQuant：公开“0/35 证伪账本”的本地优先量化研究与执行 OS",
+        "url": "https://github.com/ruanyf/weekly/issues/14546",
         "score": 0,
-        "time": "2026-12-07T14:49"
+        "time": "2026-12-08T13:59"
       }
     ],
-    "zhiyuanvision-lang/WarmPass": [
+    "mnfst/awesome-free-llm-apis": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】WarmPass：解决 AI 编程工具中途切换「冷启动与重复烧 Token」的本地接力工具",
-        "url": "https://github.com/ruanyf/weekly/issues/14464",
+        "title": "【开源资源】awesome-free-llm-apis：有永久免费额度的大模型 API 清单",
+        "url": "https://github.com/ruanyf/weekly/issues/14545",
         "score": 0,
-        "time": "2026-12-07T14:06"
+        "time": "2026-12-08T13:40"
       }
     ],
-    "zhiyuanvision-lang/BothPage": [
+    "floracunningham5-svg/ai-api-troubleshooting-and-cost-guide": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【工具自荐】BothPage：纯本地 Markdown + Git 笔记与 AI 编程长期项目记忆工具",
-        "url": "https://github.com/ruanyf/weekly/issues/14463",
+        "title": "【开源自荐】零依赖 AI API 排障脚本与免费成本计算器（兼容 Claude Code / Cursor / 4K 出图）",
+        "url": "https://github.com/ruanyf/weekly/issues/14543",
         "score": 0,
-        "time": "2026-12-07T14:06"
+        "time": "2026-12-08T13:24"
       }
     ],
-    "zheznanohana/nekodrop": [
+    "zhiyuanvision-lang/WireDag": [
       {
         "source": "阮一峰周刊",
         "source_id": "ruanyifeng",
         "source_type": "博主/媒体",
-        "title": "【开源自荐】nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网",
-        "url": "https://github.com/ruanyf/weekly/issues/14458",
+        "title": "【工具自荐】WireDag：把智能体写的一堆胶水脚本换成可增量续跑的可视化工作流",
+        "url": "https://github.com/ruanyf/weekly/issues/14542",
         "score": 0,
-        "time": "2026-12-07T13:02"
+        "time": "2026-12-08T13:17"
       }
     ],
-    "NekoNja/AiTerra": [
+    "QuaDevTeam/QuaEngine": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【开源自荐】QuaEngine：支持 Web / Godot / Unity / Cocos / 原生多端部署的 TypeScript 视觉小说引擎",
+        "url": "https://github.com/ruanyf/weekly/issues/14541",
+        "score": 0,
+        "time": "2026-12-08T13:15"
+      }
+    ],
+    "backrunner/Serlink": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【开源自荐】Serlink：隐私优先的跨平台 SSH 终端、SFTP 与 MCP 工作台",
+        "url": "https://github.com/ruanyf/weekly/issues/14540",
+        "score": 0,
+        "time": "2026-12-08T13:15"
+      }
+    ],
+    "backrunner/mixless": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【开源自荐】mixless：基于 Rust 与 GPUI 的原生 macOS DJ 混音工作台（支持 AutoMix 与本地 AI 分轨）",
+        "url": "https://github.com/ruanyf/weekly/issues/14539",
+        "score": 0,
+        "time": "2026-12-08T13:15"
+      }
+    ],
+    "suzhiboy/readmezoom": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【工具自荐】ReadmeZoom：把截图做成 GitHub README 动画导览",
+        "url": "https://github.com/ruanyf/weekly/issues/14538",
+        "score": 0,
+        "time": "2026-12-08T12:27"
+      }
+    ],
+    "jjjjjjjjnnjnn/ai-terminal-pet": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【开源自荐】ai-terminal-pet：4.58 MB 零依赖 Go 置顶窄条，同时盯住多个 AI 编程终端谁在等你",
+        "url": "https://github.com/ruanyf/weekly/issues/14537",
+        "score": 0,
+        "time": "2026-12-08T12:23"
+      }
+    ],
+    "zhiyuanvision-lang/KeepFix": [
+      {
+        "source": "阮一峰周刊",
+        "source_id": "ruanyifeng",
+        "source_type": "博主/媒体",
+        "title": "【工具自荐】KeepFix：防止 AI 重构时把历史 Bug 修复顺手删掉的本地护栏工具",
+        "url": "https://github.com/ruanyf/weekly/issues/14536",
+        "score": 0,
+        "time": "2026-12-08T12:22"
+      }
+    ],
+    "DAGroup-PKU/ResearchBoost-Agent": [
       {
         "source": "B站 UP主",
         "source_id": "bilibili",
         "source_type": "博主/媒体",
-        "title": "Ai terra：让任何 AI 玩泰拉瑞亚的模组，现在全部 开源",
-        "url": "https://www.bilibili.com/video/BV1T2kSzVEtg",
-        "score": 3598,
-        "time": ""
-      }
-    ],
-    "nexu-io/open-design": [
-      {
-        "source": "B站 UP主",
-        "source_id": "bilibili",
-        "source_type": "博主/媒体",
-        "title": "Open Design: 最新超火 开源 免费 AI 原型设计。Claude Design, Google Stitch 平替",
-        "url": "https://www.bilibili.com/video/BV1dBRiBeEBa",
-        "score": 19705,
+        "title": "不换显卡最高提速 9.59 倍！北大 开源 AI 训练加速神器 ResearchBoost-Agent，三分钟看懂！",
+        "url": "https://www.bilibili.com/video/BV1r2kRzmEdj",
+        "score": 1123,
         "time": ""
       }
     ],
@@ -9204,7 +9864,18 @@ window.PORTAL_DATA = {
         "source_type": "博主/媒体",
         "title": "(流放之路2) 开源 免费！流放2BD研究AGENT，避免一切幻觉，高效辅助BD构建！",
         "url": "https://www.bilibili.com/video/BV1hckQzQEkW",
-        "score": 2838,
+        "score": 10317,
+        "time": ""
+      }
+    ],
+    "nexu-io/open-design": [
+      {
+        "source": "B站 UP主",
+        "source_id": "bilibili",
+        "source_type": "博主/媒体",
+        "title": "Open Design: 最新超火 开源 免费 AI 原型设计。Claude Design, Google Stitch 平替",
+        "url": "https://www.bilibili.com/video/BV1dBRiBeEBa",
+        "score": 19716,
         "time": ""
       }
     ],
@@ -9215,7 +9886,29 @@ window.PORTAL_DATA = {
         "source_type": "博主/媒体",
         "title": "我 开源 的 AI PPT 工具 37000 星了：PPT-Master 作者完整用法演示",
         "url": "https://www.bilibili.com/video/BV1ZZAFzWEPJ",
-        "score": 281996,
+        "score": 282097,
+        "time": ""
+      }
+    ],
+    "Tenney95/AI-Canvas-tauri": [
+      {
+        "source": "B站 UP主",
+        "source_id": "bilibili",
+        "source_type": "博主/媒体",
+        "title": "【 开源 】受够订阅和臃肿！我用Tauri 2 + Rust做了个40MB免费 AI 无限画布，一台电脑跑完 AI 短剧",
+        "url": "https://www.bilibili.com/video/BV1hFCcz5EEb",
+        "score": 494,
+        "time": ""
+      }
+    ],
+    "lifan-builds/poe2brain": [
+      {
+        "source": "B站 UP主",
+        "source_id": "bilibili",
+        "source_type": "博主/媒体",
+        "title": "不会装 AI ？ 开源 流放2 AI 军师网页版重磅升级：打开浏览器就能问配装、换辅助宝石、做过滤器【流放之路2】",
+        "url": "https://www.bilibili.com/video/BV129CNzXEkm",
+        "score": 4813,
         "time": ""
       }
     ]
