@@ -120,6 +120,16 @@ section{margin-bottom:26px}
 .bar-row .bv{text-align:right;font-weight:700;color:var(--up)}
 
 /* 商机方案 */
+.estimate-warn{background:#fff8e6;border:1px solid #f0d590;border-left:5px solid #d98a00;
+  border-radius:10px;padding:11px 14px;margin-bottom:12px;font-size:12px;color:#7a4a00;line-height:1.7}
+.estimate-warn b{color:#a35c00}
+html[data-theme="dark"] .estimate-warn{background:#3a2c12;border-color:#785c1c;border-left-color:#d98a00;color:#e8c987}
+html[data-theme="dark"] .estimate-warn b{color:#f0c96a}
+.case-table{border:1px solid var(--border);border-radius:10px;overflow:hidden;font-size:12px}
+.ct-head,.ct-row{display:grid;grid-template-columns:88px 1.4fr 88px 1.6fr;gap:8px;padding:9px 12px}
+.ct-head{background:var(--chip);font-weight:800;color:var(--muted)}
+.ct-row{border-top:1px solid var(--border)}
+.ct-amt{color:var(--primary);font-weight:700}
 .tip{background:linear-gradient(120deg,#fff7ed,#fef3c7);border:1px solid #fcd34d;
   color:#92400e;border-radius:12px;padding:12px 16px;font-size:13px;margin-bottom:16px}
 html[data-theme="dark"] .tip{background:#3a2c12;border-color:#785c1c;color:#fcd34d}
@@ -206,4 +216,6 @@ footer{text-align:center;font-size:11px;color:var(--faint);padding:24px 16px;lin
   .brand h1{font-size:17px}
   nav.tabs a{padding:11px 15px}
   .src-grid{grid-template-columns:1fr}
+  .ct-head{display:none}
+  .ct-row{grid-template-columns:1fr 1fr;gap:4px 10px}
 }
