@@ -35,13 +35,21 @@
       前提：普适、谁都能做、几块钱起步、坚持就有收入，不绑定任何职业。
       基于当日上榜项目暴露的模式推演，按「多久见回头钱」从快到慢排序。
     </div>
+    <div class="estimate-warn">
+      <b>收益与时间均为经验估算，不是承诺：</b>下方门槛、收入、回本时间都是模式推演假设，尚无真实成交案例验证。请先小额试手、亲自跑通；真实记录见「已验证案例」。
+    </div>
     <div class="tip" id="tip"></div>
     <div id="plans"></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>已验证案例</h2><span class="en">Verified Cases</span></div>
+    <div id="verifiedCases"></div>
   </section>
 </main>
 
 <footer>
-  商机方向为模式推演，非投资建议 · 收益因人而异，需亲自验证 · 门槛与回本时间为估算<br>
+  商机方向为模式推演，非投资建议 · 门槛/收入/回本时间均为经验估算、未经真实案例验证，不是收益承诺 · 已验证案例以实际记录为准<br>
   <span id="genTime"></span>
 </footer>
 
@@ -58,6 +66,17 @@
     '。每个方向都写清了「今日信号 → 翻译成机会 → 今天就能做的第一步」，照着做即可。验证状态如实标注，跑通真实案例后才会更新。';
   document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
   GH.renderPlans();
+
+  const cases = D.verifiedCases || [];
+  const cbox = document.getElementById('verifiedCases');
+  if (cases.length) {
+    cbox.innerHTML = '<div class="case-table"><div class="ct-head"><span>日期</span><span>方向</span><span>实际收入</span><span>渠道 / 经过</span></div>' +
+      cases.map(c => '<div class="ct-row"><span>' + GH.esc(c.date || '') + '</span><span>' + GH.esc(c.plan || '') +
+        '</span><span class="ct-amt">' + GH.esc(c.amount || '') + '</span><span>' + GH.esc(c.channel || '') +
+        (c.note ? ' · ' + GH.esc(c.note) : '') + '</span></div>').join('') + '</div>';
+  } else {
+    cbox.innerHTML = '<div class="note">暂无已验证案例。所有门槛 / 收入 / 回本数字均为经验估算，不是承诺，也未经真实成交验证。跑通首单后请把「日期 + 金额 + 渠道 + 经过」填入工作区 verified_cases.json，这里才会显示真实记录——在此之前，把它们当作试手方向而非收益保证。</div>';
+  }
 })();
 </script>
 </body>
