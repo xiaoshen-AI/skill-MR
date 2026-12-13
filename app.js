@@ -319,21 +319,30 @@
     if (!box) return;
     const plans = D.plans.slice().sort((a, b) => a.sort_key - b.sort_key);
     const fastest = Math.min.apply(null, plans.map(p => p.sort_key));
-    box.innerHTML = plans.map((p, i) =>
-      '<div class="plan">' +
+    box.innerHTML = plans.map((p, i) => {
+      const signal = p.signal || p.pattern || '';
+      const translate = p.translate || '';
+      const action = p.action_today || p.first || '';
+      const evidence = p.evidence || '未验证（尚无真实案例）';
+      return '<div class="plan">' +
         '<div class="ph"><div class="pnum">' + (i + 1) + '</div>' +
           '<div class="ptitle">' + esc(p.title) + '</div>' +
           (p.sort_key === fastest ? '<span class="fast">⚡ 最先试手</span>' : '') +
         '</div>' +
-        '<div class="pattern">📌 ' + esc(p.pattern) + '</div>' +
+        '<div class="pflow">' +
+          '<div class="pstep"><span class="ptag sig">① 今日信号</span>' + esc(signal) + '</div>' +
+          (translate ? '<div class="pstep"><span class="ptag tr">② 翻译成机会</span>' + esc(translate) + '</div>' : '') +
+          '<div class="pstep act"><span class="ptag ac">③ 今天就能做</span>' + esc(action) + '</div>' +
+        '</div>' +
         '<div class="pfields">' +
           '<div class="pfield"><div class="lab">💰 门槛</div><div class="val">' + esc(p.threshold) + '</div></div>' +
           '<div class="pfield"><div class="lab">⏱️ 多久见回头钱</div><div class="val">' + esc(p.payback) + '</div></div>' +
-          '<div class="pfield full"><div class="lab">🚀 起步动作</div><div class="val">' + esc(p.first) + '</div></div>' +
           '<div class="pfield full"><div class="lab">📈 收入路径</div><div class="val">' + esc(p.income) + '</div></div>' +
           '<div class="pfield full risk"><div class="lab">⚠️ 风险在哪</div><div class="val">' + esc(p.risk) + '</div></div>' +
+          '<div class="pfield full ev"><div class="lab">✅ 验证状态</div><div class="val">' + esc(evidence) + '</div></div>' +
         '</div>' +
-      '</div>').join('');
+      '</div>';
+    }).join('');
   }
 
   window.GH = {
