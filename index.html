@@ -84,8 +84,11 @@
   const plans = D.plans.slice().sort((a,b)=>a.sort_key-b.sort_key).slice(0,2);
   document.getElementById('oppTeaser').innerHTML =
     plans.map(p=>'<div class="plan" style="margin-bottom:10px"><div class="ph">'+
-      '<div class="ptitle">'+GH.esc(p.title)+'</div><span class="fast">⚡ '+GH.esc(p.payback.split('。')[0])+'</span></div>'+
-      '<div class="pattern">'+GH.esc(p.pattern)+'</div></div>').join('') +
+      '<div class="ptitle">'+GH.esc(p.title)+'</div><span class="fast">⚡ '+GH.esc((p.payback||'').split('。')[0])+'</span></div>'+
+      '<div class="pflow">'+
+        '<div class="pstep"><span class="ptag sig">① 今日信号</span>'+GH.esc(p.signal||p.pattern||'')+'</div>'+
+        '<div class="pstep act"><span class="ptag ac">③ 今天就能做</span>'+GH.esc(p.action_today||p.first||'')+'</div>'+
+      '</div></div>').join('') +
     '<a href="opportunities.html" style="display:inline-block;margin-top:6px;font-weight:700">查看全部 '+D.plans.length+' 个方案 →</a>';
 
   function render(){
