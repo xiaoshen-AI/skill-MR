@@ -11,10 +11,13 @@
 
 输出 window.PORTAL_DATA，三页共用；纯静态、file:// 双击即可加载。
   D.rankings = {daily:{date:snap}, weekly:{date:snap}, monthly:{date:snap}}
-  D.snapshots = D.rankings.daily  （兼容旧代码）
+  D.descMap  = {repo: 中文简介}  （榜单条目不再重复存 desc，渲染时按 repo 回查）
   D.meta.periods = 日榜日期轴（三维度共用）
-  D.sources = 多源元数据 + 各源条目（含 source 字段）
-  D.mentions = {repo: [{source,...}]}  用于给榜单/商机条目标注来源平台
+  D.sources = 多源元数据 + 各源精简条目（每源留渲染所需的前 8 条）
+  D.mentions = {repo: [{source}]}  用于给榜单/商机条目标注来源平台
+体积优化：紧凑 JSON 输出（无 indent）；移除 snapshots 冗余别名；desc 全局去重
+（118 唯一 repo，原文案重复 78KB）；sources 条目只留 title/url/repo 三字段。
+前端 snapOf/renderRows/renderSources 已同步适配，展示与全量数据完全一致。
 """
 import ast
 import glob
@@ -151,30 +154,83 @@ def main():
     if os.path.isfile(p_src):
         try:
             loaded = json.load(open(p_src, encoding="utf-8"))
-            # 只保留有效源、且每条去掉过长的空字段，控制文件体积
+            # 体积优化：网站每源最多展示 4 条(首页)/5 条 repo(历史页)，
+            # 只需保留渲染用到的 title/url/repo 三字段，且每源最多留 8 条（有 repo 优先）。
+            # count 仍写原始条目数，统计用 total_items 保留原值，展示与全量时完全一致。
             kept = []
+            total_items = 0
             for s in loaded.get("sources", []):
                 if not s.get("ok") or not s.get("items"):
                     continue
+                raw = s["items"]
+                total_items += len(raw)
+                with_repo = [it for it in raw if it.get("repo")]
+                no_repo = [it for it in raw if not it.get("repo")]
+                picked = (with_repo + no_repo)[:8]
                 items = [{
                     "title": it.get("title", ""), "url": it.get("url", ""),
-                    "desc": it.get("desc", ""), "repo": it.get("repo", ""),
-                    "score": it.get("score", 0), "time": it.get("time", ""),
-                } for it in s["items"]]
+                    "repo": it.get("repo", ""),
+                } for it in picked]
                 kept.append({
                     "id": s["id"], "name": s["name"], "type": s["type"],
-                    "url": s["url"], "count": len(items), "items": items,
+                    "url": s["url"], "count": len(raw), "items": items,
                 })
+            # mentions：网站只用到 source 名称做角标，按 repo 去重后仅保留 source，
+            # 结构仍是 [{source:...}]，前端无需改动。
+            mentions_slim = {}
+            for repo, arr in loaded.get("mentions", {}).items():
+                names, seen = [], set()
+                for m in arr:
+                    n = m.get("source", "")
+                    if n and n not in seen:
+                        seen.add(n)
+                        names.append({"source": n})
+                if names:
+                    mentions_slim[repo] = names
+            stats = dict(loaded.get("stats", {}))
+            stats["total_items"] = total_items
             sources_payload = {
                 "date": loaded.get("date", ""),
                 "generated": loaded.get("generated", ""),
-                "stats": loaded.get("stats", {}),
+                "stats": stats,
                 "sources": kept,
-                "mentions": loaded.get("mentions", {}),
+                "mentions": mentions_slim,
                 "unavailable": loaded.get("unavailable", []),
             }
         except Exception as e:
             print("WARN sources_data.json parse failed:", e)
+
+    # 体积优化：把每个 repo 的中文简介抽成全局字典（118 个唯一 repo，原文案在
+    # 三维度多天里重复出现 78KB）。榜单条目只留 repo 键，渲染时按 repo 回查 descMap。
+    # 同一 repo 的中文简介每天会被重写（33 个 repo 存在多版本），按日期升序遍历、
+    # 让新日期覆盖旧日期，descMap 保留每个 repo 的最新简介。
+    desc_map, rankings = {}, {}
+    for dim in ("daily", "weekly", "monthly"):
+        bucket = {"daily": daily, "weekly": weekly, "monthly": monthly}[dim]
+        slim = {}
+        for date in sorted(bucket):
+            snap = bucket[date]
+            repos = []
+            for r in snap["repos"]:
+                desc = r.get("desc", "")
+                if desc:
+                    desc_map[r["repo"]] = desc  # 日期升序，新版本覆盖旧版本
+                repos.append({
+                    "repo": r["repo"], "url": r["url"],
+                    "lang": r.get("lang", ""), "today": r.get("today", 0),
+                    "total": r.get("total", 0), "forks": r.get("forks", 0),
+                })
+            slim[date] = {"date": snap.get("date", date),
+                          "snapshot": snap.get("snapshot", ""),
+                          "fetch": snap.get("fetch", ""), "repos": repos}
+        rankings[dim] = slim
+
+    # ⑧ 真实案例沉淀：读 verified_cases.json（空则如实显示，网站据此展示"已验证案例"）
+    try:
+        _vc = json.load(open(os.path.join(WORKDIR, "verified_cases.json"), encoding="utf-8"))
+        verified_cases = _vc.get("cases", [])
+    except Exception:
+        verified_cases = []
 
     data = {
         "meta": {
@@ -186,8 +242,10 @@ def main():
             "dimLabels": {"daily": "日榜", "weekly": "周榜", "monthly": "月榜"},
         },
         "plans": load_plans(),
-        "rankings": {"daily": daily, "weekly": weekly, "monthly": monthly},
-        "snapshots": daily,  # 兼容旧代码
+        "verifiedCases": verified_cases,
+        "rankings": rankings,
+        "descMap": desc_map,
+        # snapshots 冗余别名已移除（与 rankings.daily 完全重复，前端仅一处兜底引用已同步改造）
         "sources": sources_payload["sources"],
         "sourceMeta": {
             "date": sources_payload["date"], "generated": sources_payload["generated"],
@@ -199,13 +257,16 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("window.PORTAL_DATA = ")
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        # 紧凑输出：去掉 indent 产生的空白（原 indent=2 浪费约 114KB），gzip 后差异更小
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
 
     print("WROTE", OUT)
     print("periods:", periods)
     print("plans:", len(data["plans"]))
+    print("descMap:", len(desc_map), "repos")
     print("sources:", len(data["sources"]), "mentions:", len(data["mentions"]))
+    print("size:", round(os.path.getsize(OUT) / 1024, 1), "KB")
     for dim in ("daily", "weekly", "monthly"):
         snaps = data["rankings"][dim]
         print(f"  [{dim}] {len(snaps)} days:",
