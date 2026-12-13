@@ -45,13 +45,17 @@
     const r = D.rankings && D.rankings[dim];
     return r ? Object.keys(r).sort().reverse() : [];
   }
-  // 某维度某期快照（带兼容别名）
+  // 某维度某期快照
   function snapOf(date, dim) {
     dim = dim || 'daily';
     const r = D.rankings && D.rankings[dim];
-    if (r && r[date]) return r[date];
-    if (dim === 'daily' && D.snapshots && D.snapshots[date]) return D.snapshots[date];
-    return null;
+    return (r && r[date]) || null;
+  }
+  // 榜单条目的中文简介：优先条目自带 desc，否则从全局 descMap 按 repo 回查
+  function descOf(r) {
+    if (r.desc) return r.desc;
+    const m = D.descMap;
+    return (m && (m[r.repo] || m[(r.repo || '').toLowerCase()])) || '';
   }
   // 某维度最新一期
   function latestOf(dim) {
@@ -230,7 +234,7 @@
         '<div class="rank ' + (i < 3 ? 'top' : '') + '">' + (i + 1) + '</div>' +
         '<div class="info">' +
           '<div class="name"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.repo) + ' ↗</a></div>' +
-          '<div class="desc">' + esc(r.desc) + '</div>' +
+          '<div class="desc">' + esc(descOf(r)) + '</div>' +
           sourceTags(r.repo, 5) +
         '</div>' +
         '<div class="lang"><span>' + esc(r.lang) + '</span></div>' +
@@ -248,9 +252,10 @@
       box.innerHTML = '<div class="note">暂无多源情报数据，等待下一次抓取。</div>';
       return;
     }
-    const totalItems = sources.reduce((a, s) => a + (s.items ? s.items.length : 0), 0);
     const meta = D.sourceMeta || {};
     const st = meta.stats || {};
+    // 展示的情报总数用抓取时的原始统计（条目已按展示需要裁剪，不能用裁剪后的长度）
+    const totalItems = st.total_items || sources.reduce((a, s) => a + (s.items ? s.items.length : 0), 0);
     let html = '<div class="src-summary">已接入 <b>' + sources.length + '</b> 个有效平台' +
       (st.total_sources ? '（尝试 ' + st.total_sources + ' 个）' : '') +
       '，共 <b>' + fmt(totalItems) + '</b> 条情报' +
