@@ -53,9 +53,9 @@
   const D = GH.D;
   const plans = D.plans.slice().sort((a,b)=>a.sort_key-b.sort_key);
   const fastest = plans.filter(p=>p.sort_key===plans[0].sort_key);
-  document.getElementById('tip').innerHTML = '⚡ <b>最先能试手的两个：</b>' +
+  document.getElementById('tip').innerHTML = '⚡ <b>今日最值得试手：</b>' +
     fastest.map(p=>GH.esc(p.title)).join(' ／ ') +
-    '。想快点见钱就从这两个开始；想「坚持出复利」再看后面的订阅 / 内容类。';
+    '。每个方向都写清了「今日信号 → 翻译成机会 → 今天就能做的第一步」，照着做即可。验证状态如实标注，跑通真实案例后才会更新。';
   document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
   GH.renderPlans();
 })();
