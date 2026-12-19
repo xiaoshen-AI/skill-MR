@@ -374,9 +374,17 @@
       const link = s.source_url
         ? '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">' + esc(src) + ' 原文 ↗</a>'
         : esc(src);
+      const vs = s.verify_status || '未核对';
+      const vt = s.verify_time || '';
+      const vn = s.verify_note || '';
+      const cls = vs === '全文核对' ? 'ok' : (vs === '仅meta' ? 'meta' : 'none');
+      const icon = vs === '全文核对' ? '✓' : (vs === '仅meta' ? '◐' : '○');
+      const badge = '<span class="mn-verify ' + cls + '" title="' + esc(vn) + '">' +
+        icon + ' 联网核对：' + esc(vs) + (vt ? ' · ' + esc(vt) : '') + '</span>';
+      const vnote = vn ? '<div class="mn-verify-note">' + esc(vn) + '</div>' : '';
       return '<div class="money-card">' +
         '<div class="mn-h"><span class="mn-num">' + (i + 1) + '</span><div class="mn-title">' + esc(s.title || '') + '</div></div>' +
-        '<div class="mn-hook">🔗 原文钩子：' + esc(s.hook || '') + ' <span class="mn-src">' + link + '</span></div>' +
+        '<div class="mn-hook">🔗 原文钩子：' + esc(s.hook || '') + ' <span class="mn-src">' + link + '</span> ' + badge + '</div>' +
         '<div class="mn-flow">' +
           '<div class="mn-step"><span class="mn-tag who">① 谁在掏钱</span>' + esc(s.who_pays || '') + '</div>' +
           '<div class="mn-step"><span class="mn-tag flow">② 钱怎么流</span>' + esc(s.money_flow || '') + '</div>' +
@@ -387,6 +395,7 @@
           '<div><span class="lab">💰 门槛</span><span class="val">' + esc(s.threshold || '') + '</span></div>' +
           '<div><span class="lab">✅ 来源与验证</span><span class="val">' + esc(s.evidence || '') + '</span></div>' +
         '</div>' +
+        vnote +
       '</div>';
     }).join('');
   }
