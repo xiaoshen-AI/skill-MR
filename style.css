@@ -202,6 +202,33 @@ html[data-theme="dark"] .fast{background:#14532d;color:#86efac}
 .src-un summary{cursor:pointer;font-weight:700}
 .src-un ul{margin:8px 0 0;padding-left:20px;line-height:1.8}
 
+/* 赚钱信号深挖（真实案例 → 赚钱逻辑链） */
+.money-card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--up);
+  border-radius:14px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.mn-h{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.mn-num{display:inline-flex;align-items:center;justify-content:center;flex:none;
+  width:23px;height:23px;border-radius:50%;background:var(--up);color:#fff;font-size:12px;font-weight:800}
+.mn-title{font-size:15px;font-weight:800;line-height:1.4}
+.mn-hook{font-size:11.5px;color:var(--up);background:rgba(229,52,44,.07);
+  border-radius:8px;padding:7px 11px;margin-bottom:12px;line-height:1.6}
+.mn-src a{color:var(--primary);text-decoration:none;font-weight:700}
+.mn-src a:hover{text-decoration:underline}
+.mn-flow{margin-bottom:12px}
+.mn-step{font-size:12.5px;line-height:1.6;color:var(--text);padding:7px 11px;
+  border-radius:8px;background:var(--chip);margin-bottom:7px}
+.mn-step.act{background:rgba(217,122,37,.1);border:1px solid rgba(217,122,37,.3)}
+.mn-tag{display:inline-block;font-size:11px;font-weight:800;color:#fff;border-radius:5px;
+  padding:1px 7px;margin-right:8px;vertical-align:middle}
+.mn-tag.who{background:#2563c9} .mn-tag.flow{background:#7a5cc6}
+.mn-tag.cut{background:#137a4a} .mn-tag.do{background:#d97a25}
+.mn-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.mn-fields>div{display:flex;flex-direction:column;gap:2px}
+.mn-fields .lab{font-size:11px;font-weight:800;color:var(--muted)}
+.mn-fields .val{font-size:12px;color:var(--text);line-height:1.5}
+.mn-cands{list-style:none;padding:0;margin-top:10px}
+.mn-cands li{font-size:12px;line-height:1.6;padding:7px 0;border-bottom:1px solid var(--border)}
+.mn-cands a{font-weight:600}
+
 footer{text-align:center;font-size:11px;color:var(--faint);padding:24px 16px;line-height:1.8}
 
 /* 响应式 */
@@ -210,6 +237,7 @@ footer{text-align:center;font-size:11px;color:var(--faint);padding:24px 16px;lin
   .signals{grid-template-columns:1fr}
   .pfields{grid-template-columns:1fr}
   .pfield.full{grid-column:auto}
+  .mn-fields{grid-template-columns:1fr}
   .row{grid-template-columns:30px 1fr 68px;gap:8px;padding:11px}
   .row .lang{display:none}
   .bar-row{grid-template-columns:100px 1fr 58px;gap:6px;font-size:11px}
