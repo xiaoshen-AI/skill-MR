@@ -350,11 +350,52 @@
     }).join('');
   }
 
+  // 赚钱信号深挖：真实案例 → 谁在掏钱→钱怎么流→我从哪切入→今天第一步
+  function renderMoneySignals() {
+    const box = $('#moneySignals');
+    if (!box) return;
+    const signals = D.moneySignals || [];
+    const note = D.moneyNote || '';
+    if (!signals.length) {
+      const cands = D.moneyCandidates || [];
+      if (cands.length) {
+        box.innerHTML = '<div class="note">今日深挖尚未生成，以下为机械筛出的候选清单（原文信息，待深挖）：</div>' +
+          '<ul class="mn-cands">' + cands.map(c =>
+            '<li>' + (c.url ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc((c.title || '').slice(0, 76)) + '</a>'
+              : esc((c.title || '').slice(0, 76))) +
+            ' <span class="mn-src">[' + esc(c.source || '') + ' · ' + esc(c.hook || '') + ']</span></li>').join('') + '</ul>';
+      } else {
+        box.innerHTML = '<div class="note">今日暂无赚钱信号候选，等待下一次抓取。</div>';
+      }
+      return;
+    }
+    box.innerHTML = signals.map((s, i) => {
+      const src = s.source || '';
+      const link = s.source_url
+        ? '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">' + esc(src) + ' 原文 ↗</a>'
+        : esc(src);
+      return '<div class="money-card">' +
+        '<div class="mn-h"><span class="mn-num">' + (i + 1) + '</span><div class="mn-title">' + esc(s.title || '') + '</div></div>' +
+        '<div class="mn-hook">🔗 原文钩子：' + esc(s.hook || '') + ' <span class="mn-src">' + link + '</span></div>' +
+        '<div class="mn-flow">' +
+          '<div class="mn-step"><span class="mn-tag who">① 谁在掏钱</span>' + esc(s.who_pays || '') + '</div>' +
+          '<div class="mn-step"><span class="mn-tag flow">② 钱怎么流</span>' + esc(s.money_flow || '') + '</div>' +
+          '<div class="mn-step"><span class="mn-tag cut">③ 我从哪切入</span>' + esc(s.my_cut || '') + '</div>' +
+          '<div class="mn-step act"><span class="mn-tag do">④ 今天第一步</span>' + esc(s.action_today || '') + '</div>' +
+        '</div>' +
+        '<div class="mn-fields">' +
+          '<div><span class="lab">💰 门槛</span><span class="val">' + esc(s.threshold || '') + '</span></div>' +
+          '<div><span class="lab">✅ 来源与验证</span><span class="val">' + esc(s.evidence || '') + '</span></div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+  }
+
   window.GH = {
     D, $, $$, fmt, esc, shortDate, weekday, initNav,
     DIMS, DIM_LABEL, periodsOf, snapOf, latestOf, renderDimBar,
     computeSignals, renderSignals, renderKpis, renderRows, renderBars, renderPlans,
-    sourcesFor, sourceTags, renderSources,
+    sourcesFor, sourceTags, renderSources, renderMoneySignals,
     priorOf
   };
 })();
