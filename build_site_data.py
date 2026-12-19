@@ -232,6 +232,23 @@ def main():
     except Exception:
         verified_cases = []
 
+    # ⑦ 赚钱信号深挖：读 money_signals.json（AI 联网核对原文后写的赚钱逻辑链）
+    try:
+        _ms = json.load(open(os.path.join(WORKDIR, "money_signals.json"), encoding="utf-8"))
+        money_signals = _ms.get("signals", [])
+        money_note = _ms.get("note", "")
+        money_date = _ms.get("date", "")
+    except Exception:
+        money_signals, money_note, money_date = [], "", ""
+    # 回退候选：无深挖结果时展示机械筛出的候选清单（原文信息，待深挖）
+    money_cands = []
+    if not money_signals:
+        try:
+            _mc = json.load(open(os.path.join(WORKDIR, "money_candidates.json"), encoding="utf-8"))
+            money_cands = _mc.get("candidates", [])[:12]
+        except Exception:
+            pass
+
     data = {
         "meta": {
             "title": "GitHub 热门项目商机站",
@@ -243,6 +260,10 @@ def main():
         },
         "plans": load_plans(),
         "verifiedCases": verified_cases,
+        "moneySignals": money_signals,
+        "moneyNote": money_note,
+        "moneyDate": money_date,
+        "moneyCandidates": money_cands,
         "rankings": rankings,
         "descMap": desc_map,
         # snapshots 冗余别名已移除（与 rankings.daily 完全重复，前端仅一处兜底引用已同步改造）
@@ -266,6 +287,7 @@ def main():
     print("plans:", len(data["plans"]))
     print("descMap:", len(desc_map), "repos")
     print("sources:", len(data["sources"]), "mentions:", len(data["mentions"]))
+    print("moneySignals:", len(money_signals), "moneyCandidates:", len(money_cands))
     print("size:", round(os.path.getsize(OUT) / 1024, 1), "KB")
     for dim in ("daily", "weekly", "monthly"):
         snaps = data["rankings"][dim]
