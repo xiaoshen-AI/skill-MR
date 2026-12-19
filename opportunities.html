@@ -46,6 +46,16 @@
     <div class="sec-head"><h2>已验证案例</h2><span class="en">Verified Cases</span></div>
     <div id="verifiedCases"></div>
   </section>
+
+  <section>
+    <div class="sec-head"><h2>赚钱信号深挖</h2><span class="en">Money Signals</span></div>
+    <div class="note">
+      主打赚钱：从真实案例源（Indie Hackers 等）筛出带金额/付费信号的条目，AI 联网核对原文后深挖成
+      「谁在掏钱 → 钱怎么流 → 我从哪一环切入 → 今天第一步」。原文金额是别人已实现的真实数据（标来源），不是你的收益承诺；切入路径为推演，需亲自验证。
+      前提不变：普适、谁都能做、几块钱起步、不绑定任何职业。
+    </div>
+    <div id="moneySignals"></div>
+  </section>
 </main>
 
 <footer>
@@ -66,6 +76,7 @@
     '。每个方向都写清了「今日信号 → 翻译成机会 → 今天就能做的第一步」，照着做即可。验证状态如实标注，跑通真实案例后才会更新。';
   document.getElementById('genTime').textContent = '数据汇总：' + D.meta.generated;
   GH.renderPlans();
+  GH.renderMoneySignals();
 
   const cases = D.verifiedCases || [];
   const cbox = document.getElementById('verifiedCases');
